@@ -184,6 +184,9 @@ azure.speech.region=<リージョン。例: japaneast>
   - 起源タグも合わせる(例: `fore-` に `oe` を付ける)。
   - 例語はすべて残す。
 - 表記が同じでも意味が違うものは、別の要素にする(`in-/im-`「not」と `in-/im-/en-`「in; into」→ `el_in_not` と `el_in_into`)。
+- 要素は `legacyKeys`(Web版の復習キー `e:<単元番号>:<表記>` の配列)を持ち、インポート(8.3)の対応表に使う。
+- `components.json` は `python tools/extract_legacy.py components` で生成する(手で編集しない)。
+- 現状(初版): 単元は Web版の22単元とそのレベル配置(`CURR`)をそのまま使い、まとめた要素は低いレベル側の単元に置く。ラテン語根の頻度順の再配置は未着手(12章)。
 - 増量はしない。現在の要素(226)の重複整理が目的。例語は削らず、現状のもの(2〜3語、まとめた要素ではそれ以上)を維持する。
 - 単元は6レベル(Beginner / Intermediate / Bridge(Upper-Intermediate) / Advanced / Expert / Virtuoso)に再配置する。ラテン語根は I/II/III などの区分をやめ、頻度順にレベル分けする。
 
@@ -307,7 +310,9 @@ azure.speech.region=<リージョン。例: japaneast>
 - 登録(expose): そのキーが未登録、または stage が5以上なら、`exposedDay = 今日`、`stage = 0`、`dueDay = 今日 + 1` で登録する。stage が5未満で登録済みなら何もしない。
 - 復習で正解(revDone): stage が5以上なら何もしない。そうでなければ、現在の stage を c として stage を1増やし、新しい stage が5未満なら `dueDay = max(exposedDay + OFFSETS[stage], 今日 + OFFSETS[stage] - OFFSETS[c])`。stage が5になったら復習対象から外す。
 - 期限リスト(dueList): 種別(`el`/`wd`)で絞り、stage が5未満かつ `dueDay <= 今日` を、期限の早い順、同じなら stage の小さい順に並べる。
-- 復習の誤答では stage を戻さない(Web版の挙動に合わせる)。
+- 復習の誤答では stage を戻さない(進めもしない)。
+  - 注: Web版の `check()` は、復習中は正誤に関係なく `revDone` を呼ぶので、誤答でも stage が進む。新アプリは本節のとおり正解のときだけ進める(Web版との意図的な違い)。
+- 通常レッスン・チェックポイントでは、正誤に関係なく各問の要素を登録(expose)する。再出題の問題では何もしない(Web版と同じ)。
 
 ### 6.5 Rewards
 **XP**: 通常レッスン完了で `10 + 残りハート × 2`、チェックポイント合格で30。
@@ -496,9 +501,9 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 ---
 
 ## 11. マイルストーン
-1. リポジトリと環境、データの JSON 変換(`tools/` で `legacy/index.html` から取り出す)
+1. リポジトリと環境、データの JSON 変換(`tools/` で `legacy/index.html` から取り出す。Word Components の分。語彙は難易度や診断セットを新たに決める必要があるため、3 で行う)
 2. Word Components(重なりの整理を含む)
-3. Vocabulary Lab(整理、増量、診断の抜粋セット)
+3. Vocabulary Lab(語彙の JSON 変換、整理、増量、診断の抜粋セット)
 4. Rewards と、バックアップのインポート/エクスポート
 5. 発音モジュール(まず単体で実機確認し、その後に練習文・弱点・音素練習)
 
@@ -507,6 +512,7 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 ---
 
 ## 12. 未確定事項
+- ラテン語根の頻度順のレベル再配置と、単元名の I/II/III の廃止(5.2)
 - Azure Speech SDK の最低 SDK 要件(2章)
 - Azure が返す IPA の実際の記号(7.3)
 - 弱点の閾値(75)と習得判定の仕様(通算か連続か。現在は通算2回)

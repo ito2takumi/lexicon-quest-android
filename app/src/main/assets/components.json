@@ -1,0 +1,6533 @@
+{
+  "schemaVersion": 1,
+  "levels": [
+    {
+      "level": 1,
+      "name": "Beginner",
+      "goal": "Everyday prefixes, suffixes and roots you already half-know."
+    },
+    {
+      "level": 2,
+      "name": "Intermediate",
+      "goal": "Core building blocks of school and exam vocabulary."
+    },
+    {
+      "level": 3,
+      "name": "Upper-Intermediate",
+      "goal": "The bridge: assimilated forms, frequent roots, workhorse suffixes."
+    },
+    {
+      "level": 4,
+      "name": "Advanced",
+      "goal": "Learned Latin and Greek elements in educated prose."
+    },
+    {
+      "level": 5,
+      "name": "Expert",
+      "goal": "Rarer roots and the Old English layer."
+    },
+    {
+      "level": 6,
+      "name": "Virtuoso",
+      "goal": "Precision suffixes for the finest shades of meaning."
+    }
+  ],
+  "units": [
+    {
+      "id": "un_1_p_01",
+      "level": 1,
+      "kind": "p",
+      "title": "Everyday Prefixes",
+      "icon": "🌱",
+      "elementIds": [
+        "el_un",
+        "el_re",
+        "el_dis",
+        "el_in_not",
+        "el_pre",
+        "el_mis",
+        "el_over",
+        "el_under",
+        "el_inter",
+        "el_sub"
+      ]
+    },
+    {
+      "id": "un_1_p_02",
+      "level": 1,
+      "kind": "p",
+      "title": "Number & Size Prefixes",
+      "icon": "🔢",
+      "elementIds": [
+        "el_uni",
+        "el_bi",
+        "el_tri",
+        "el_semi",
+        "el_multi",
+        "el_micro",
+        "el_mega",
+        "el_super",
+        "el_mid",
+        "el_poly"
+      ]
+    },
+    {
+      "id": "un_1_s_01",
+      "level": 1,
+      "kind": "s",
+      "title": "Everyday Suffixes",
+      "icon": "🏷️",
+      "elementIds": [
+        "el_er",
+        "el_ist",
+        "el_ness",
+        "el_ment",
+        "el_tion",
+        "el_ful",
+        "el_less",
+        "el_able",
+        "el_ly",
+        "el_ish"
+      ]
+    },
+    {
+      "id": "un_1_r_01",
+      "level": 1,
+      "kind": "r",
+      "title": "Common Roots",
+      "icon": "🌍",
+      "elementIds": [
+        "el_port",
+        "el_dict",
+        "el_spect",
+        "el_scrib",
+        "el_struct",
+        "el_aud",
+        "el_graph",
+        "el_phon",
+        "el_bio",
+        "el_geo"
+      ]
+    },
+    {
+      "id": "un_2_p_01",
+      "level": 2,
+      "kind": "p",
+      "title": "Direction & Relation Prefixes",
+      "icon": "🧭",
+      "elementIds": [
+        "el_anti",
+        "el_auto",
+        "el_co",
+        "el_de",
+        "el_ex",
+        "el_fore",
+        "el_post",
+        "el_pro",
+        "el_trans",
+        "el_tele",
+        "el_non"
+      ]
+    },
+    {
+      "id": "un_2_s_01",
+      "level": 2,
+      "kind": "s",
+      "title": "Noun, Adjective & Verb Suffixes",
+      "icon": "⚙️",
+      "elementIds": [
+        "el_ship",
+        "el_hood",
+        "el_ity",
+        "el_ism",
+        "el_ize",
+        "el_en",
+        "el_ive",
+        "el_al",
+        "el_ous",
+        "el_ology"
+      ]
+    },
+    {
+      "id": "un_2_r_01",
+      "level": 2,
+      "kind": "r",
+      "title": "Latin Roots",
+      "icon": "🏛️",
+      "elementIds": [
+        "el_press",
+        "el_mit",
+        "el_vert",
+        "el_cred",
+        "el_fer",
+        "el_duc",
+        "el_pend",
+        "el_ced",
+        "el_fin",
+        "el_viv"
+      ]
+    },
+    {
+      "id": "un_2_r_02",
+      "level": 2,
+      "kind": "r",
+      "title": "Greek & Science Roots",
+      "icon": "🔬",
+      "elementIds": [
+        "el_therm",
+        "el_hydro",
+        "el_photo",
+        "el_psych",
+        "el_cycl",
+        "el_meter",
+        "el_scop",
+        "el_astro",
+        "el_aero",
+        "el_chrom"
+      ]
+    },
+    {
+      "id": "un_3_p_01",
+      "level": 3,
+      "kind": "p",
+      "title": "Assimilated Prefixes",
+      "icon": "🔗",
+      "elementIds": [
+        "el_ad",
+        "el_in_into",
+        "el_il",
+        "el_com",
+        "el_ef",
+        "el_dif",
+        "el_sup",
+        "el_op",
+        "el_se",
+        "el_intra"
+      ]
+    },
+    {
+      "id": "un_3_r_01",
+      "level": 3,
+      "kind": "r",
+      "title": "Frequent Latin Roots",
+      "icon": "🧱",
+      "elementIds": [
+        "el_ject",
+        "el_rupt",
+        "el_tract",
+        "el_vis",
+        "el_cap",
+        "el_sci",
+        "el_spir",
+        "el_gress",
+        "el_plic",
+        "el_flect"
+      ]
+    },
+    {
+      "id": "un_3_s_01",
+      "level": 3,
+      "kind": "s",
+      "title": "Workhorse Suffixes",
+      "icon": "🔧",
+      "elementIds": [
+        "el_ance",
+        "el_ant",
+        "el_ary",
+        "el_ic",
+        "el_ure",
+        "el_age",
+        "el_ate",
+        "el_ian",
+        "el_ee",
+        "el_let",
+        "el_ward"
+      ]
+    },
+    {
+      "id": "un_3_r_02",
+      "level": 3,
+      "kind": "r",
+      "title": "Science & Medical Roots",
+      "icon": "🧬",
+      "elementIds": [
+        "el_gram",
+        "el_neo",
+        "el_pan",
+        "el_ortho",
+        "el_derm",
+        "el_cardi",
+        "el_neur",
+        "el_hem",
+        "el_gastr",
+        "el_osteo"
+      ]
+    },
+    {
+      "id": "un_4_p_01",
+      "level": 4,
+      "kind": "p",
+      "title": "Latin Prefixes",
+      "icon": "🏛️",
+      "elementIds": [
+        "el_ab",
+        "el_ambi",
+        "el_ante",
+        "el_circum",
+        "el_contra",
+        "el_extra",
+        "el_ob",
+        "el_per",
+        "el_retro"
+      ]
+    },
+    {
+      "id": "un_4_p_02",
+      "level": 4,
+      "kind": "p",
+      "title": "Greek Prefixes",
+      "icon": "🏺",
+      "elementIds": [
+        "el_a",
+        "el_cata",
+        "el_dia",
+        "el_epi",
+        "el_hyper",
+        "el_hypo",
+        "el_meta",
+        "el_para",
+        "el_peri",
+        "el_syn"
+      ]
+    },
+    {
+      "id": "un_4_r_01",
+      "level": 4,
+      "kind": "r",
+      "title": "Latin Roots I",
+      "icon": "📜",
+      "elementIds": [
+        "el_ambul",
+        "el_anim",
+        "el_bell",
+        "el_cad",
+        "el_capit",
+        "el_clud",
+        "el_cord",
+        "el_culp",
+        "el_dur",
+        "el_equ"
+      ]
+    },
+    {
+      "id": "un_4_r_02",
+      "level": 4,
+      "kind": "r",
+      "title": "Greek Roots I",
+      "icon": "🦉",
+      "elementIds": [
+        "el_anthrop",
+        "el_arch",
+        "el_chron",
+        "el_cosm",
+        "el_crat",
+        "el_dem",
+        "el_dox",
+        "el_gen",
+        "el_morph",
+        "el_nom",
+        "el_onym"
+      ]
+    },
+    {
+      "id": "un_5_r_01",
+      "level": 5,
+      "kind": "r",
+      "title": "Latin Roots II",
+      "icon": "🗿",
+      "elementIds": [
+        "el_fid",
+        "el_flu",
+        "el_grat",
+        "el_jur",
+        "el_loqu",
+        "el_magn",
+        "el_mal",
+        "el_mort",
+        "el_pel",
+        "el_sequ"
+      ]
+    },
+    {
+      "id": "un_5_r_02",
+      "level": 5,
+      "kind": "r",
+      "title": "Latin Roots III",
+      "icon": "🔱",
+      "elementIds": [
+        "el_sanct",
+        "el_solv",
+        "el_tang",
+        "el_ten",
+        "el_ven",
+        "el_ver",
+        "el_voc",
+        "el_volv",
+        "el_fract",
+        "el_lud"
+      ]
+    },
+    {
+      "id": "un_5_r_03",
+      "level": 5,
+      "kind": "r",
+      "title": "Greek Roots II",
+      "icon": "🔭",
+      "elementIds": [
+        "el_path",
+        "el_phil",
+        "el_phob",
+        "el_soph",
+        "el_pseud",
+        "el_theo",
+        "el_lex",
+        "el_dys",
+        "el_eu",
+        "el_mania",
+        "el_lith"
+      ]
+    },
+    {
+      "id": "un_5_o_01",
+      "level": 5,
+      "kind": "o",
+      "title": "Old English Elements",
+      "icon": "⚔️",
+      "elementIds": [
+        "el_be",
+        "el_for",
+        "el_with",
+        "el_dom",
+        "el_ling",
+        "el_wright",
+        "el_ster",
+        "el_some",
+        "el_lock"
+      ]
+    },
+    {
+      "id": "un_6_s_01",
+      "level": 6,
+      "kind": "s",
+      "title": "Adjective Suffixes",
+      "icon": "🗡️",
+      "elementIds": [
+        "el_acious",
+        "el_ose",
+        "el_ile",
+        "el_esque",
+        "el_ine",
+        "el_ory",
+        "el_ific",
+        "el_vorous",
+        "el_aceous",
+        "el_itious"
+      ]
+    },
+    {
+      "id": "un_6_s_02",
+      "level": 6,
+      "kind": "s",
+      "title": "Noun Suffixes",
+      "icon": "👑",
+      "elementIds": [
+        "el_cide",
+        "el_archy",
+        "el_itude",
+        "el_ule",
+        "el_ard",
+        "el_mancy",
+        "el_ectomy",
+        "el_mony",
+        "el_loquy"
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "id": "el_dis",
+      "forms": [
+        "dis-"
+      ],
+      "meaning": "opposite; apart",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[dis]like",
+          "word": "dislike",
+          "gloss": "feel no liking for"
+        },
+        {
+          "bracket": "[dis]agree",
+          "word": "disagree",
+          "gloss": "hold a different view"
+        }
+      ],
+      "legacyKeys": [
+        "e:10:dis-"
+      ]
+    },
+    {
+      "id": "el_in_not",
+      "forms": [
+        "in-",
+        "im-"
+      ],
+      "meaning": "not",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[in]correct",
+          "word": "incorrect",
+          "gloss": "wrong"
+        },
+        {
+          "bracket": "[im]possible",
+          "word": "impossible",
+          "gloss": "unable to happen"
+        }
+      ],
+      "legacyKeys": [
+        "e:10:in-/im-"
+      ]
+    },
+    {
+      "id": "el_inter",
+      "forms": [
+        "inter-"
+      ],
+      "meaning": "between",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[inter]national",
+          "word": "international",
+          "gloss": "between nations"
+        },
+        {
+          "bracket": "[inter]act",
+          "word": "interact",
+          "gloss": "act upon each other"
+        }
+      ],
+      "legacyKeys": [
+        "e:10:inter-"
+      ]
+    },
+    {
+      "id": "el_mis",
+      "forms": [
+        "mis-"
+      ],
+      "meaning": "wrongly",
+      "kind": "p",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "[mis]take",
+          "word": "mistake",
+          "gloss": "an error"
+        },
+        {
+          "bracket": "[mis]understand",
+          "word": "misunderstand",
+          "gloss": "get the meaning wrong"
+        }
+      ],
+      "legacyKeys": [
+        "e:10:mis-"
+      ]
+    },
+    {
+      "id": "el_over",
+      "forms": [
+        "over-"
+      ],
+      "meaning": "too much; above",
+      "kind": "p",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "[over]eat",
+          "word": "overeat",
+          "gloss": "eat too much"
+        },
+        {
+          "bracket": "[over]work",
+          "word": "overwork",
+          "gloss": "work too hard"
+        }
+      ],
+      "legacyKeys": [
+        "e:10:over-"
+      ]
+    },
+    {
+      "id": "el_pre",
+      "forms": [
+        "pre-"
+      ],
+      "meaning": "before",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[pre]view",
+          "word": "preview",
+          "gloss": "advance showing"
+        },
+        {
+          "bracket": "[pre]pare",
+          "word": "prepare",
+          "gloss": "get ready beforehand"
+        }
+      ],
+      "legacyKeys": [
+        "e:10:pre-"
+      ]
+    },
+    {
+      "id": "el_re",
+      "forms": [
+        "re-"
+      ],
+      "meaning": "again; back",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[re]turn",
+          "word": "return",
+          "gloss": "go back"
+        },
+        {
+          "bracket": "[re]write",
+          "word": "rewrite",
+          "gloss": "write again"
+        }
+      ],
+      "legacyKeys": [
+        "e:10:re-"
+      ]
+    },
+    {
+      "id": "el_sub",
+      "forms": [
+        "sub-",
+        "subter-"
+      ],
+      "meaning": "under; secretly",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[sub]way",
+          "word": "subway",
+          "gloss": "underground railway"
+        },
+        {
+          "bracket": "[sub]marine",
+          "word": "submarine",
+          "gloss": "undersea vessel"
+        },
+        {
+          "bracket": "[subter]fuge",
+          "word": "subterfuge",
+          "gloss": "evasive trick"
+        },
+        {
+          "bracket": "[sub]jugate",
+          "word": "subjugate",
+          "gloss": "bring under control"
+        }
+      ],
+      "legacyKeys": [
+        "e:10:sub-",
+        "e:0:sub-/subter-"
+      ]
+    },
+    {
+      "id": "el_un",
+      "forms": [
+        "un-"
+      ],
+      "meaning": "not; opposite",
+      "kind": "p",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "[un]happy",
+          "word": "unhappy",
+          "gloss": "not happy"
+        },
+        {
+          "bracket": "[un]fair",
+          "word": "unfair",
+          "gloss": "not just"
+        }
+      ],
+      "legacyKeys": [
+        "e:10:un-"
+      ]
+    },
+    {
+      "id": "el_under",
+      "forms": [
+        "under-"
+      ],
+      "meaning": "below; too little",
+      "kind": "p",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "[under]ground",
+          "word": "underground",
+          "gloss": "below the surface"
+        },
+        {
+          "bracket": "[under]estimate",
+          "word": "underestimate",
+          "gloss": "judge too low"
+        }
+      ],
+      "legacyKeys": [
+        "e:10:under-"
+      ]
+    },
+    {
+      "id": "el_bi",
+      "forms": [
+        "bi-"
+      ],
+      "meaning": "two",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[bi]cycle",
+          "word": "bicycle",
+          "gloss": "two-wheeled vehicle"
+        },
+        {
+          "bracket": "[bi]lingual",
+          "word": "bilingual",
+          "gloss": "speaking two languages"
+        }
+      ],
+      "legacyKeys": [
+        "e:11:bi-"
+      ]
+    },
+    {
+      "id": "el_mega",
+      "forms": [
+        "mega-"
+      ],
+      "meaning": "very large",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[mega]phone",
+          "word": "megaphone",
+          "gloss": "device that makes voices louder"
+        },
+        {
+          "bracket": "[mega]city",
+          "word": "megacity",
+          "gloss": "huge city"
+        }
+      ],
+      "legacyKeys": [
+        "e:11:mega-"
+      ]
+    },
+    {
+      "id": "el_micro",
+      "forms": [
+        "micro-"
+      ],
+      "meaning": "very small",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[micro]scope",
+          "word": "microscope",
+          "gloss": "tool for seeing tiny things"
+        },
+        {
+          "bracket": "[micro]wave",
+          "word": "microwave",
+          "gloss": "very short radio wave"
+        }
+      ],
+      "legacyKeys": [
+        "e:11:micro-"
+      ]
+    },
+    {
+      "id": "el_mid",
+      "forms": [
+        "mid-"
+      ],
+      "meaning": "middle",
+      "kind": "p",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "[mid]night",
+          "word": "midnight",
+          "gloss": "middle of the night"
+        },
+        {
+          "bracket": "[mid]term",
+          "word": "midterm",
+          "gloss": "middle of a term"
+        }
+      ],
+      "legacyKeys": [
+        "e:11:mid-"
+      ]
+    },
+    {
+      "id": "el_multi",
+      "forms": [
+        "multi-"
+      ],
+      "meaning": "many",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[multi]media",
+          "word": "multimedia",
+          "gloss": "many forms of media"
+        },
+        {
+          "bracket": "[multi]ply",
+          "word": "multiply",
+          "gloss": "increase in number"
+        }
+      ],
+      "legacyKeys": [
+        "e:11:multi-"
+      ]
+    },
+    {
+      "id": "el_poly",
+      "forms": [
+        "poly-"
+      ],
+      "meaning": "numerous",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[poly]gon",
+          "word": "polygon",
+          "gloss": "closed plane figure bounded by straight sides"
+        },
+        {
+          "bracket": "[poly]glot",
+          "word": "polyglot",
+          "gloss": "person who knows many languages"
+        }
+      ],
+      "legacyKeys": [
+        "e:11:poly-"
+      ]
+    },
+    {
+      "id": "el_semi",
+      "forms": [
+        "semi-"
+      ],
+      "meaning": "half",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[semi]circle",
+          "word": "semicircle",
+          "gloss": "half of a disc cut along a diameter"
+        },
+        {
+          "bracket": "[semi]final",
+          "word": "semifinal",
+          "gloss": "next-to-last round"
+        }
+      ],
+      "legacyKeys": [
+        "e:11:semi-"
+      ]
+    },
+    {
+      "id": "el_super",
+      "forms": [
+        "super-"
+      ],
+      "meaning": "above; beyond",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[super]market",
+          "word": "supermarket",
+          "gloss": "large store"
+        },
+        {
+          "bracket": "[super]natural",
+          "word": "supernatural",
+          "gloss": "beyond nature"
+        }
+      ],
+      "legacyKeys": [
+        "e:11:super-"
+      ]
+    },
+    {
+      "id": "el_tri",
+      "forms": [
+        "tri-"
+      ],
+      "meaning": "three",
+      "kind": "p",
+      "origins": [
+        "latin",
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[tri]angle",
+          "word": "triangle",
+          "gloss": "polygon with three sides"
+        },
+        {
+          "bracket": "[tri]ple",
+          "word": "triple",
+          "gloss": "three times as much"
+        }
+      ],
+      "legacyKeys": [
+        "e:11:tri-"
+      ]
+    },
+    {
+      "id": "el_uni",
+      "forms": [
+        "uni-"
+      ],
+      "meaning": "one",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[uni]form",
+          "word": "uniform",
+          "gloss": "the same throughout"
+        },
+        {
+          "bracket": "[uni]verse",
+          "word": "universe",
+          "gloss": "everything as one whole"
+        }
+      ],
+      "legacyKeys": [
+        "e:11:uni-"
+      ]
+    },
+    {
+      "id": "el_able",
+      "forms": [
+        "-able",
+        "-ible"
+      ],
+      "meaning": "can be done",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "read[able]",
+          "word": "readable",
+          "gloss": "able to be read"
+        },
+        {
+          "bracket": "incred[ible]",
+          "word": "incredible",
+          "gloss": "not able to be believed"
+        }
+      ],
+      "legacyKeys": [
+        "e:12:-able/-ible"
+      ]
+    },
+    {
+      "id": "el_er",
+      "forms": [
+        "-er",
+        "-or"
+      ],
+      "meaning": "person who does",
+      "kind": "s",
+      "origins": [
+        "oe",
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "teach[er]",
+          "word": "teacher",
+          "gloss": "one who teaches"
+        },
+        {
+          "bracket": "act[or]",
+          "word": "actor",
+          "gloss": "one who acts"
+        }
+      ],
+      "legacyKeys": [
+        "e:12:-er/-or"
+      ]
+    },
+    {
+      "id": "el_ful",
+      "forms": [
+        "-ful"
+      ],
+      "meaning": "full of",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "use[ful]",
+          "word": "useful",
+          "gloss": "full of use"
+        },
+        {
+          "bracket": "beauti[ful]",
+          "word": "beautiful",
+          "gloss": "full of beauty"
+        }
+      ],
+      "legacyKeys": [
+        "e:12:-ful"
+      ]
+    },
+    {
+      "id": "el_ish",
+      "forms": [
+        "-ish"
+      ],
+      "meaning": "like; somewhat",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "child[ish]",
+          "word": "childish",
+          "gloss": "like a child"
+        },
+        {
+          "bracket": "fool[ish]",
+          "word": "foolish",
+          "gloss": "silly"
+        }
+      ],
+      "legacyKeys": [
+        "e:12:-ish"
+      ]
+    },
+    {
+      "id": "el_ist",
+      "forms": [
+        "-ist"
+      ],
+      "meaning": "person skilled in",
+      "kind": "s",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "art[ist]",
+          "word": "artist",
+          "gloss": "person who makes art"
+        },
+        {
+          "bracket": "scient[ist]",
+          "word": "scientist",
+          "gloss": "person who studies science"
+        }
+      ],
+      "legacyKeys": [
+        "e:12:-ist"
+      ]
+    },
+    {
+      "id": "el_less",
+      "forms": [
+        "-less"
+      ],
+      "meaning": "without",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "hope[less]",
+          "word": "hopeless",
+          "gloss": "without hope"
+        },
+        {
+          "bracket": "home[less]",
+          "word": "homeless",
+          "gloss": "without a home"
+        }
+      ],
+      "legacyKeys": [
+        "e:12:-less"
+      ]
+    },
+    {
+      "id": "el_ly",
+      "forms": [
+        "-ly"
+      ],
+      "meaning": "in a way that is",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "quick[ly]",
+          "word": "quickly",
+          "gloss": "in a quick way"
+        },
+        {
+          "bracket": "real[ly]",
+          "word": "really",
+          "gloss": "in truth"
+        }
+      ],
+      "legacyKeys": [
+        "e:12:-ly"
+      ]
+    },
+    {
+      "id": "el_ment",
+      "forms": [
+        "-ment"
+      ],
+      "meaning": "result; action",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "move[ment]",
+          "word": "movement",
+          "gloss": "act of moving"
+        },
+        {
+          "bracket": "agree[ment]",
+          "word": "agreement",
+          "gloss": "shared view"
+        }
+      ],
+      "legacyKeys": [
+        "e:12:-ment"
+      ]
+    },
+    {
+      "id": "el_ness",
+      "forms": [
+        "-ness"
+      ],
+      "meaning": "state of being",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "happi[ness]",
+          "word": "happiness",
+          "gloss": "being happy"
+        },
+        {
+          "bracket": "kind[ness]",
+          "word": "kindness",
+          "gloss": "being kind"
+        }
+      ],
+      "legacyKeys": [
+        "e:12:-ness"
+      ]
+    },
+    {
+      "id": "el_tion",
+      "forms": [
+        "-tion",
+        "-sion"
+      ],
+      "meaning": "act; condition",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "educa[tion]",
+          "word": "education",
+          "gloss": "act of teaching"
+        },
+        {
+          "bracket": "deci[sion]",
+          "word": "decision",
+          "gloss": "act of deciding"
+        }
+      ],
+      "legacyKeys": [
+        "e:12:-tion/-sion"
+      ]
+    },
+    {
+      "id": "el_aud",
+      "forms": [
+        "aud"
+      ],
+      "meaning": "hear",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[aud]ience",
+          "word": "audience",
+          "gloss": "those who hear"
+        },
+        {
+          "bracket": "[aud]io",
+          "word": "audio",
+          "gloss": "relating to heard sound"
+        }
+      ],
+      "legacyKeys": [
+        "e:13:aud"
+      ]
+    },
+    {
+      "id": "el_bio",
+      "forms": [
+        "bio"
+      ],
+      "meaning": "life",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[bio]logy",
+          "word": "biology",
+          "gloss": "study of life"
+        },
+        {
+          "bracket": "[bio]graphy",
+          "word": "biography",
+          "gloss": "life story"
+        }
+      ],
+      "legacyKeys": [
+        "e:13:bio"
+      ]
+    },
+    {
+      "id": "el_dict",
+      "forms": [
+        "dict"
+      ],
+      "meaning": "say",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[dict]ionary",
+          "word": "dictionary",
+          "gloss": "book of words"
+        },
+        {
+          "bracket": "pre[dict]",
+          "word": "predict",
+          "gloss": "say beforehand"
+        }
+      ],
+      "legacyKeys": [
+        "e:13:dict"
+      ]
+    },
+    {
+      "id": "el_geo",
+      "forms": [
+        "geo"
+      ],
+      "meaning": "earth",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[geo]graphy",
+          "word": "geography",
+          "gloss": "description of the earth"
+        },
+        {
+          "bracket": "[geo]logy",
+          "word": "geology",
+          "gloss": "study of the earth's rocks"
+        }
+      ],
+      "legacyKeys": [
+        "e:13:geo"
+      ]
+    },
+    {
+      "id": "el_graph",
+      "forms": [
+        "graph"
+      ],
+      "meaning": "draw; record",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "auto[graph]",
+          "word": "autograph",
+          "gloss": "signature"
+        },
+        {
+          "bracket": "photo[graph]",
+          "word": "photograph",
+          "gloss": "picture made by light"
+        }
+      ],
+      "legacyKeys": [
+        "e:13:graph"
+      ]
+    },
+    {
+      "id": "el_phon",
+      "forms": [
+        "phon"
+      ],
+      "meaning": "sound",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "tele[phon]e",
+          "word": "telephone",
+          "gloss": "device for sound over distance"
+        },
+        {
+          "bracket": "sym[phon]y",
+          "word": "symphony",
+          "gloss": "harmony of sounds"
+        }
+      ],
+      "legacyKeys": [
+        "e:13:phon"
+      ]
+    },
+    {
+      "id": "el_port",
+      "forms": [
+        "port"
+      ],
+      "meaning": "carry",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[port]able",
+          "word": "portable",
+          "gloss": "able to be carried"
+        },
+        {
+          "bracket": "re[port]",
+          "word": "report",
+          "gloss": "carry back news"
+        }
+      ],
+      "legacyKeys": [
+        "e:13:port"
+      ]
+    },
+    {
+      "id": "el_scrib",
+      "forms": [
+        "scrib",
+        "script"
+      ],
+      "meaning": "compose in text",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "de[scribe]",
+          "word": "describe",
+          "gloss": "tell in words"
+        },
+        {
+          "bracket": "[script]",
+          "word": "script",
+          "gloss": "written text of a play"
+        }
+      ],
+      "legacyKeys": [
+        "e:13:scrib/script"
+      ]
+    },
+    {
+      "id": "el_spect",
+      "forms": [
+        "spect"
+      ],
+      "meaning": "look",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[spect]ator",
+          "word": "spectator",
+          "gloss": "onlooker"
+        },
+        {
+          "bracket": "in[spect]",
+          "word": "inspect",
+          "gloss": "look closely"
+        }
+      ],
+      "legacyKeys": [
+        "e:13:spect"
+      ]
+    },
+    {
+      "id": "el_struct",
+      "forms": [
+        "struct"
+      ],
+      "meaning": "build",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "con[struct]",
+          "word": "construct",
+          "gloss": "build"
+        },
+        {
+          "bracket": "[struct]ure",
+          "word": "structure",
+          "gloss": "something built"
+        }
+      ],
+      "legacyKeys": [
+        "e:13:struct"
+      ]
+    },
+    {
+      "id": "el_anti",
+      "forms": [
+        "anti-",
+        "ant-"
+      ],
+      "meaning": "against; opposite",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[anti]biotic",
+          "word": "antibiotic",
+          "gloss": "medicine against bacteria"
+        },
+        {
+          "bracket": "[anti]social",
+          "word": "antisocial",
+          "gloss": "hostile to society"
+        },
+        {
+          "bracket": "[anti]thesis",
+          "word": "antithesis",
+          "gloss": "direct opposite"
+        },
+        {
+          "bracket": "[ant]agonist",
+          "word": "antagonist",
+          "gloss": "adversary"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:anti-",
+        "e:1:anti-/ant-"
+      ]
+    },
+    {
+      "id": "el_auto",
+      "forms": [
+        "auto-"
+      ],
+      "meaning": "self",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[auto]graph",
+          "word": "autograph",
+          "gloss": "a person's own signature"
+        },
+        {
+          "bracket": "[auto]biography",
+          "word": "autobiography",
+          "gloss": "life story written by oneself"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:auto-"
+      ]
+    },
+    {
+      "id": "el_co",
+      "forms": [
+        "co-",
+        "con-"
+      ],
+      "meaning": "together",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[co]operate",
+          "word": "cooperate",
+          "gloss": "work together"
+        },
+        {
+          "bracket": "[con]nect",
+          "word": "connect",
+          "gloss": "join together"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:co-/con-"
+      ]
+    },
+    {
+      "id": "el_de",
+      "forms": [
+        "de-"
+      ],
+      "meaning": "down; remove",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[de]crease",
+          "word": "decrease",
+          "gloss": "become less"
+        },
+        {
+          "bracket": "[de]frost",
+          "word": "defrost",
+          "gloss": "remove ice"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:de-"
+      ]
+    },
+    {
+      "id": "el_ex",
+      "forms": [
+        "ex-"
+      ],
+      "meaning": "out; former",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[ex]port",
+          "word": "export",
+          "gloss": "send out"
+        },
+        {
+          "bracket": "[ex]clude",
+          "word": "exclude",
+          "gloss": "shut out"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:ex-"
+      ]
+    },
+    {
+      "id": "el_fore",
+      "forms": [
+        "fore-"
+      ],
+      "meaning": "ahead of time; before",
+      "kind": "p",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "[fore]cast",
+          "word": "forecast",
+          "gloss": "predict"
+        },
+        {
+          "bracket": "[fore]head",
+          "word": "forehead",
+          "gloss": "front of the head"
+        },
+        {
+          "bracket": "[fore]bode",
+          "word": "forebode",
+          "gloss": "portend"
+        },
+        {
+          "bracket": "[fore]stall",
+          "word": "forestall",
+          "gloss": "prevent by acting first"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:fore-",
+        "e:2:fore-"
+      ]
+    },
+    {
+      "id": "el_non",
+      "forms": [
+        "non-"
+      ],
+      "meaning": "lacking; not",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[non]sense",
+          "word": "nonsense",
+          "gloss": "meaningless words"
+        },
+        {
+          "bracket": "[non]fiction",
+          "word": "nonfiction",
+          "gloss": "true writing"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:non-"
+      ]
+    },
+    {
+      "id": "el_post",
+      "forms": [
+        "post-"
+      ],
+      "meaning": "after",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[post]war",
+          "word": "postwar",
+          "gloss": "after a war"
+        },
+        {
+          "bracket": "[post]pone",
+          "word": "postpone",
+          "gloss": "delay until later"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:post-"
+      ]
+    },
+    {
+      "id": "el_pro",
+      "forms": [
+        "pro-"
+      ],
+      "meaning": "forward; in favor",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[pro]gress",
+          "word": "progress",
+          "gloss": "move forward"
+        },
+        {
+          "bracket": "[pro]pose",
+          "word": "propose",
+          "gloss": "put forward"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:pro-"
+      ]
+    },
+    {
+      "id": "el_tele",
+      "forms": [
+        "tele-"
+      ],
+      "meaning": "far",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[tele]phone",
+          "word": "telephone",
+          "gloss": "far sound"
+        },
+        {
+          "bracket": "[tele]scope",
+          "word": "telescope",
+          "gloss": "far-seeing instrument"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:tele-"
+      ]
+    },
+    {
+      "id": "el_trans",
+      "forms": [
+        "trans-",
+        "tra-"
+      ],
+      "meaning": "across",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[trans]port",
+          "word": "transport",
+          "gloss": "carry across"
+        },
+        {
+          "bracket": "[trans]late",
+          "word": "translate",
+          "gloss": "carry meaning across languages"
+        },
+        {
+          "bracket": "[trans]gress",
+          "word": "transgress",
+          "gloss": "overstep a limit"
+        },
+        {
+          "bracket": "[tra]duce",
+          "word": "traduce",
+          "gloss": "slander"
+        }
+      ],
+      "legacyKeys": [
+        "e:14:trans-",
+        "e:0:trans-/tra-"
+      ]
+    },
+    {
+      "id": "el_al",
+      "forms": [
+        "-al"
+      ],
+      "meaning": "relating to",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "music[al]",
+          "word": "musical",
+          "gloss": "relating to music"
+        },
+        {
+          "bracket": "nation[al]",
+          "word": "national",
+          "gloss": "relating to a nation"
+        }
+      ],
+      "legacyKeys": [
+        "e:15:-al"
+      ]
+    },
+    {
+      "id": "el_en",
+      "forms": [
+        "-en"
+      ],
+      "meaning": "cause to be",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "wid[en]",
+          "word": "widen",
+          "gloss": "make wide"
+        },
+        {
+          "bracket": "short[en]",
+          "word": "shorten",
+          "gloss": "make short"
+        }
+      ],
+      "legacyKeys": [
+        "e:15:-en"
+      ]
+    },
+    {
+      "id": "el_hood",
+      "forms": [
+        "-hood"
+      ],
+      "meaning": "time; condition",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "child[hood]",
+          "word": "childhood",
+          "gloss": "years as a child"
+        },
+        {
+          "bracket": "neighbor[hood]",
+          "word": "neighborhood",
+          "gloss": "local area"
+        }
+      ],
+      "legacyKeys": [
+        "e:15:-hood"
+      ]
+    },
+    {
+      "id": "el_ism",
+      "forms": [
+        "-ism"
+      ],
+      "meaning": "belief; system",
+      "kind": "s",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "tour[ism]",
+          "word": "tourism",
+          "gloss": "business of travel"
+        },
+        {
+          "bracket": "real[ism]",
+          "word": "realism",
+          "gloss": "view that stresses fact"
+        }
+      ],
+      "legacyKeys": [
+        "e:15:-ism"
+      ]
+    },
+    {
+      "id": "el_ity",
+      "forms": [
+        "-ity"
+      ],
+      "meaning": "quality of",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "abil[ity]",
+          "word": "ability",
+          "gloss": "quality of being able"
+        },
+        {
+          "bracket": "real[ity]",
+          "word": "reality",
+          "gloss": "quality of being real"
+        }
+      ],
+      "legacyKeys": [
+        "e:15:-ity"
+      ]
+    },
+    {
+      "id": "el_ive",
+      "forms": [
+        "-ive"
+      ],
+      "meaning": "tending to",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "act[ive]",
+          "word": "active",
+          "gloss": "tending to act"
+        },
+        {
+          "bracket": "posit[ive]",
+          "word": "positive",
+          "gloss": "tending to affirm"
+        }
+      ],
+      "legacyKeys": [
+        "e:15:-ive"
+      ]
+    },
+    {
+      "id": "el_ize",
+      "forms": [
+        "-ize",
+        "-ify"
+      ],
+      "meaning": "make; become",
+      "kind": "s",
+      "origins": [
+        "greek",
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "real[ize]",
+          "word": "realize",
+          "gloss": "grasp fully"
+        },
+        {
+          "bracket": "simpl[ify]",
+          "word": "simplify",
+          "gloss": "make simple"
+        }
+      ],
+      "legacyKeys": [
+        "e:15:-ize/-ify"
+      ]
+    },
+    {
+      "id": "el_ology",
+      "forms": [
+        "-ology"
+      ],
+      "meaning": "study of",
+      "kind": "s",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "zo[ology]",
+          "word": "zoology",
+          "gloss": "study of animals"
+        },
+        {
+          "bracket": "psych[ology]",
+          "word": "psychology",
+          "gloss": "study of the mind"
+        },
+        {
+          "bracket": "etym[ology]",
+          "word": "etymology",
+          "gloss": "study of word origins"
+        },
+        {
+          "bracket": "ornith[ology]",
+          "word": "ornithology",
+          "gloss": "study of birds"
+        }
+      ],
+      "legacyKeys": [
+        "e:15:-ology",
+        "e:9:-ology"
+      ]
+    },
+    {
+      "id": "el_ous",
+      "forms": [
+        "-ous"
+      ],
+      "meaning": "having; full of",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "fam[ous]",
+          "word": "famous",
+          "gloss": "having fame"
+        },
+        {
+          "bracket": "danger[ous]",
+          "word": "dangerous",
+          "gloss": "full of danger"
+        }
+      ],
+      "legacyKeys": [
+        "e:15:-ous"
+      ]
+    },
+    {
+      "id": "el_ship",
+      "forms": [
+        "-ship"
+      ],
+      "meaning": "state; skill",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "friend[ship]",
+          "word": "friendship",
+          "gloss": "bond of friends"
+        },
+        {
+          "bracket": "leader[ship]",
+          "word": "leadership",
+          "gloss": "ability to lead"
+        }
+      ],
+      "legacyKeys": [
+        "e:15:-ship"
+      ]
+    },
+    {
+      "id": "el_ced",
+      "forms": [
+        "ced",
+        "ceed"
+      ],
+      "meaning": "go; yield",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "pro[ceed]",
+          "word": "proceed",
+          "gloss": "go forward"
+        },
+        {
+          "bracket": "suc[ceed]",
+          "word": "succeed",
+          "gloss": "achieve one's aim"
+        }
+      ],
+      "legacyKeys": [
+        "e:16:ced/ceed"
+      ]
+    },
+    {
+      "id": "el_cred",
+      "forms": [
+        "cred"
+      ],
+      "meaning": "believe",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[cred]it",
+          "word": "credit",
+          "gloss": "trust"
+        },
+        {
+          "bracket": "in[cred]ible",
+          "word": "incredible",
+          "gloss": "hard to believe"
+        }
+      ],
+      "legacyKeys": [
+        "e:16:cred"
+      ]
+    },
+    {
+      "id": "el_duc",
+      "forms": [
+        "duc"
+      ],
+      "meaning": "lead",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "pro[duc]e",
+          "word": "produce",
+          "gloss": "bring forth"
+        },
+        {
+          "bracket": "e[duc]ate",
+          "word": "educate",
+          "gloss": "lead out of ignorance"
+        }
+      ],
+      "legacyKeys": [
+        "e:16:duc"
+      ]
+    },
+    {
+      "id": "el_fer",
+      "forms": [
+        "fer"
+      ],
+      "meaning": "bear; carry across",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "trans[fer]",
+          "word": "transfer",
+          "gloss": "move across"
+        },
+        {
+          "bracket": "re[fer]",
+          "word": "refer",
+          "gloss": "direct to a source"
+        }
+      ],
+      "legacyKeys": [
+        "e:16:fer"
+      ]
+    },
+    {
+      "id": "el_fin",
+      "forms": [
+        "fin"
+      ],
+      "meaning": "end",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[fin]ish",
+          "word": "finish",
+          "gloss": "come to an end"
+        },
+        {
+          "bracket": "in[fin]ite",
+          "word": "infinite",
+          "gloss": "without end"
+        }
+      ],
+      "legacyKeys": [
+        "e:16:fin"
+      ]
+    },
+    {
+      "id": "el_mit",
+      "forms": [
+        "mit",
+        "miss"
+      ],
+      "meaning": "send",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "sub[mit]",
+          "word": "submit",
+          "gloss": "yield to authority"
+        },
+        {
+          "bracket": "[miss]ion",
+          "word": "mission",
+          "gloss": "task one is sent on"
+        }
+      ],
+      "legacyKeys": [
+        "e:16:mit/miss"
+      ]
+    },
+    {
+      "id": "el_pend",
+      "forms": [
+        "pend"
+      ],
+      "meaning": "hang",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "de[pend]",
+          "word": "depend",
+          "gloss": "rely on"
+        },
+        {
+          "bracket": "sus[pend]",
+          "word": "suspend",
+          "gloss": "hang up"
+        }
+      ],
+      "legacyKeys": [
+        "e:16:pend"
+      ]
+    },
+    {
+      "id": "el_press",
+      "forms": [
+        "press"
+      ],
+      "meaning": "push",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "im[press]",
+          "word": "impress",
+          "gloss": "affect strongly"
+        },
+        {
+          "bracket": "de[press]",
+          "word": "depress",
+          "gloss": "push down"
+        }
+      ],
+      "legacyKeys": [
+        "e:16:press"
+      ]
+    },
+    {
+      "id": "el_vert",
+      "forms": [
+        "vert",
+        "vers"
+      ],
+      "meaning": "turn",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "con[vert]",
+          "word": "convert",
+          "gloss": "turn into something else"
+        },
+        {
+          "bracket": "[vers]ion",
+          "word": "version",
+          "gloss": "a particular form"
+        }
+      ],
+      "legacyKeys": [
+        "e:16:vert/vers"
+      ]
+    },
+    {
+      "id": "el_viv",
+      "forms": [
+        "viv",
+        "vit"
+      ],
+      "meaning": "live",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[viv]id",
+          "word": "vivid",
+          "gloss": "full of life"
+        },
+        {
+          "bracket": "[vit]al",
+          "word": "vital",
+          "gloss": "necessary to life"
+        }
+      ],
+      "legacyKeys": [
+        "e:16:viv/vit"
+      ]
+    },
+    {
+      "id": "el_aero",
+      "forms": [
+        "aero"
+      ],
+      "meaning": "air",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[aero]plane",
+          "word": "aeroplane",
+          "gloss": "air vehicle"
+        },
+        {
+          "bracket": "[aero]dynamics",
+          "word": "aerodynamics",
+          "gloss": "forces of moving air"
+        }
+      ],
+      "legacyKeys": [
+        "e:17:aero"
+      ]
+    },
+    {
+      "id": "el_astro",
+      "forms": [
+        "astro"
+      ],
+      "meaning": "star",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[astro]naut",
+          "word": "astronaut",
+          "gloss": "star traveler"
+        },
+        {
+          "bracket": "[astro]nomy",
+          "word": "astronomy",
+          "gloss": "study of stars"
+        }
+      ],
+      "legacyKeys": [
+        "e:17:astro"
+      ]
+    },
+    {
+      "id": "el_chrom",
+      "forms": [
+        "chrom"
+      ],
+      "meaning": "color",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "mono[chrom]e",
+          "word": "monochrome",
+          "gloss": "one-colored"
+        },
+        {
+          "bracket": "[chrom]atic",
+          "word": "chromatic",
+          "gloss": "relating to color"
+        }
+      ],
+      "legacyKeys": [
+        "e:17:chrom"
+      ]
+    },
+    {
+      "id": "el_cycl",
+      "forms": [
+        "cycl"
+      ],
+      "meaning": "circle",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "bi[cycl]e",
+          "word": "bicycle",
+          "gloss": "two-wheeler"
+        },
+        {
+          "bracket": "[cycl]one",
+          "word": "cyclone",
+          "gloss": "circling storm"
+        }
+      ],
+      "legacyKeys": [
+        "e:17:cycl"
+      ]
+    },
+    {
+      "id": "el_hydro",
+      "forms": [
+        "hydro"
+      ],
+      "meaning": "water",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[hydro]gen",
+          "word": "hydrogen",
+          "gloss": "water-forming element"
+        },
+        {
+          "bracket": "[hydro]power",
+          "word": "hydropower",
+          "gloss": "energy from water"
+        }
+      ],
+      "legacyKeys": [
+        "e:17:hydro"
+      ]
+    },
+    {
+      "id": "el_meter",
+      "forms": [
+        "meter"
+      ],
+      "meaning": "measure",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "thermo[meter]",
+          "word": "thermometer",
+          "gloss": "heat gauge"
+        },
+        {
+          "bracket": "kilo[meter]",
+          "word": "kilometer",
+          "gloss": "thousand metres"
+        }
+      ],
+      "legacyKeys": [
+        "e:17:meter"
+      ]
+    },
+    {
+      "id": "el_photo",
+      "forms": [
+        "photo"
+      ],
+      "meaning": "light",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[photo]synthesis",
+          "word": "photosynthesis",
+          "gloss": "making food using light"
+        },
+        {
+          "bracket": "[photo]copy",
+          "word": "photocopy",
+          "gloss": "copy made by light"
+        }
+      ],
+      "legacyKeys": [
+        "e:17:photo"
+      ]
+    },
+    {
+      "id": "el_psych",
+      "forms": [
+        "psych"
+      ],
+      "meaning": "mind",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[psych]ology",
+          "word": "psychology",
+          "gloss": "study of the mind"
+        },
+        {
+          "bracket": "[psych]iatrist",
+          "word": "psychiatrist",
+          "gloss": "doctor of the mind"
+        }
+      ],
+      "legacyKeys": [
+        "e:17:psych"
+      ]
+    },
+    {
+      "id": "el_scop",
+      "forms": [
+        "scop"
+      ],
+      "meaning": "look at",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "micro[scop]e",
+          "word": "microscope",
+          "gloss": "views tiny things"
+        },
+        {
+          "bracket": "tele[scop]e",
+          "word": "telescope",
+          "gloss": "views far things"
+        }
+      ],
+      "legacyKeys": [
+        "e:17:scop"
+      ]
+    },
+    {
+      "id": "el_therm",
+      "forms": [
+        "therm"
+      ],
+      "meaning": "heat",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[therm]ometer",
+          "word": "thermometer",
+          "gloss": "gauge of heat"
+        },
+        {
+          "bracket": "[therm]al",
+          "word": "thermal",
+          "gloss": "relating to heat"
+        }
+      ],
+      "legacyKeys": [
+        "e:17:therm"
+      ]
+    },
+    {
+      "id": "el_ad",
+      "forms": [
+        "ad-",
+        "ac-",
+        "ap-",
+        "at-"
+      ],
+      "meaning": "toward; to",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[ad]here",
+          "word": "adhere",
+          "gloss": "stick to"
+        },
+        {
+          "bracket": "[ac]cumulate",
+          "word": "accumulate",
+          "gloss": "pile up"
+        },
+        {
+          "bracket": "[ap]pease",
+          "word": "appease",
+          "gloss": "calm down"
+        }
+      ],
+      "legacyKeys": [
+        "e:18:ad-/ac-/ap-/at-"
+      ]
+    },
+    {
+      "id": "el_com",
+      "forms": [
+        "com-",
+        "col-",
+        "cor-"
+      ],
+      "meaning": "with; thoroughly",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[col]laborate",
+          "word": "collaborate",
+          "gloss": "work together"
+        },
+        {
+          "bracket": "[cor]roborate",
+          "word": "corroborate",
+          "gloss": "confirm"
+        },
+        {
+          "bracket": "[com]press",
+          "word": "compress",
+          "gloss": "squeeze together"
+        }
+      ],
+      "legacyKeys": [
+        "e:18:com-/col-/cor-"
+      ]
+    },
+    {
+      "id": "el_dif",
+      "forms": [
+        "dif-",
+        "di-"
+      ],
+      "meaning": "apart",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[dif]fuse",
+          "word": "diffuse",
+          "gloss": "spread out"
+        },
+        {
+          "bracket": "[dif]fer",
+          "word": "differ",
+          "gloss": "be unlike"
+        },
+        {
+          "bracket": "[di]vert",
+          "word": "divert",
+          "gloss": "turn aside"
+        }
+      ],
+      "legacyKeys": [
+        "e:18:dif-/di-"
+      ]
+    },
+    {
+      "id": "el_ef",
+      "forms": [
+        "ef-",
+        "e-"
+      ],
+      "meaning": "out of",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[ef]face",
+          "word": "efface",
+          "gloss": "rub out"
+        },
+        {
+          "bracket": "[e]rode",
+          "word": "erode",
+          "gloss": "wear away"
+        },
+        {
+          "bracket": "[e]merge",
+          "word": "emerge",
+          "gloss": "come out"
+        }
+      ],
+      "legacyKeys": [
+        "e:18:ef-/e-"
+      ]
+    },
+    {
+      "id": "el_il",
+      "forms": [
+        "il-",
+        "ir-"
+      ],
+      "meaning": "not (before l, r)",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[il]legible",
+          "word": "illegible",
+          "gloss": "unreadable"
+        },
+        {
+          "bracket": "[ir]relevant",
+          "word": "irrelevant",
+          "gloss": "not pertinent"
+        },
+        {
+          "bracket": "[il]logical",
+          "word": "illogical",
+          "gloss": "against reason"
+        }
+      ],
+      "legacyKeys": [
+        "e:18:il-/ir-"
+      ]
+    },
+    {
+      "id": "el_in_into",
+      "forms": [
+        "in-",
+        "im-",
+        "en-"
+      ],
+      "meaning": "in; into",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[im]merse",
+          "word": "immerse",
+          "gloss": "dip into"
+        },
+        {
+          "bracket": "[in]cursion",
+          "word": "incursion",
+          "gloss": "hostile entry"
+        },
+        {
+          "bracket": "[en]trench",
+          "word": "entrench",
+          "gloss": "fix firmly in place"
+        }
+      ],
+      "legacyKeys": [
+        "e:18:in-/im-/en-"
+      ]
+    },
+    {
+      "id": "el_intra",
+      "forms": [
+        "intra-",
+        "intro-"
+      ],
+      "meaning": "within",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[intra]venous",
+          "word": "intravenous",
+          "gloss": "within a vein"
+        },
+        {
+          "bracket": "[intro]spect",
+          "word": "introspect",
+          "gloss": "look within"
+        },
+        {
+          "bracket": "[intra]mural",
+          "word": "intramural",
+          "gloss": "within walls"
+        }
+      ],
+      "legacyKeys": [
+        "e:18:intra-/intro-"
+      ]
+    },
+    {
+      "id": "el_op",
+      "forms": [
+        "op-",
+        "oc-",
+        "of-"
+      ],
+      "meaning": "against; in the way",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[op]press",
+          "word": "oppress",
+          "gloss": "weigh down harshly"
+        },
+        {
+          "bracket": "[oc]clude",
+          "word": "occlude",
+          "gloss": "block"
+        },
+        {
+          "bracket": "[of]fend",
+          "word": "offend",
+          "gloss": "strike against"
+        }
+      ],
+      "legacyKeys": [
+        "e:18:op-/oc-/of-"
+      ]
+    },
+    {
+      "id": "el_se",
+      "forms": [
+        "se-"
+      ],
+      "meaning": "aside; away",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[se]cede",
+          "word": "secede",
+          "gloss": "withdraw formally"
+        },
+        {
+          "bracket": "[se]gregate",
+          "word": "segregate",
+          "gloss": "set apart"
+        },
+        {
+          "bracket": "[se]duce",
+          "word": "seduce",
+          "gloss": "lead astray"
+        }
+      ],
+      "legacyKeys": [
+        "e:18:se-"
+      ]
+    },
+    {
+      "id": "el_sup",
+      "forms": [
+        "sup-",
+        "suc-",
+        "suf-"
+      ],
+      "meaning": "under; up from below",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[sup]press",
+          "word": "suppress",
+          "gloss": "hold down"
+        },
+        {
+          "bracket": "[suc]cumb",
+          "word": "succumb",
+          "gloss": "yield"
+        },
+        {
+          "bracket": "[suf]fice",
+          "word": "suffice",
+          "gloss": "be enough"
+        }
+      ],
+      "legacyKeys": [
+        "e:18:sup-/suc-/suf-"
+      ]
+    },
+    {
+      "id": "el_cap",
+      "forms": [
+        "cap",
+        "cept",
+        "ceive"
+      ],
+      "meaning": "take; seize",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[cap]ture",
+          "word": "capture",
+          "gloss": "seize"
+        },
+        {
+          "bracket": "ac[cept]",
+          "word": "accept",
+          "gloss": "take toward oneself"
+        },
+        {
+          "bracket": "re[ceive]",
+          "word": "receive",
+          "gloss": "take back"
+        }
+      ],
+      "legacyKeys": [
+        "e:19:cap/cept/ceive"
+      ]
+    },
+    {
+      "id": "el_flect",
+      "forms": [
+        "flect",
+        "flex"
+      ],
+      "meaning": "bend",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "re[flect]",
+          "word": "reflect",
+          "gloss": "bend back"
+        },
+        {
+          "bracket": "[flex]ible",
+          "word": "flexible",
+          "gloss": "able to bend"
+        },
+        {
+          "bracket": "de[flect]",
+          "word": "deflect",
+          "gloss": "bend aside"
+        }
+      ],
+      "legacyKeys": [
+        "e:19:flect/flex"
+      ]
+    },
+    {
+      "id": "el_gress",
+      "forms": [
+        "gress",
+        "grad"
+      ],
+      "meaning": "step",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "pro[gress]",
+          "word": "progress",
+          "gloss": "step forward"
+        },
+        {
+          "bracket": "[grad]ual",
+          "word": "gradual",
+          "gloss": "step by step"
+        },
+        {
+          "bracket": "de[grad]e",
+          "word": "degrade",
+          "gloss": "step down"
+        }
+      ],
+      "legacyKeys": [
+        "e:19:gress/grad"
+      ]
+    },
+    {
+      "id": "el_ject",
+      "forms": [
+        "ject"
+      ],
+      "meaning": "throw",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "pro[ject]",
+          "word": "project",
+          "gloss": "throw forward"
+        },
+        {
+          "bracket": "re[ject]",
+          "word": "reject",
+          "gloss": "throw back"
+        },
+        {
+          "bracket": "in[ject]",
+          "word": "inject",
+          "gloss": "force in"
+        }
+      ],
+      "legacyKeys": [
+        "e:19:ject"
+      ]
+    },
+    {
+      "id": "el_plic",
+      "forms": [
+        "plic",
+        "ply"
+      ],
+      "meaning": "fold",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "ap[ply]",
+          "word": "apply",
+          "gloss": "put to use"
+        },
+        {
+          "bracket": "com[plic]ated",
+          "word": "complicated",
+          "gloss": "folded together"
+        },
+        {
+          "bracket": "im[plic]it",
+          "word": "implicit",
+          "gloss": "implied"
+        }
+      ],
+      "legacyKeys": [
+        "e:19:plic/ply"
+      ]
+    },
+    {
+      "id": "el_rupt",
+      "forms": [
+        "rupt"
+      ],
+      "meaning": "break",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "e[rupt]",
+          "word": "erupt",
+          "gloss": "burst out"
+        },
+        {
+          "bracket": "inter[rupt]",
+          "word": "interrupt",
+          "gloss": "break into"
+        },
+        {
+          "bracket": "ab[rupt]",
+          "word": "abrupt",
+          "gloss": "broken off"
+        }
+      ],
+      "legacyKeys": [
+        "e:19:rupt"
+      ]
+    },
+    {
+      "id": "el_sci",
+      "forms": [
+        "sci"
+      ],
+      "meaning": "know",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[sci]ence",
+          "word": "science",
+          "gloss": "systematic knowledge"
+        },
+        {
+          "bracket": "con[sci]ence",
+          "word": "conscience",
+          "gloss": "inner sense of right"
+        },
+        {
+          "bracket": "pre[sci]ent",
+          "word": "prescient",
+          "gloss": "having foreknowledge"
+        }
+      ],
+      "legacyKeys": [
+        "e:19:sci"
+      ]
+    },
+    {
+      "id": "el_spir",
+      "forms": [
+        "spir"
+      ],
+      "meaning": "breathe",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "in[spir]e",
+          "word": "inspire",
+          "gloss": "breathe life into"
+        },
+        {
+          "bracket": "re[spir]ation",
+          "word": "respiration",
+          "gloss": "breathing"
+        },
+        {
+          "bracket": "con[spir]e",
+          "word": "conspire",
+          "gloss": "plot together"
+        }
+      ],
+      "legacyKeys": [
+        "e:19:spir"
+      ]
+    },
+    {
+      "id": "el_tract",
+      "forms": [
+        "tract"
+      ],
+      "meaning": "pull; drag",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "at[tract]",
+          "word": "attract",
+          "gloss": "pull toward"
+        },
+        {
+          "bracket": "ex[tract]",
+          "word": "extract",
+          "gloss": "pull out"
+        },
+        {
+          "bracket": "sub[tract]",
+          "word": "subtract",
+          "gloss": "pull away"
+        }
+      ],
+      "legacyKeys": [
+        "e:19:tract"
+      ]
+    },
+    {
+      "id": "el_vis",
+      "forms": [
+        "vis",
+        "vid"
+      ],
+      "meaning": "see",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[vis]ible",
+          "word": "visible",
+          "gloss": "able to be seen"
+        },
+        {
+          "bracket": "e[vid]ent",
+          "word": "evident",
+          "gloss": "clear to see"
+        },
+        {
+          "bracket": "pro[vid]e",
+          "word": "provide",
+          "gloss": "see ahead"
+        }
+      ],
+      "legacyKeys": [
+        "e:19:vis/vid"
+      ]
+    },
+    {
+      "id": "el_gram",
+      "forms": [
+        "-gram"
+      ],
+      "meaning": "something written or drawn",
+      "kind": "s",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "tele[gram]",
+          "word": "telegram",
+          "gloss": "far message"
+        },
+        {
+          "bracket": "dia[gram]",
+          "word": "diagram",
+          "gloss": "drawn figure"
+        },
+        {
+          "bracket": "pro[gram]",
+          "word": "program",
+          "gloss": "written plan"
+        }
+      ],
+      "legacyKeys": [
+        "e:20:-gram"
+      ]
+    },
+    {
+      "id": "el_cardi",
+      "forms": [
+        "cardi"
+      ],
+      "meaning": "heart",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[cardi]ac",
+          "word": "cardiac",
+          "gloss": "of the heart"
+        },
+        {
+          "bracket": "[cardi]ology",
+          "word": "cardiology",
+          "gloss": "study of the heart"
+        },
+        {
+          "bracket": "[cardi]ogram",
+          "word": "cardiogram",
+          "gloss": "record of the heart"
+        }
+      ],
+      "legacyKeys": [
+        "e:20:cardi"
+      ]
+    },
+    {
+      "id": "el_derm",
+      "forms": [
+        "derm"
+      ],
+      "meaning": "skin",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[derm]atology",
+          "word": "dermatology",
+          "gloss": "study of skin"
+        },
+        {
+          "bracket": "epi[derm]is",
+          "word": "epidermis",
+          "gloss": "outer skin"
+        },
+        {
+          "bracket": "hypo[derm]ic",
+          "word": "hypodermic",
+          "gloss": "under the skin"
+        }
+      ],
+      "legacyKeys": [
+        "e:20:derm"
+      ]
+    },
+    {
+      "id": "el_gastr",
+      "forms": [
+        "gastr"
+      ],
+      "meaning": "stomach",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[gastr]itis",
+          "word": "gastritis",
+          "gloss": "stomach inflammation"
+        },
+        {
+          "bracket": "[gastr]onomy",
+          "word": "gastronomy",
+          "gloss": "art of good eating"
+        },
+        {
+          "bracket": "[gastr]ic",
+          "word": "gastric",
+          "gloss": "of the stomach"
+        }
+      ],
+      "legacyKeys": [
+        "e:20:gastr"
+      ]
+    },
+    {
+      "id": "el_hem",
+      "forms": [
+        "hem",
+        "hemo"
+      ],
+      "meaning": "blood",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[hemo]globin",
+          "word": "hemoglobin",
+          "gloss": "blood protein"
+        },
+        {
+          "bracket": "[hem]orrhage",
+          "word": "hemorrhage",
+          "gloss": "heavy bleeding"
+        },
+        {
+          "bracket": "[hemo]philia",
+          "word": "hemophilia",
+          "gloss": "bleeding disorder"
+        }
+      ],
+      "legacyKeys": [
+        "e:20:hem/hemo"
+      ]
+    },
+    {
+      "id": "el_neo",
+      "forms": [
+        "neo-"
+      ],
+      "meaning": "new",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[neo]logism",
+          "word": "neologism",
+          "gloss": "newly coined word"
+        },
+        {
+          "bracket": "[neo]lithic",
+          "word": "neolithic",
+          "gloss": "of the new stone age"
+        },
+        {
+          "bracket": "[neo]phyte",
+          "word": "neophyte",
+          "gloss": "new convert"
+        }
+      ],
+      "legacyKeys": [
+        "e:20:neo-"
+      ]
+    },
+    {
+      "id": "el_neur",
+      "forms": [
+        "neur"
+      ],
+      "meaning": "nerve",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[neur]ology",
+          "word": "neurology",
+          "gloss": "study of nerves"
+        },
+        {
+          "bracket": "[neur]on",
+          "word": "neuron",
+          "gloss": "nerve cell"
+        },
+        {
+          "bracket": "[neur]al",
+          "word": "neural",
+          "gloss": "relating to nerves"
+        }
+      ],
+      "legacyKeys": [
+        "e:20:neur"
+      ]
+    },
+    {
+      "id": "el_ortho",
+      "forms": [
+        "ortho-"
+      ],
+      "meaning": "straight; correct",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[ortho]graphy",
+          "word": "orthography",
+          "gloss": "correct spelling"
+        },
+        {
+          "bracket": "[ortho]dontist",
+          "word": "orthodontist",
+          "gloss": "tooth straightener"
+        },
+        {
+          "bracket": "[ortho]gonal",
+          "word": "orthogonal",
+          "gloss": "perpendicular; having zero inner product"
+        }
+      ],
+      "legacyKeys": [
+        "e:20:ortho-"
+      ]
+    },
+    {
+      "id": "el_osteo",
+      "forms": [
+        "osteo"
+      ],
+      "meaning": "bone",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[osteo]porosis",
+          "word": "osteoporosis",
+          "gloss": "brittle-bone condition"
+        },
+        {
+          "bracket": "[osteo]path",
+          "word": "osteopath",
+          "gloss": "bone therapist"
+        },
+        {
+          "bracket": "[osteo]logy",
+          "word": "osteology",
+          "gloss": "study of bones"
+        }
+      ],
+      "legacyKeys": [
+        "e:20:osteo"
+      ]
+    },
+    {
+      "id": "el_pan",
+      "forms": [
+        "pan-"
+      ],
+      "meaning": "all",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[pan]orama",
+          "word": "panorama",
+          "gloss": "view of all"
+        },
+        {
+          "bracket": "[pan]acea",
+          "word": "panacea",
+          "gloss": "cure-all"
+        },
+        {
+          "bracket": "[pan]demic",
+          "word": "pandemic",
+          "gloss": "affecting all people"
+        }
+      ],
+      "legacyKeys": [
+        "e:20:pan-"
+      ]
+    },
+    {
+      "id": "el_age",
+      "forms": [
+        "-age"
+      ],
+      "meaning": "collection; result",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "pack[age]",
+          "word": "package",
+          "gloss": "wrapped items"
+        },
+        {
+          "bracket": "mile[age]",
+          "word": "mileage",
+          "gloss": "distance in miles"
+        },
+        {
+          "bracket": "voy[age]",
+          "word": "voyage",
+          "gloss": "long journey"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-age"
+      ]
+    },
+    {
+      "id": "el_ance",
+      "forms": [
+        "-ance",
+        "-ence"
+      ],
+      "meaning": "state; quality",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "import[ance]",
+          "word": "importance",
+          "gloss": "quality of mattering"
+        },
+        {
+          "bracket": "depend[ence]",
+          "word": "dependence",
+          "gloss": "state of relying"
+        },
+        {
+          "bracket": "resist[ance]",
+          "word": "resistance",
+          "gloss": "act of opposing"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-ance/-ence"
+      ]
+    },
+    {
+      "id": "el_ant",
+      "forms": [
+        "-ant",
+        "-ent"
+      ],
+      "meaning": "one who; being",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "assist[ant]",
+          "word": "assistant",
+          "gloss": "one who helps"
+        },
+        {
+          "bracket": "resid[ent]",
+          "word": "resident",
+          "gloss": "one who dwells"
+        },
+        {
+          "bracket": "stud[ent]",
+          "word": "student",
+          "gloss": "one who studies"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-ant/-ent"
+      ]
+    },
+    {
+      "id": "el_ary",
+      "forms": [
+        "-ary",
+        "-ery"
+      ],
+      "meaning": "place; relating to",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "libr[ary]",
+          "word": "library",
+          "gloss": "place for books"
+        },
+        {
+          "bracket": "element[ary]",
+          "word": "elementary",
+          "gloss": "relating to basics"
+        },
+        {
+          "bracket": "brew[ery]",
+          "word": "brewery",
+          "gloss": "place for brewing"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-ary/-ery"
+      ]
+    },
+    {
+      "id": "el_ate",
+      "forms": [
+        "-ate"
+      ],
+      "meaning": "make; having",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "activ[ate]",
+          "word": "activate",
+          "gloss": "make active"
+        },
+        {
+          "bracket": "fortun[ate]",
+          "word": "fortunate",
+          "gloss": "having luck"
+        },
+        {
+          "bracket": "separ[ate]",
+          "word": "separate",
+          "gloss": "set apart"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-ate"
+      ]
+    },
+    {
+      "id": "el_ee",
+      "forms": [
+        "-ee"
+      ],
+      "meaning": "recipient",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "employ[ee]",
+          "word": "employee",
+          "gloss": "one who is hired"
+        },
+        {
+          "bracket": "trust[ee]",
+          "word": "trustee",
+          "gloss": "one entrusted"
+        },
+        {
+          "bracket": "refug[ee]",
+          "word": "refugee",
+          "gloss": "one who flees"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-ee"
+      ]
+    },
+    {
+      "id": "el_ian",
+      "forms": [
+        "-ian"
+      ],
+      "meaning": "person of; relating to",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "music[ian]",
+          "word": "musician",
+          "gloss": "person skilled in music"
+        },
+        {
+          "bracket": "histor[ian]",
+          "word": "historian",
+          "gloss": "scholar of history"
+        },
+        {
+          "bracket": "Ital[ian]",
+          "word": "Italian",
+          "gloss": "of Italy"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-ian"
+      ]
+    },
+    {
+      "id": "el_ic",
+      "forms": [
+        "-ic",
+        "-ical"
+      ],
+      "meaning": "relating to",
+      "kind": "s",
+      "origins": [
+        "greek",
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "histor[ic]",
+          "word": "historic",
+          "gloss": "relating to history"
+        },
+        {
+          "bracket": "log[ical]",
+          "word": "logical",
+          "gloss": "relating to reason"
+        },
+        {
+          "bracket": "econom[ic]",
+          "word": "economic",
+          "gloss": "relating to the economy"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-ic/-ical"
+      ]
+    },
+    {
+      "id": "el_let",
+      "forms": [
+        "-let",
+        "-ette"
+      ],
+      "meaning": "small",
+      "kind": "s",
+      "origins": [
+        "other"
+      ],
+      "examples": [
+        {
+          "bracket": "book[let]",
+          "word": "booklet",
+          "gloss": "small book"
+        },
+        {
+          "bracket": "drop[let]",
+          "word": "droplet",
+          "gloss": "small drop"
+        },
+        {
+          "bracket": "cigar[ette]",
+          "word": "cigarette",
+          "gloss": "small cigar"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-let/-ette"
+      ]
+    },
+    {
+      "id": "el_ure",
+      "forms": [
+        "-ure"
+      ],
+      "meaning": "act; result",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "press[ure]",
+          "word": "pressure",
+          "gloss": "force applied"
+        },
+        {
+          "bracket": "fail[ure]",
+          "word": "failure",
+          "gloss": "lack of success"
+        },
+        {
+          "bracket": "clos[ure]",
+          "word": "closure",
+          "gloss": "act of closing"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-ure"
+      ]
+    },
+    {
+      "id": "el_ward",
+      "forms": [
+        "-ward",
+        "-wise"
+      ],
+      "meaning": "direction; manner",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "home[ward]",
+          "word": "homeward",
+          "gloss": "toward home"
+        },
+        {
+          "bracket": "clock[wise]",
+          "word": "clockwise",
+          "gloss": "in clock direction"
+        },
+        {
+          "bracket": "like[wise]",
+          "word": "likewise",
+          "gloss": "in the same way"
+        }
+      ],
+      "legacyKeys": [
+        "e:21:-ward/-wise"
+      ]
+    },
+    {
+      "id": "el_ab",
+      "forms": [
+        "ab-",
+        "abs-"
+      ],
+      "meaning": "away from",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[ab]jure",
+          "word": "abjure",
+          "gloss": "renounce solemnly"
+        },
+        {
+          "bracket": "[abs]tain",
+          "word": "abstain",
+          "gloss": "refrain deliberately"
+        }
+      ],
+      "legacyKeys": [
+        "e:0:ab-/abs-"
+      ]
+    },
+    {
+      "id": "el_ambi",
+      "forms": [
+        "ambi-"
+      ],
+      "meaning": "both; around",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[ambi]valent",
+          "word": "ambivalent",
+          "gloss": "torn between opposing feelings"
+        },
+        {
+          "bracket": "[ambi]ent",
+          "word": "ambient",
+          "gloss": "surrounding"
+        }
+      ],
+      "legacyKeys": [
+        "e:0:ambi-"
+      ]
+    },
+    {
+      "id": "el_ante",
+      "forms": [
+        "ante-"
+      ],
+      "meaning": "before",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[ante]diluvian",
+          "word": "antediluvian",
+          "gloss": "hopelessly antiquated"
+        },
+        {
+          "bracket": "[ante]cedent",
+          "word": "antecedent",
+          "gloss": "a preceding event"
+        }
+      ],
+      "legacyKeys": [
+        "e:0:ante-"
+      ]
+    },
+    {
+      "id": "el_circum",
+      "forms": [
+        "circum-"
+      ],
+      "meaning": "around",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[circum]locution",
+          "word": "circumlocution",
+          "gloss": "roundabout speech"
+        },
+        {
+          "bracket": "[circum]spect",
+          "word": "circumspect",
+          "gloss": "wary"
+        }
+      ],
+      "legacyKeys": [
+        "e:0:circum-"
+      ]
+    },
+    {
+      "id": "el_contra",
+      "forms": [
+        "contra-"
+      ],
+      "meaning": "against",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[contra]vene",
+          "word": "contravene",
+          "gloss": "violate a rule"
+        },
+        {
+          "bracket": "[contra]band",
+          "word": "contraband",
+          "gloss": "smuggled goods"
+        }
+      ],
+      "legacyKeys": [
+        "e:0:contra-"
+      ]
+    },
+    {
+      "id": "el_extra",
+      "forms": [
+        "extra-"
+      ],
+      "meaning": "beyond; outside",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[extra]neous",
+          "word": "extraneous",
+          "gloss": "irrelevant"
+        },
+        {
+          "bracket": "[extra]polate",
+          "word": "extrapolate",
+          "gloss": "infer beyond the known data"
+        }
+      ],
+      "legacyKeys": [
+        "e:0:extra-"
+      ]
+    },
+    {
+      "id": "el_ob",
+      "forms": [
+        "ob-"
+      ],
+      "meaning": "against; in the way of",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[ob]fuscate",
+          "word": "obfuscate",
+          "gloss": "deliberately obscure"
+        },
+        {
+          "bracket": "[ob]streperous",
+          "word": "obstreperous",
+          "gloss": "noisily defiant"
+        }
+      ],
+      "legacyKeys": [
+        "e:0:ob-"
+      ]
+    },
+    {
+      "id": "el_per",
+      "forms": [
+        "per-"
+      ],
+      "meaning": "through; thoroughly",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[per]vade",
+          "word": "pervade",
+          "gloss": "spread throughout"
+        },
+        {
+          "bracket": "[per]spicacious",
+          "word": "perspicacious",
+          "gloss": "shrewd"
+        }
+      ],
+      "legacyKeys": [
+        "e:0:per-"
+      ]
+    },
+    {
+      "id": "el_retro",
+      "forms": [
+        "retro-"
+      ],
+      "meaning": "backward",
+      "kind": "p",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[retro]grade",
+          "word": "retrograde",
+          "gloss": "declining"
+        },
+        {
+          "bracket": "[retro]spective",
+          "word": "retrospective",
+          "gloss": "looking back"
+        }
+      ],
+      "legacyKeys": [
+        "e:0:retro-"
+      ]
+    },
+    {
+      "id": "el_a",
+      "forms": [
+        "a-",
+        "an-"
+      ],
+      "meaning": "without; not",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[a]pathy",
+          "word": "apathy",
+          "gloss": "lack of feeling"
+        },
+        {
+          "bracket": "[an]odyne",
+          "word": "anodyne",
+          "gloss": "pain-relieving"
+        }
+      ],
+      "legacyKeys": [
+        "e:1:a-/an-"
+      ]
+    },
+    {
+      "id": "el_cata",
+      "forms": [
+        "cata-"
+      ],
+      "meaning": "down; completely",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[cata]strophe",
+          "word": "catastrophe",
+          "gloss": "sudden disaster"
+        },
+        {
+          "bracket": "[cata]clysm",
+          "word": "cataclysm",
+          "gloss": "violent upheaval"
+        }
+      ],
+      "legacyKeys": [
+        "e:1:cata-"
+      ]
+    },
+    {
+      "id": "el_dia",
+      "forms": [
+        "dia-"
+      ],
+      "meaning": "through; apart",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[dia]phanous",
+          "word": "diaphanous",
+          "gloss": "sheer and translucent"
+        },
+        {
+          "bracket": "[dia]spora",
+          "word": "diaspora",
+          "gloss": "scattering of a people"
+        }
+      ],
+      "legacyKeys": [
+        "e:1:dia-"
+      ]
+    },
+    {
+      "id": "el_epi",
+      "forms": [
+        "epi-"
+      ],
+      "meaning": "upon; after",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[epi]taph",
+          "word": "epitaph",
+          "gloss": "tomb inscription"
+        },
+        {
+          "bracket": "[epi]gram",
+          "word": "epigram",
+          "gloss": "short witty saying"
+        }
+      ],
+      "legacyKeys": [
+        "e:1:epi-"
+      ]
+    },
+    {
+      "id": "el_hyper",
+      "forms": [
+        "hyper-"
+      ],
+      "meaning": "over; excessive",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[hyper]bole",
+          "word": "hyperbole",
+          "gloss": "deliberate exaggeration"
+        },
+        {
+          "bracket": "[hyper]trophy",
+          "word": "hypertrophy",
+          "gloss": "abnormal enlargement"
+        }
+      ],
+      "legacyKeys": [
+        "e:1:hyper-"
+      ]
+    },
+    {
+      "id": "el_hypo",
+      "forms": [
+        "hypo-"
+      ],
+      "meaning": "under; below",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[hypo]crisy",
+          "word": "hypocrisy",
+          "gloss": "feigned virtue"
+        },
+        {
+          "bracket": "[hypo]thetical",
+          "word": "hypothetical",
+          "gloss": "supposed"
+        }
+      ],
+      "legacyKeys": [
+        "e:1:hypo-"
+      ]
+    },
+    {
+      "id": "el_meta",
+      "forms": [
+        "meta-"
+      ],
+      "meaning": "beyond; change",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[meta]phor",
+          "word": "metaphor",
+          "gloss": "figurative transfer"
+        },
+        {
+          "bracket": "[meta]morphosis",
+          "word": "metamorphosis",
+          "gloss": "transformation"
+        }
+      ],
+      "legacyKeys": [
+        "e:1:meta-"
+      ]
+    },
+    {
+      "id": "el_para",
+      "forms": [
+        "para-"
+      ],
+      "meaning": "beside; beyond",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[para]digm",
+          "word": "paradigm",
+          "gloss": "model pattern"
+        },
+        {
+          "bracket": "[para]phrase",
+          "word": "paraphrase",
+          "gloss": "restate in other words"
+        }
+      ],
+      "legacyKeys": [
+        "e:1:para-"
+      ]
+    },
+    {
+      "id": "el_peri",
+      "forms": [
+        "peri-"
+      ],
+      "meaning": "around",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[peri]phrasis",
+          "word": "periphrasis",
+          "gloss": "circumlocution"
+        },
+        {
+          "bracket": "[peri]pheral",
+          "word": "peripheral",
+          "gloss": "marginal"
+        }
+      ],
+      "legacyKeys": [
+        "e:1:peri-"
+      ]
+    },
+    {
+      "id": "el_syn",
+      "forms": [
+        "syn-",
+        "sym-"
+      ],
+      "meaning": "together",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[syn]thesis",
+          "word": "synthesis",
+          "gloss": "combination"
+        },
+        {
+          "bracket": "[sym]biosis",
+          "word": "symbiosis",
+          "gloss": "living together"
+        }
+      ],
+      "legacyKeys": [
+        "e:1:syn-/sym-"
+      ]
+    },
+    {
+      "id": "el_ambul",
+      "forms": [
+        "ambul"
+      ],
+      "meaning": "walk",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[ambul]atory",
+          "word": "ambulatory",
+          "gloss": "able to walk"
+        },
+        {
+          "bracket": "per[ambul]ate",
+          "word": "perambulate",
+          "gloss": "stroll through"
+        }
+      ],
+      "legacyKeys": [
+        "e:3:ambul"
+      ]
+    },
+    {
+      "id": "el_anim",
+      "forms": [
+        "anim"
+      ],
+      "meaning": "spirit; mind",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[anim]osity",
+          "word": "animosity",
+          "gloss": "hostility"
+        },
+        {
+          "bracket": "magn[anim]ous",
+          "word": "magnanimous",
+          "gloss": "noble-minded"
+        }
+      ],
+      "legacyKeys": [
+        "e:3:anim"
+      ]
+    },
+    {
+      "id": "el_bell",
+      "forms": [
+        "bell",
+        "belli"
+      ],
+      "meaning": "war",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[belli]gerent",
+          "word": "belligerent",
+          "gloss": "hostile"
+        },
+        {
+          "bracket": "ante[bell]um",
+          "word": "antebellum",
+          "gloss": "before the war"
+        }
+      ],
+      "legacyKeys": [
+        "e:3:bell/belli"
+      ]
+    },
+    {
+      "id": "el_cad",
+      "forms": [
+        "cad",
+        "cid"
+      ],
+      "meaning": "fall",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "de[cad]ence",
+          "word": "decadence",
+          "gloss": "decline"
+        },
+        {
+          "bracket": "de[cid]uous",
+          "word": "deciduous",
+          "gloss": "shedding leaves"
+        }
+      ],
+      "legacyKeys": [
+        "e:3:cad/cid"
+      ]
+    },
+    {
+      "id": "el_capit",
+      "forms": [
+        "capit"
+      ],
+      "meaning": "head",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[capit]ulate",
+          "word": "capitulate",
+          "gloss": "surrender"
+        },
+        {
+          "bracket": "de[capit]ate",
+          "word": "decapitate",
+          "gloss": "behead"
+        }
+      ],
+      "legacyKeys": [
+        "e:3:capit"
+      ]
+    },
+    {
+      "id": "el_clud",
+      "forms": [
+        "clud",
+        "clus"
+      ],
+      "meaning": "shut",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "se[clud]e",
+          "word": "seclude",
+          "gloss": "isolate"
+        },
+        {
+          "bracket": "pre[clud]e",
+          "word": "preclude",
+          "gloss": "make impossible"
+        }
+      ],
+      "legacyKeys": [
+        "e:3:clud/clus"
+      ]
+    },
+    {
+      "id": "el_cord",
+      "forms": [
+        "cord"
+      ],
+      "meaning": "heart",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "con[cord]",
+          "word": "concord",
+          "gloss": "harmony"
+        },
+        {
+          "bracket": "[cord]ial",
+          "word": "cordial",
+          "gloss": "warm"
+        }
+      ],
+      "legacyKeys": [
+        "e:3:cord"
+      ]
+    },
+    {
+      "id": "el_culp",
+      "forms": [
+        "culp"
+      ],
+      "meaning": "blame",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[culp]able",
+          "word": "culpable",
+          "gloss": "deserving blame"
+        },
+        {
+          "bracket": "ex[culp]ate",
+          "word": "exculpate",
+          "gloss": "clear of blame"
+        }
+      ],
+      "legacyKeys": [
+        "e:3:culp"
+      ]
+    },
+    {
+      "id": "el_dur",
+      "forms": [
+        "dur"
+      ],
+      "meaning": "hard; lasting",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[dur]ess",
+          "word": "duress",
+          "gloss": "coercion"
+        },
+        {
+          "bracket": "ob[dur]ate",
+          "word": "obdurate",
+          "gloss": "stubborn"
+        }
+      ],
+      "legacyKeys": [
+        "e:3:dur"
+      ]
+    },
+    {
+      "id": "el_equ",
+      "forms": [
+        "equ"
+      ],
+      "meaning": "even; equal",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[equ]itable",
+          "word": "equitable",
+          "gloss": "fair"
+        },
+        {
+          "bracket": "[equ]animity",
+          "word": "equanimity",
+          "gloss": "composure"
+        }
+      ],
+      "legacyKeys": [
+        "e:3:equ"
+      ]
+    },
+    {
+      "id": "el_anthrop",
+      "forms": [
+        "anthrop"
+      ],
+      "meaning": "human",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "mis[anthrop]e",
+          "word": "misanthrope",
+          "gloss": "hater of humankind"
+        },
+        {
+          "bracket": "[anthrop]ology",
+          "word": "anthropology",
+          "gloss": "study of humanity"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:anthrop"
+      ]
+    },
+    {
+      "id": "el_arch",
+      "forms": [
+        "arch"
+      ],
+      "meaning": "first; rule",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[arch]etype",
+          "word": "archetype",
+          "gloss": "original model"
+        },
+        {
+          "bracket": "olig[arch]y",
+          "word": "oligarchy",
+          "gloss": "rule by a few"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:arch"
+      ]
+    },
+    {
+      "id": "el_chron",
+      "forms": [
+        "chron"
+      ],
+      "meaning": "time",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "ana[chron]ism",
+          "word": "anachronism",
+          "gloss": "thing out of its time"
+        },
+        {
+          "bracket": "syn[chron]ous",
+          "word": "synchronous",
+          "gloss": "simultaneous"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:chron"
+      ]
+    },
+    {
+      "id": "el_cosm",
+      "forms": [
+        "cosm"
+      ],
+      "meaning": "order; universe",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[cosm]opolitan",
+          "word": "cosmopolitan",
+          "gloss": "worldly"
+        },
+        {
+          "bracket": "micro[cosm]",
+          "word": "microcosm",
+          "gloss": "small-scale world"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:cosm"
+      ]
+    },
+    {
+      "id": "el_crat",
+      "forms": [
+        "crat"
+      ],
+      "meaning": "power; rule",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "auto[crat]",
+          "word": "autocrat",
+          "gloss": "absolute ruler"
+        },
+        {
+          "bracket": "pluto[crat]",
+          "word": "plutocrat",
+          "gloss": "wealthy elite"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:crat"
+      ]
+    },
+    {
+      "id": "el_dem",
+      "forms": [
+        "dem"
+      ],
+      "meaning": "people",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[dem]agogue",
+          "word": "demagogue",
+          "gloss": "rabble-rouser"
+        },
+        {
+          "bracket": "en[dem]ic",
+          "word": "endemic",
+          "gloss": "native to a region"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:dem"
+      ]
+    },
+    {
+      "id": "el_dox",
+      "forms": [
+        "dox"
+      ],
+      "meaning": "opinion",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "ortho[dox]",
+          "word": "orthodox",
+          "gloss": "conventional"
+        },
+        {
+          "bracket": "hetero[dox]",
+          "word": "heterodox",
+          "gloss": "unorthodox"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:dox"
+      ]
+    },
+    {
+      "id": "el_gen",
+      "forms": [
+        "gen"
+      ],
+      "meaning": "birth; kind",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[gen]esis",
+          "word": "genesis",
+          "gloss": "origin"
+        },
+        {
+          "bracket": "[gen]ealogy",
+          "word": "genealogy",
+          "gloss": "study of ancestry"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:gen"
+      ]
+    },
+    {
+      "id": "el_morph",
+      "forms": [
+        "morph"
+      ],
+      "meaning": "form",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "poly[morph]ous",
+          "word": "polymorphous",
+          "gloss": "many-shaped"
+        },
+        {
+          "bracket": "a[morph]ous",
+          "word": "amorphous",
+          "gloss": "shapeless"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:morph"
+      ]
+    },
+    {
+      "id": "el_nom",
+      "forms": [
+        "nom"
+      ],
+      "meaning": "law; rule",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "auto[nom]y",
+          "word": "autonomy",
+          "gloss": "self-governance"
+        },
+        {
+          "bracket": "astro[nom]y",
+          "word": "astronomy",
+          "gloss": "law of the stars"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:nom"
+      ]
+    },
+    {
+      "id": "el_onym",
+      "forms": [
+        "onym"
+      ],
+      "meaning": "name",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "syn[onym]",
+          "word": "synonym",
+          "gloss": "equivalent word"
+        },
+        {
+          "bracket": "pseud[onym]",
+          "word": "pseudonym",
+          "gloss": "false name"
+        }
+      ],
+      "legacyKeys": [
+        "e:6:onym"
+      ]
+    },
+    {
+      "id": "el_dom",
+      "forms": [
+        "-dom"
+      ],
+      "meaning": "state; realm",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "wis[dom]",
+          "word": "wisdom",
+          "gloss": "accumulated knowledge"
+        },
+        {
+          "bracket": "thral[dom]",
+          "word": "thraldom",
+          "gloss": "bondage"
+        }
+      ],
+      "legacyKeys": [
+        "e:2:-dom"
+      ]
+    },
+    {
+      "id": "el_ling",
+      "forms": [
+        "-ling"
+      ],
+      "meaning": "small; one concerned with",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "hire[ling]",
+          "word": "hireling",
+          "gloss": "mercenary"
+        },
+        {
+          "bracket": "found[ling]",
+          "word": "foundling",
+          "gloss": "abandoned child"
+        }
+      ],
+      "legacyKeys": [
+        "e:2:-ling"
+      ]
+    },
+    {
+      "id": "el_lock",
+      "forms": [
+        "-lock"
+      ],
+      "meaning": "pledge; action",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "wed[lock]",
+          "word": "wedlock",
+          "gloss": "marriage"
+        },
+        {
+          "bracket": "fore[lock]",
+          "word": "forelock",
+          "gloss": "tuft of hair"
+        }
+      ],
+      "legacyKeys": [
+        "e:2:-lock"
+      ]
+    },
+    {
+      "id": "el_some",
+      "forms": [
+        "-some"
+      ],
+      "meaning": "tending to",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "irk[some]",
+          "word": "irksome",
+          "gloss": "tedious"
+        },
+        {
+          "bracket": "loath[some]",
+          "word": "loathsome",
+          "gloss": "repugnant"
+        }
+      ],
+      "legacyKeys": [
+        "e:2:-some"
+      ]
+    },
+    {
+      "id": "el_ster",
+      "forms": [
+        "-ster"
+      ],
+      "meaning": "one who does",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "spin[ster]",
+          "word": "spinster",
+          "gloss": "unmarried woman"
+        },
+        {
+          "bracket": "trick[ster]",
+          "word": "trickster",
+          "gloss": "deceiver"
+        }
+      ],
+      "legacyKeys": [
+        "e:2:-ster"
+      ]
+    },
+    {
+      "id": "el_wright",
+      "forms": [
+        "-wright"
+      ],
+      "meaning": "maker",
+      "kind": "s",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "ship[wright]",
+          "word": "shipwright",
+          "gloss": "boat builder"
+        },
+        {
+          "bracket": "play[wright]",
+          "word": "playwright",
+          "gloss": "dramatist"
+        }
+      ],
+      "legacyKeys": [
+        "e:2:-wright"
+      ]
+    },
+    {
+      "id": "el_be",
+      "forms": [
+        "be-"
+      ],
+      "meaning": "thoroughly; make",
+      "kind": "p",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "[be]reave",
+          "word": "bereave",
+          "gloss": "deprive"
+        },
+        {
+          "bracket": "[be]smirch",
+          "word": "besmirch",
+          "gloss": "stain"
+        }
+      ],
+      "legacyKeys": [
+        "e:2:be-"
+      ]
+    },
+    {
+      "id": "el_for",
+      "forms": [
+        "for-"
+      ],
+      "meaning": "completely; away",
+      "kind": "p",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "[for]lorn",
+          "word": "forlorn",
+          "gloss": "abandoned"
+        },
+        {
+          "bracket": "[for]swear",
+          "word": "forswear",
+          "gloss": "renounce on oath"
+        }
+      ],
+      "legacyKeys": [
+        "e:2:for-"
+      ]
+    },
+    {
+      "id": "el_with",
+      "forms": [
+        "with-"
+      ],
+      "meaning": "against; back",
+      "kind": "p",
+      "origins": [
+        "oe"
+      ],
+      "examples": [
+        {
+          "bracket": "[with]stand",
+          "word": "withstand",
+          "gloss": "resist"
+        },
+        {
+          "bracket": "[with]hold",
+          "word": "withhold",
+          "gloss": "keep back"
+        }
+      ],
+      "legacyKeys": [
+        "e:2:with-"
+      ]
+    },
+    {
+      "id": "el_fid",
+      "forms": [
+        "fid"
+      ],
+      "meaning": "trust; faith",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "per[fid]y",
+          "word": "perfidy",
+          "gloss": "treachery"
+        },
+        {
+          "bracket": "[fid]uciary",
+          "word": "fiduciary",
+          "gloss": "trustee"
+        }
+      ],
+      "legacyKeys": [
+        "e:4:fid"
+      ]
+    },
+    {
+      "id": "el_flu",
+      "forms": [
+        "flu",
+        "fluct"
+      ],
+      "meaning": "flow",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "af[flu]ent",
+          "word": "affluent",
+          "gloss": "wealthy"
+        },
+        {
+          "bracket": "[fluct]uate",
+          "word": "fluctuate",
+          "gloss": "vary irregularly"
+        }
+      ],
+      "legacyKeys": [
+        "e:4:flu/fluct"
+      ]
+    },
+    {
+      "id": "el_grat",
+      "forms": [
+        "grat"
+      ],
+      "meaning": "pleasing; thanks",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "in[grat]iate",
+          "word": "ingratiate",
+          "gloss": "win favor"
+        },
+        {
+          "bracket": "[grat]uitous",
+          "word": "gratuitous",
+          "gloss": "unwarranted"
+        }
+      ],
+      "legacyKeys": [
+        "e:4:grat"
+      ]
+    },
+    {
+      "id": "el_jur",
+      "forms": [
+        "jur",
+        "jus"
+      ],
+      "meaning": "law; swear",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[jur]isdiction",
+          "word": "jurisdiction",
+          "gloss": "legal authority"
+        },
+        {
+          "bracket": "per[jur]y",
+          "word": "perjury",
+          "gloss": "lying under oath"
+        }
+      ],
+      "legacyKeys": [
+        "e:4:jur/jus"
+      ]
+    },
+    {
+      "id": "el_loqu",
+      "forms": [
+        "loqu",
+        "locut"
+      ],
+      "meaning": "speak",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[loqu]acious",
+          "word": "loquacious",
+          "gloss": "talkative"
+        },
+        {
+          "bracket": "e[locut]ion",
+          "word": "elocution",
+          "gloss": "manner of speaking"
+        }
+      ],
+      "legacyKeys": [
+        "e:4:loqu/locut"
+      ]
+    },
+    {
+      "id": "el_magn",
+      "forms": [
+        "magn"
+      ],
+      "meaning": "great",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[magn]ate",
+          "word": "magnate",
+          "gloss": "powerful person"
+        },
+        {
+          "bracket": "[magn]iloquent",
+          "word": "magniloquent",
+          "gloss": "lofty in speech"
+        }
+      ],
+      "legacyKeys": [
+        "e:4:magn"
+      ]
+    },
+    {
+      "id": "el_mal",
+      "forms": [
+        "mal",
+        "male"
+      ],
+      "meaning": "bad; ill",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[mal]evolent",
+          "word": "malevolent",
+          "gloss": "wishing harm"
+        },
+        {
+          "bracket": "[male]diction",
+          "word": "malediction",
+          "gloss": "a curse"
+        }
+      ],
+      "legacyKeys": [
+        "e:4:mal/male"
+      ]
+    },
+    {
+      "id": "el_mort",
+      "forms": [
+        "mort"
+      ],
+      "meaning": "death",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[mort]ify",
+          "word": "mortify",
+          "gloss": "humiliate"
+        },
+        {
+          "bracket": "[mort]uary",
+          "word": "mortuary",
+          "gloss": "place for the dead"
+        }
+      ],
+      "legacyKeys": [
+        "e:4:mort"
+      ]
+    },
+    {
+      "id": "el_pel",
+      "forms": [
+        "pel",
+        "puls"
+      ],
+      "meaning": "drive",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "im[pel]",
+          "word": "impel",
+          "gloss": "urge forward"
+        },
+        {
+          "bracket": "re[puls]ive",
+          "word": "repulsive",
+          "gloss": "causing aversion"
+        }
+      ],
+      "legacyKeys": [
+        "e:4:pel/puls"
+      ]
+    },
+    {
+      "id": "el_sequ",
+      "forms": [
+        "sequ",
+        "secut"
+      ],
+      "meaning": "follow",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "non [sequ]itur",
+          "word": "non sequitur",
+          "gloss": "illogical conclusion"
+        },
+        {
+          "bracket": "per[secut]e",
+          "word": "persecute",
+          "gloss": "harass"
+        }
+      ],
+      "legacyKeys": [
+        "e:4:sequ/secut"
+      ]
+    },
+    {
+      "id": "el_fract",
+      "forms": [
+        "fract",
+        "frag"
+      ],
+      "meaning": "break",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "in[fract]ion",
+          "word": "infraction",
+          "gloss": "violation"
+        },
+        {
+          "bracket": "re[fract]ory",
+          "word": "refractory",
+          "gloss": "stubbornly resistant"
+        }
+      ],
+      "legacyKeys": [
+        "e:5:fract/frag"
+      ]
+    },
+    {
+      "id": "el_lud",
+      "forms": [
+        "lud",
+        "lus"
+      ],
+      "meaning": "play; mock",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "de[lud]e",
+          "word": "delude",
+          "gloss": "mislead"
+        },
+        {
+          "bracket": "al[lus]ion",
+          "word": "allusion",
+          "gloss": "indirect reference"
+        }
+      ],
+      "legacyKeys": [
+        "e:5:lud/lus"
+      ]
+    },
+    {
+      "id": "el_sanct",
+      "forms": [
+        "sanct"
+      ],
+      "meaning": "holy",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[sanct]imonious",
+          "word": "sanctimonious",
+          "gloss": "feigning piety"
+        },
+        {
+          "bracket": "[sanct]um",
+          "word": "sanctum",
+          "gloss": "sacred place"
+        }
+      ],
+      "legacyKeys": [
+        "e:5:sanct"
+      ]
+    },
+    {
+      "id": "el_solv",
+      "forms": [
+        "solv",
+        "solut"
+      ],
+      "meaning": "loosen",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "ab[solv]e",
+          "word": "absolve",
+          "gloss": "free from blame"
+        },
+        {
+          "bracket": "dis[solut]e",
+          "word": "dissolute",
+          "gloss": "dissipated"
+        }
+      ],
+      "legacyKeys": [
+        "e:5:solv/solut"
+      ]
+    },
+    {
+      "id": "el_tang",
+      "forms": [
+        "tang",
+        "tig"
+      ],
+      "meaning": "touch",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[tang]ential",
+          "word": "tangential",
+          "gloss": "only slightly relevant"
+        },
+        {
+          "bracket": "con[tig]uous",
+          "word": "contiguous",
+          "gloss": "adjacent"
+        }
+      ],
+      "legacyKeys": [
+        "e:5:tang/tig"
+      ]
+    },
+    {
+      "id": "el_ten",
+      "forms": [
+        "ten"
+      ],
+      "meaning": "hold",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[ten]acious",
+          "word": "tenacious",
+          "gloss": "holding firm"
+        },
+        {
+          "bracket": "[ten]et",
+          "word": "tenet",
+          "gloss": "held principle"
+        }
+      ],
+      "legacyKeys": [
+        "e:5:ten"
+      ]
+    },
+    {
+      "id": "el_ven",
+      "forms": [
+        "ven",
+        "vent"
+      ],
+      "meaning": "come",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "con[vene]",
+          "word": "convene",
+          "gloss": "assemble"
+        },
+        {
+          "bracket": "circum[vent]",
+          "word": "circumvent",
+          "gloss": "evade"
+        }
+      ],
+      "legacyKeys": [
+        "e:5:ven/vent"
+      ]
+    },
+    {
+      "id": "el_ver",
+      "forms": [
+        "ver"
+      ],
+      "meaning": "true",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "[ver]acious",
+          "word": "veracious",
+          "gloss": "truthful"
+        },
+        {
+          "bracket": "[ver]isimilitude",
+          "word": "verisimilitude",
+          "gloss": "appearance of truth"
+        }
+      ],
+      "legacyKeys": [
+        "e:5:ver"
+      ]
+    },
+    {
+      "id": "el_voc",
+      "forms": [
+        "voc"
+      ],
+      "meaning": "call; voice",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "e[voc]ative",
+          "word": "evocative",
+          "gloss": "summoning feelings"
+        },
+        {
+          "bracket": "equi[voc]ate",
+          "word": "equivocate",
+          "gloss": "hedge"
+        }
+      ],
+      "legacyKeys": [
+        "e:5:voc"
+      ]
+    },
+    {
+      "id": "el_volv",
+      "forms": [
+        "volv",
+        "volut"
+      ],
+      "meaning": "roll; turn",
+      "kind": "r",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "con[volut]ed",
+          "word": "convoluted",
+          "gloss": "needlessly intricate"
+        },
+        {
+          "bracket": "e[volv]e",
+          "word": "evolve",
+          "gloss": "develop gradually"
+        }
+      ],
+      "legacyKeys": [
+        "e:5:volv/volut"
+      ]
+    },
+    {
+      "id": "el_dys",
+      "forms": [
+        "dys-"
+      ],
+      "meaning": "bad; difficult",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[dys]topia",
+          "word": "dystopia",
+          "gloss": "nightmare society"
+        },
+        {
+          "bracket": "[dys]phemism",
+          "word": "dysphemism",
+          "gloss": "harsh substitute term"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:dys-"
+      ]
+    },
+    {
+      "id": "el_eu",
+      "forms": [
+        "eu-"
+      ],
+      "meaning": "good; well",
+      "kind": "p",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[eu]phemism",
+          "word": "euphemism",
+          "gloss": "mild substitute"
+        },
+        {
+          "bracket": "[eu]logy",
+          "word": "eulogy",
+          "gloss": "speech of praise"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:eu-"
+      ]
+    },
+    {
+      "id": "el_lex",
+      "forms": [
+        "lex"
+      ],
+      "meaning": "word; speech",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[lex]icon",
+          "word": "lexicon",
+          "gloss": "vocabulary"
+        },
+        {
+          "bracket": "[lex]icography",
+          "word": "lexicography",
+          "gloss": "dictionary-making"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:lex"
+      ]
+    },
+    {
+      "id": "el_lith",
+      "forms": [
+        "lith"
+      ],
+      "meaning": "stone",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "mono[lith]",
+          "word": "monolith",
+          "gloss": "single block of stone"
+        },
+        {
+          "bracket": "[lith]ograph",
+          "word": "lithograph",
+          "gloss": "print from stone"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:lith"
+      ]
+    },
+    {
+      "id": "el_mania",
+      "forms": [
+        "mania"
+      ],
+      "meaning": "madness; obsession",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "biblio[mania]",
+          "word": "bibliomania",
+          "gloss": "obsessive book collecting"
+        },
+        {
+          "bracket": "klepto[mania]",
+          "word": "kleptomania",
+          "gloss": "compulsive stealing"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:mania"
+      ]
+    },
+    {
+      "id": "el_path",
+      "forms": [
+        "path"
+      ],
+      "meaning": "feeling; suffering",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "anti[path]y",
+          "word": "antipathy",
+          "gloss": "deep aversion"
+        },
+        {
+          "bracket": "[path]os",
+          "word": "pathos",
+          "gloss": "quality evoking pity"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:path"
+      ]
+    },
+    {
+      "id": "el_phil",
+      "forms": [
+        "phil"
+      ],
+      "meaning": "love",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[phil]ology",
+          "word": "philology",
+          "gloss": "love of words and texts"
+        },
+        {
+          "bracket": "biblio[phil]e",
+          "word": "bibliophile",
+          "gloss": "book lover"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:phil"
+      ]
+    },
+    {
+      "id": "el_phob",
+      "forms": [
+        "phob"
+      ],
+      "meaning": "fear",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "xeno[phob]ia",
+          "word": "xenophobia",
+          "gloss": "fear of strangers"
+        },
+        {
+          "bracket": "agora[phob]ia",
+          "word": "agoraphobia",
+          "gloss": "fear of open spaces"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:phob"
+      ]
+    },
+    {
+      "id": "el_pseud",
+      "forms": [
+        "pseud"
+      ],
+      "meaning": "false",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[pseud]epigrapha",
+          "word": "pseudepigrapha",
+          "gloss": "falsely attributed writings"
+        },
+        {
+          "bracket": "[pseud]onym",
+          "word": "pseudonym",
+          "gloss": "false name"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:pseud"
+      ]
+    },
+    {
+      "id": "el_soph",
+      "forms": [
+        "soph"
+      ],
+      "meaning": "wise",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[soph]istry",
+          "word": "sophistry",
+          "gloss": "deceptive reasoning"
+        },
+        {
+          "bracket": "philo[soph]y",
+          "word": "philosophy",
+          "gloss": "love of wisdom"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:soph"
+      ]
+    },
+    {
+      "id": "el_theo",
+      "forms": [
+        "theo"
+      ],
+      "meaning": "god",
+      "kind": "r",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "[theo]cracy",
+          "word": "theocracy",
+          "gloss": "rule by priests"
+        },
+        {
+          "bracket": "[theo]dicy",
+          "word": "theodicy",
+          "gloss": "defense of God's justice"
+        }
+      ],
+      "legacyKeys": [
+        "e:7:theo"
+      ]
+    },
+    {
+      "id": "el_aceous",
+      "forms": [
+        "-aceous"
+      ],
+      "meaning": "of the nature of",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "herb[aceous]",
+          "word": "herbaceous",
+          "gloss": "plantlike"
+        },
+        {
+          "bracket": "farin[aceous]",
+          "word": "farinaceous",
+          "gloss": "starchy"
+        }
+      ],
+      "legacyKeys": [
+        "e:8:-aceous"
+      ]
+    },
+    {
+      "id": "el_acious",
+      "forms": [
+        "-acious",
+        "-ocious"
+      ],
+      "meaning": "inclined to",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "loqu[acious]",
+          "word": "loquacious",
+          "gloss": "talkative"
+        },
+        {
+          "bracket": "vor[acious]",
+          "word": "voracious",
+          "gloss": "ravenous"
+        }
+      ],
+      "legacyKeys": [
+        "e:8:-acious/-ocious"
+      ]
+    },
+    {
+      "id": "el_esque",
+      "forms": [
+        "-esque"
+      ],
+      "meaning": "in the style of",
+      "kind": "s",
+      "origins": [
+        "other"
+      ],
+      "examples": [
+        {
+          "bracket": "pictur[esque]",
+          "word": "picturesque",
+          "gloss": "charming as a picture"
+        },
+        {
+          "bracket": "Kafka[esque]",
+          "word": "Kafkaesque",
+          "gloss": "nightmarishly bureaucratic"
+        }
+      ],
+      "legacyKeys": [
+        "e:8:-esque"
+      ]
+    },
+    {
+      "id": "el_ific",
+      "forms": [
+        "-ific"
+      ],
+      "meaning": "making; causing",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "sopor[ific]",
+          "word": "soporific",
+          "gloss": "sleep-inducing"
+        },
+        {
+          "bracket": "ter[rific]",
+          "word": "terrific",
+          "gloss": "causing terror"
+        }
+      ],
+      "legacyKeys": [
+        "e:8:-ific"
+      ]
+    },
+    {
+      "id": "el_ile",
+      "forms": [
+        "-ile"
+      ],
+      "meaning": "capable of; like",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "frag[ile]",
+          "word": "fragile",
+          "gloss": "easily broken"
+        },
+        {
+          "bracket": "doc[ile]",
+          "word": "docile",
+          "gloss": "compliant"
+        }
+      ],
+      "legacyKeys": [
+        "e:8:-ile"
+      ]
+    },
+    {
+      "id": "el_ine",
+      "forms": [
+        "-ine"
+      ],
+      "meaning": "resembling an animal",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "lup[ine]",
+          "word": "lupine",
+          "gloss": "wolflike"
+        },
+        {
+          "bracket": "vulp[ine]",
+          "word": "vulpine",
+          "gloss": "foxlike"
+        }
+      ],
+      "legacyKeys": [
+        "e:8:-ine"
+      ]
+    },
+    {
+      "id": "el_itious",
+      "forms": [
+        "-itious"
+      ],
+      "meaning": "characterized by",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "surrept[itious]",
+          "word": "surreptitious",
+          "gloss": "stealthy"
+        },
+        {
+          "bracket": "fict[itious]",
+          "word": "fictitious",
+          "gloss": "imaginary"
+        }
+      ],
+      "legacyKeys": [
+        "e:8:-itious"
+      ]
+    },
+    {
+      "id": "el_ory",
+      "forms": [
+        "-ory",
+        "-atory"
+      ],
+      "meaning": "serving to; relating to",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "perfunct[ory]",
+          "word": "perfunctory",
+          "gloss": "done mechanically"
+        },
+        {
+          "bracket": "deroga[tory]",
+          "word": "derogatory",
+          "gloss": "disparaging"
+        }
+      ],
+      "legacyKeys": [
+        "e:8:-ory/-atory"
+      ]
+    },
+    {
+      "id": "el_ose",
+      "forms": [
+        "-ose",
+        "-ulent"
+      ],
+      "meaning": "full of",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "verb[ose]",
+          "word": "verbose",
+          "gloss": "wordy"
+        },
+        {
+          "bracket": "turb[ulent]",
+          "word": "turbulent",
+          "gloss": "agitated"
+        }
+      ],
+      "legacyKeys": [
+        "e:8:-ose/-ulent"
+      ]
+    },
+    {
+      "id": "el_vorous",
+      "forms": [
+        "-vorous"
+      ],
+      "meaning": "eating",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "pisci[vorous]",
+          "word": "piscivorous",
+          "gloss": "fish-eating"
+        },
+        {
+          "bracket": "insecti[vorous]",
+          "word": "insectivorous",
+          "gloss": "insect-eating"
+        }
+      ],
+      "legacyKeys": [
+        "e:8:-vorous"
+      ]
+    },
+    {
+      "id": "el_archy",
+      "forms": [
+        "-archy"
+      ],
+      "meaning": "rule",
+      "kind": "s",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "mon[archy]",
+          "word": "monarchy",
+          "gloss": "rule by one"
+        },
+        {
+          "bracket": "an[archy]",
+          "word": "anarchy",
+          "gloss": "absence of rule"
+        }
+      ],
+      "legacyKeys": [
+        "e:9:-archy"
+      ]
+    },
+    {
+      "id": "el_ard",
+      "forms": [
+        "-ard",
+        "-art"
+      ],
+      "meaning": "one who (derogatory)",
+      "kind": "s",
+      "origins": [
+        "other"
+      ],
+      "examples": [
+        {
+          "bracket": "slugg[ard]",
+          "word": "sluggard",
+          "gloss": "lazy person"
+        },
+        {
+          "bracket": "bragg[art]",
+          "word": "braggart",
+          "gloss": "boaster"
+        }
+      ],
+      "legacyKeys": [
+        "e:9:-ard/-art"
+      ]
+    },
+    {
+      "id": "el_cide",
+      "forms": [
+        "-cide"
+      ],
+      "meaning": "killer; killing",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "regi[cide]",
+          "word": "regicide",
+          "gloss": "killing of a king"
+        },
+        {
+          "bracket": "pesti[cide]",
+          "word": "pesticide",
+          "gloss": "pest killer"
+        }
+      ],
+      "legacyKeys": [
+        "e:9:-cide"
+      ]
+    },
+    {
+      "id": "el_ectomy",
+      "forms": [
+        "-ectomy"
+      ],
+      "meaning": "surgical removal",
+      "kind": "s",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "append[ectomy]",
+          "word": "appendectomy",
+          "gloss": "removal of the appendix"
+        },
+        {
+          "bracket": "tonsill[ectomy]",
+          "word": "tonsillectomy",
+          "gloss": "removal of tonsils"
+        }
+      ],
+      "legacyKeys": [
+        "e:9:-ectomy"
+      ]
+    },
+    {
+      "id": "el_itude",
+      "forms": [
+        "-itude"
+      ],
+      "meaning": "state; quality",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "apt[itude]",
+          "word": "aptitude",
+          "gloss": "natural talent"
+        },
+        {
+          "bracket": "pulchr[itude]",
+          "word": "pulchritude",
+          "gloss": "physical beauty"
+        }
+      ],
+      "legacyKeys": [
+        "e:9:-itude"
+      ]
+    },
+    {
+      "id": "el_loquy",
+      "forms": [
+        "-loquy"
+      ],
+      "meaning": "speaking",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "solilo[quy]",
+          "word": "soliloquy",
+          "gloss": "speaking to oneself"
+        },
+        {
+          "bracket": "ventrilo[quy]",
+          "word": "ventriloquy",
+          "gloss": "voice-throwing"
+        }
+      ],
+      "legacyKeys": [
+        "e:9:-loquy"
+      ]
+    },
+    {
+      "id": "el_mancy",
+      "forms": [
+        "-mancy"
+      ],
+      "meaning": "divination",
+      "kind": "s",
+      "origins": [
+        "greek"
+      ],
+      "examples": [
+        {
+          "bracket": "necro[mancy]",
+          "word": "necromancy",
+          "gloss": "conjuring the dead"
+        },
+        {
+          "bracket": "chiro[mancy]",
+          "word": "chiromancy",
+          "gloss": "palm reading"
+        }
+      ],
+      "legacyKeys": [
+        "e:9:-mancy"
+      ]
+    },
+    {
+      "id": "el_mony",
+      "forms": [
+        "-mony"
+      ],
+      "meaning": "resulting state",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "acri[mony]",
+          "word": "acrimony",
+          "gloss": "bitterness"
+        },
+        {
+          "bracket": "parsi[mony]",
+          "word": "parsimony",
+          "gloss": "stinginess"
+        }
+      ],
+      "legacyKeys": [
+        "e:9:-mony"
+      ]
+    },
+    {
+      "id": "el_ule",
+      "forms": [
+        "-ule",
+        "-cule"
+      ],
+      "meaning": "small",
+      "kind": "s",
+      "origins": [
+        "latin"
+      ],
+      "examples": [
+        {
+          "bracket": "glob[ule]",
+          "word": "globule",
+          "gloss": "tiny globe"
+        },
+        {
+          "bracket": "minus[cule]",
+          "word": "minuscule",
+          "gloss": "very small"
+        }
+      ],
+      "legacyKeys": [
+        "e:9:-ule/-cule"
+      ]
+    }
+  ]
+}

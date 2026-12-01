@@ -45,5 +45,18 @@ class MergeElementsTest(unittest.TestCase):
         self.assertNotIn("-ant", self.merged["el_anti"]["forms"])
 
 
+class ComponentsJsonTest(unittest.TestCase):
+    def test_generated_file_is_up_to_date_and_consistent(self):
+        import json
+        built = x.build_components(x.LEGACY.read_text(encoding="utf-8"))
+        on_disk = json.loads(x.COMPONENTS_JSON.read_text(encoding="utf-8"))
+        self.assertEqual(built, on_disk, "run: python tools/extract_legacy.py components")
+        unit_ids = [u["id"] for u in built["units"]]
+        self.assertEqual(len(unit_ids), len(set(unit_ids)))
+        placed = [e for u in built["units"] for e in u["elementIds"]]
+        self.assertEqual(sorted(placed), sorted(e["id"] for e in built["elements"]))
+        self.assertEqual([lv["level"] for lv in built["levels"]], [1, 2, 3, 4, 5, 6])
+
+
 if __name__ == "__main__":
     unittest.main()

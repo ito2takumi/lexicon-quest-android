@@ -4,6 +4,7 @@ Usage:
     python tools/extract_legacy.py elements            # print elements as JSON
     python tools/extract_legacy.py duplicates          # print the duplicate-element report
     python tools/extract_legacy.py merged              # print elements merged per SPEC 5.2 (with IDs and legacy keys)
+    python tools/extract_legacy.py components          # write app/src/main/assets/components.json
 
 Tests: python -m unittest discover -s tools
 
@@ -19,6 +20,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LEGACY = ROOT / "legacy" / "index.html"
+COMPONENTS_JSON = ROOT / "app" / "src" / "main" / "assets" / "components.json"
 
 # One RAW entry: ["title","tier","kind","icon",`lines`]
 RAW_ENTRY = re.compile(r'\["([^"]*)","([^"]*)","([a-z])","([^"]*)",`([^`]*)`\]')
@@ -207,6 +209,7 @@ def merge_elements(rows: list[dict]) -> list[dict]:
             "level": g[0]["level"],
             "examples": [e for r in g for e in r["examples"]],
             "legacyKeys": [f"e:{r['unit']}:{r['form']}" for r in g],
+            "unit": g[0]["unit"],
         })
     ids = defaultdict(list)
     for m in merged:
@@ -228,6 +231,48 @@ def merge_elements(rows: list[dict]) -> list[dict]:
     return sorted(merged, key=lambda m: (m["level"], m["legacyKeys"][0]))
 
 
+def level_info(src: str) -> list[dict]:
+    curr = _block(src, "const CURR=[", "];")
+    out = []
+    for level, (name, goal, ids) in enumerate(CURR_ENTRY.findall(curr), start=1):
+        out.append({"level": level, "name": name.split("·")[-1].strip(), "goal": goal,
+                    "units": [int(u) for u in ids.split(",")]})
+    return out
+
+
+def build_components(src: str) -> dict:
+    """Build components.json (SPEC 5.2). For now the units follow the Web version's 22 units."""
+    units = load_units(src)
+    merged = merge_elements(element_rows(units))
+    by_unit = defaultdict(list)
+    for m in merged:
+        by_unit[m["unit"]].append(m)
+    levels = level_info(src)
+    out_units, counter = [], defaultdict(int)
+    for lv in levels:
+        for ui in lv["units"]:
+            u = units[ui]
+            counter[(lv["level"], u["kind"])] += 1
+            # Keep the Web version's element order inside the unit
+            order = {it["form"]: n for n, it in enumerate(u["items"])}
+            els = sorted(by_unit[ui], key=lambda m: order[m["legacyKeys"][0].split(":", 2)[2]])
+            out_units.append({
+                "id": f"un_{lv['level']}_{u['kind']}_{counter[(lv['level'], u['kind'])]:02d}",
+                "level": lv["level"], "kind": u["kind"], "title": u["title"], "icon": u["icon"],
+                "elementIds": [m["id"] for m in els],
+            })
+    elements = [{
+        "id": m["id"], "forms": m["forms"], "meaning": m["meaning"], "kind": m["kind"],
+        "origins": m["origins"], "examples": m["examples"], "legacyKeys": m["legacyKeys"],
+    } for m in merged]
+    return {
+        "schemaVersion": 1,
+        "levels": [{"level": lv["level"], "name": lv["name"], "goal": lv["goal"]} for lv in levels],
+        "units": out_units,
+        "elements": elements,
+    }
+
+
 def report(rows: list[dict]) -> str:
     groups = duplicate_groups(rows)
     groups.sort(key=lambda g: (classify(g), _norm(g[0]["forms"][0])))
@@ -247,12 +292,18 @@ def report(rows: list[dict]) -> str:
 
 
 def main(argv: list[str]) -> int:
-    if len(argv) != 2 or argv[1] not in ("elements", "duplicates", "merged"):
+    if len(argv) != 2 or argv[1] not in ("elements", "duplicates", "merged", "components"):
         print(__doc__)
         return 2
-    rows = element_rows(load_units(LEGACY.read_text(encoding="utf-8")))
+    src = LEGACY.read_text(encoding="utf-8")
+    rows = element_rows(load_units(src))
     sys.stdout.reconfigure(encoding="utf-8")
-    if argv[1] == "elements":
+    if argv[1] == "components":
+        COMPONENTS_JSON.parent.mkdir(parents=True, exist_ok=True)
+        text = json.dumps(build_components(src), ensure_ascii=False, indent=2) + "\n"
+        COMPONENTS_JSON.write_text(text, encoding="utf-8", newline="\n")
+        print(f"wrote {COMPONENTS_JSON.relative_to(ROOT).as_posix()}")
+    elif argv[1] == "elements":
         print(json.dumps(rows, ensure_ascii=False, indent=2))
     elif argv[1] == "merged":
         print(json.dumps(merge_elements(rows), ensure_ascii=False, indent=2))
