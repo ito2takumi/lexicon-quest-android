@@ -156,6 +156,7 @@ azure.speech.region=<リージョン。例: japaneast>
 | 語彙 | `wd_<ascii小文字>`(句の空白・記号は `_`。同綴りの別語義は `wd_<語>_2`。米式つづりから作る) | `wd_ductile`, `wd_take_issue_with` |
 | ユーザー追加語(データにない語) | `uw_<ascii小文字>`(空白・記号は `_`。衝突したら `_2`, `_3`…) | `uw_zephyrine` |
 | パック | `pk_<slug>`(英語の名前から作る) | `pk_steel`, `pk_academic_adjectives` |
+| 診断から作るパック(保存しない。結果から毎回作る) | `dg_<分野ID>`、まとめは `dg_scattered` | `dg_agriculture` |
 | 分野 | 英語の短い小文字1語(5.3の表) | `anthropology`, `space` |
 | 文脈問題 | `cx_<3桁>` | `cx_001` |
 | 練習文(発音) | `ps_<3桁>` | `ps_001` |
