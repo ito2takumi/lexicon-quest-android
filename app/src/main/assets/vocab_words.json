@@ -1,5 +1,107 @@
 {
   "schemaVersion": 1,
+  "domains": [
+    {
+      "id": "anthropology",
+      "name": "Anthropology"
+    },
+    {
+      "id": "archaeology",
+      "name": "Archaeology"
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry"
+    },
+    {
+      "id": "geology",
+      "name": "Geology"
+    },
+    {
+      "id": "space",
+      "name": "Space Science"
+    },
+    {
+      "id": "physics",
+      "name": "Physics"
+    },
+    {
+      "id": "biology",
+      "name": "Biology"
+    },
+    {
+      "id": "ecology",
+      "name": "Ecology & Environment"
+    },
+    {
+      "id": "medicine",
+      "name": "Medicine & Anatomy"
+    },
+    {
+      "id": "genetics",
+      "name": "Genetics & Evolution"
+    },
+    {
+      "id": "psychology",
+      "name": "Psychology"
+    },
+    {
+      "id": "linguistics",
+      "name": "Linguistics"
+    },
+    {
+      "id": "sociology",
+      "name": "Sociology & Education"
+    },
+    {
+      "id": "economics",
+      "name": "Economics & Finance"
+    },
+    {
+      "id": "politics",
+      "name": "Politics & Law"
+    },
+    {
+      "id": "philosophy",
+      "name": "Philosophy & Logic"
+    },
+    {
+      "id": "mathematics",
+      "name": "Mathematics & Statistics"
+    },
+    {
+      "id": "computing",
+      "name": "Computing & Technology"
+    },
+    {
+      "id": "engineering",
+      "name": "Engineering & Metallurgy"
+    },
+    {
+      "id": "architecture",
+      "name": "Architecture & Urban Planning"
+    },
+    {
+      "id": "meteorology",
+      "name": "Meteorology & Climate"
+    },
+    {
+      "id": "oceanography",
+      "name": "Oceanography & Geography"
+    },
+    {
+      "id": "agriculture",
+      "name": "Agriculture & Food"
+    },
+    {
+      "id": "arts",
+      "name": "Arts & Literature"
+    },
+    {
+      "id": "history",
+      "name": "History & Religion"
+    }
+  ],
   "words": [
     {
       "id": "wd_ore",

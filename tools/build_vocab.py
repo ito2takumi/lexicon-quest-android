@@ -323,7 +323,9 @@ def build(src: str) -> tuple[dict, dict, dict]:
         })
 
     return (
-        {"schemaVersion": 1, "words": words},
+        {"schemaVersion": 1,
+         "domains": [{"id": i, "name": n} for i, n in zip(DOMAIN_IDS, DOMAIN_NAMES)],
+         "words": words},
         {"schemaVersion": 1, "packs": packs},
         {"schemaVersion": 1, "items": context},
     )
