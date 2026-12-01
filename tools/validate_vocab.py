@@ -16,6 +16,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "app" / "src" / "main" / "assets"
 POS = {"noun", "verb", "adj", "adv", "phrase"}
+# Examples where the [...] does not contain the headword itself (checked and correct)
+BRACKET_EXCEPTIONS = {
+    "wd_a_finding_holds",  # "...the finding [held]": the Web version's context example; only the verb is the target
+}
 POOL_PER_DOMAIN = 32
 POOL_DIFFICULTY = {1: 12, 2: 12, 3: 8}
 
@@ -53,6 +57,16 @@ def check(words, packs, context, final: bool) -> list[str]:
         ex = w.get("example")
         if ex and not re.search(r"\[.+?\]", ex):
             errors.append(f"{wid}: the example has no [...]")
+        elif ex and wid not in BRACKET_EXCEPTIONS:
+            inner = re.search(r"\[(.+?)\]", ex).group(1).lower()
+            head = w["headword"].lower()
+            if " " in head:
+                # Phrases: OK if it contains any content word of 4+ letters (allows "took issue with" etc.)
+                ok = any(t in inner for t in head.split() if len(t) >= 4)
+            else:
+                ok = inner[:3] == head[:3]
+            if not ok:
+                errors.append(f"{wid}: [{inner}] in the example does not match the headword {head!r}")
         if final and not ex:
             errors.append(f"{wid}: no example")
     known = set(ids)

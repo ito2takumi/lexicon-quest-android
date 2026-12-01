@@ -1,0 +1,68 @@
+# Additions and rewrites for the Web version's diagnostic words (SPEC 5.3, M3-a3). Self-written.
+# Columns: headword (US spelling) <TAB> new definition (blank keeps the current one) <TAB> example (put the headword in [...]; inflected forms are fine)
+# Definitions follow the existing short style (start lowercase, no period, about 30-50 characters).
+# --- anthropology
+kinship		Many villages organize land rights around ties of [kinship].
+polygamy		In some societies [polygamy] is legal, while in others it is a crime.
+taboo		Discussing money at dinner was a strong [taboo] in her family.
+ethnography	detailed study of a culture by living among its people	Her [ethnography] of the fishing town took two years of fieldwork.
+hominid		The skull belonged to an early [hominid] that walked upright.
+clan		Each [clan] gathered at the festival under its own banner.
+fieldwork	research done in the place being studied	Students spend a month on [fieldwork] in a mountain village.
+patrilineal		In a [patrilineal] system, children take their father's family name.
+matriarchy		The elephant herd is a [matriarchy] led by the oldest female.
+totem	animal or object that is a symbol of a group	The eagle served as the [totem] of the northern clan.
+initiation		The [initiation] marked the boys' passage into adulthood.
+assimilation		Language loss is often a sign of rapid [assimilation].
+# --- archaeology
+excavation		The [excavation] revealed the walls of a Roman villa.
+stratigraphy		[Stratigraphy] showed that the coins were older than the pottery.
+midden		Shells and bones in the [midden] reveal what people ate.
+potsherd		A single [potsherd] can help date a whole site.
+provenance	record of where an object came from	The museum checked the vase's [provenance] before buying it.
+lithic		The cave floor was covered with [lithic] flakes from toolmaking.
+megalith		Each [megalith] at the site weighs several tons.
+hoard		A farmer found a [hoard] of silver coins in his field.
+tumulus		The chieftain was buried beneath a grassy [tumulus].
+paleolithic		[Paleolithic] hunters painted animals on cave walls.
+cairn		Hikers added a stone to the [cairn] at the summit.
+papyrus		The ancient letter was written on a sheet of [papyrus].
+# --- chemistry
+solvent		Water is the most common [solvent] in living things.
+solute	substance that is dissolved in a liquid	In salt water, salt is the [solute].
+precipitate		A white [precipitate] formed when the two solutions were mixed.
+oxidation		Rust forms through the [oxidation] of iron.
+isotope	form of an element with a different mass	Carbon-14 is a radioactive [isotope] of carbon.
+covalent		The two atoms share electrons in a [covalent] bond.
+titration	method of measuring the amount of a substance	A [titration] showed how much acid the sample contained.
+reagent		Add the [reagent] slowly and watch for a color change.
+distillation		Fresh water can be produced by the [distillation] of seawater.
+polymer		Plastic bags are made from a [polymer] called polyethylene.
+inert	not reacting chemically with other substances	Helium is an [inert] gas, so it does not burn.
+volatile		Gasoline is [volatile], so its vapor fills the air quickly.
+# --- geology
+magma		[Magma] rose through cracks in the crust.
+igneous		Granite is an [igneous] rock that cooled slowly underground.
+sedimentary	relating to rock formed from layers of sediment	Sandstone is a [sedimentary] rock made from compacted sand.
+metamorphic	relating to rock changed by heat and pressure	Marble is a [metamorphic] rock formed from limestone.
+fault		The earthquake occurred along a major [fault].
+tectonic		[Tectonic] plates move only a few centimeters a year.
+strata		The cliff shows [strata] of red and gray rock.
+obsidian		Ancient people made sharp blades from [obsidian].
+basalt		The island is built mostly from dark [basalt].
+mantle		Heat from the [mantle] drives the movement of the plates.
+aquifer	underground layer of rock that holds water	The town's wells draw water from a deep [aquifer].
+fossilize		Soft tissue rarely has time to [fossilize].
+# --- space
+nebula		New stars are forming inside the [nebula].
+supernova	huge explosion of a dying star	The [supernova] was briefly brighter than the whole galaxy.
+exoplanet		Astronomers found an [exoplanet] that may have liquid water.
+perihelion		Earth reaches [perihelion] in early January.
+redshift	stretching of light from objects moving away	The galaxy's [redshift] shows that it is moving away from us.
+asteroid		An [asteroid] passed safely between Earth and the Moon.
+quasar		The [quasar] is billions of light-years away.
+eclipse		During the solar [eclipse], the sky went dark at noon.
+pulsar	spinning star that sends out regular pulses	The [pulsar] flashes more than thirty times a second.
+constellation	group of stars that forms a pattern	Orion is an easy [constellation] to find in winter.
+zenith		At noon the sun was almost at its [zenith].
+meteorite		The [meteorite] left a small crater in the field.

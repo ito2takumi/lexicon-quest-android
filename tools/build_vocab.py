@@ -6,6 +6,7 @@ Usage:
 Inputs:
     legacy/index.html          the Web version (read only)
     tools/vocab_src/meta.tsv   pos, difficulty and US spelling of the Web version's words
+    tools/vocab_src/existing_edits.tsv   rewritten definitions and added examples for the Web version's words
 Word breakdowns are computed here with the same rules as the Web version's cbOf and stored in JSON (the app does not compute them).
 Uses only the standard library.
 """
@@ -64,6 +65,25 @@ def load_meta() -> dict[str, dict]:
                 raise ValueError(f"meta.tsv: duplicate {hw!r}")
             meta[hw] = {"pos": POS[pos], "difficulty": int(diff), "us": rest[0] if rest and rest[0] else None}
     return meta
+
+
+def load_edits() -> dict[str, dict]:
+    """vocab_src/existing_edits.tsv: rewritten definitions and added examples for the Web version's words (keyed by US-spelling headword)."""
+    edits = {}
+    path = SRC / "existing_edits.tsv"
+    if not path.exists():
+        return edits
+    with path.open(encoding="utf-8", newline="") as f:
+        for row in csv.reader(f, delimiter="	", quoting=csv.QUOTE_NONE):
+            if not row or row[0].startswith("#"):
+                continue
+            hw, definition, example = (row + ["", ""])[:3]
+            if hw in edits:
+                raise ValueError(f"existing_edits.tsv: duplicate {hw!r}")
+            if example and not re.search(r"\[.+?\]", example):
+                raise ValueError(f"existing_edits.tsv: the example for {hw!r} has no [...]")
+            edits[hw] = {"definition": definition.strip() or None, "example": example.strip() or None}
+    return edits
 
 
 # ---------- Word breakdowns (port of the Web version's cbOf) ----------
@@ -221,6 +241,17 @@ def build(src: str) -> tuple[dict, dict, dict]:
             "wordIds": [id_of[x["w"]] for x in p["words"]],
             "legacyIds": [p["id"]],
         })
+
+    edits = load_edits()
+    by_hw = {w["headword"]: w for w in words}
+    unknown = [hw for hw in edits if hw not in by_hw]
+    if unknown:
+        raise ValueError(f"existing_edits.tsv: unknown words {unknown}")
+    for hw, e in edits.items():
+        if e["definition"]:
+            by_hw[hw]["definition"] = e["definition"]
+        if e["example"]:
+            by_hw[hw]["example"] = e["example"]
 
     context = []
     for n, r in enumerate(inv["context"], start=1):

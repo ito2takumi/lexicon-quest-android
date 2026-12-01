@@ -211,7 +211,8 @@ azure.speech.region=<リージョン。例: japaneast>
   "legacyHeadwords": ["artefact"],              // Web版のつづりが違う場合のみ(8.3 の対応づけに使う)
   "legacyDiagnosticIndex": 0 }                  // Web版の診断の添字(0〜299。8.1 の lqd2 の対応づけに使う)。Web版の診断の語のみ
 ```
-- `vocab_words.json`・`vocab_packs.json`・`context_items.json` は `python tools/build_vocab.py` で生成する(手で編集しない)。元データは `legacy/index.html` と `tools/vocab_src/`(Web版の語の品詞・難易度・米式つづりは `meta.tsv`)。
+- `vocab_words.json`・`vocab_packs.json`・`context_items.json` は `python tools/build_vocab.py` で生成する(手で編集しない)。元データは `legacy/index.html` と `tools/vocab_src/`(Web版の語の品詞・難易度・米式つづりは `meta.tsv`、Web版の語の定義の書き直しと例文の追加は `existing_edits.tsv`)。
+- Web版の定義のうち、長すぎるもの・専門的すぎるもの(式や記号を含むもの、診断の4択で長さから正解が推測できるもの)は、既存の短い書き方(小文字で始め句点なし、30〜50字程度)に合わせて書き直す。
 - 語の分解の `elementId` は、区切った部分が Word Components の要素の表記(ハイフンの位置を含む)と一致するときだけ付ける。Web版が分解用に足していた要素(`duct` など、Word Components にないもの)は意味だけを持つ。
 - 定義・例文は自作する。辞書や他サイトの文面を転載しない。
 - 例文中の `[...]` は対象語の位置を示す(穴埋め問題に使う)。すべての語に例文を付ける。
