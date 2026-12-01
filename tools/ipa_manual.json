@@ -1,0 +1,4 @@
+{
+  "_comment": "Hand-written IPA for words found in neither CMUdict nor the Web version (SPEC 5.7). Key: lowercase word or phrase, value: IPA (stress marks before the syllable, r written as r).",
+  "_example": "ductile: ˈdʌktəl"
+}

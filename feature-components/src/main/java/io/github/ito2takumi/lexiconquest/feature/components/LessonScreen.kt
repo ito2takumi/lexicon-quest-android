@@ -158,6 +158,7 @@ private fun infoText(q: Question): AnnotatedString = buildAnnotatedString {
     withStyle(SpanStyle(fontWeight = FontWeight.Bold)) { append(q.element.label) }
     append(" = ${q.element.meaning}\n")
     appendBracketed(q.example.bracket)
+    q.example.ipa?.let { append(" /$it/") }
     append(": ${q.example.gloss}")
 }
 

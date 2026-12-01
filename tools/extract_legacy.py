@@ -261,9 +261,17 @@ def build_components(src: str) -> dict:
                 "level": lv["level"], "kind": u["kind"], "title": u["title"], "icon": u["icon"],
                 "elementIds": [m["id"] for m in els],
             })
+    import ipa  # tools/ipa.py (SPEC 5.7)
+
+    def with_ipa(ex: dict) -> dict:
+        value, _src = ipa.lookup(ex["word"])
+        if value is None:
+            raise ValueError(f"no IPA for {ex['word']!r}; add it to tools/ipa_manual.json")
+        return {**ex, "ipa": value}
+
     elements = [{
         "id": m["id"], "forms": m["forms"], "meaning": m["meaning"], "kind": m["kind"],
-        "origins": m["origins"], "examples": m["examples"], "legacyKeys": m["legacyKeys"],
+        "origins": m["origins"], "examples": [with_ipa(e) for e in m["examples"]], "legacyKeys": m["legacyKeys"],
     } for m in merged]
     return {
         "schemaVersion": 1,

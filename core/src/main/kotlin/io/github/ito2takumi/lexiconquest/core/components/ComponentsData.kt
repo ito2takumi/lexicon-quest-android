@@ -67,6 +67,8 @@ data class Example(
     /** The element part is in brackets, e.g. "[anti]biotic" */
     val bracket: String,
     val gloss: String,
+    /** IPA (SPEC 5.7). Shown without slashes */
+    val ipa: String? = null,
 ) {
     /** The element part blanked out, e.g. "＿＿＿biotic" */
     val blanked: String get() = bracket.replaceFirst(Regex("\\[.+?]"), "＿＿＿")

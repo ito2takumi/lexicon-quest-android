@@ -468,12 +468,14 @@
         {
           "bracket": "[dis]like",
           "word": "dislike",
-          "gloss": "feel no liking for"
+          "gloss": "feel no liking for",
+          "ipa": "dɪˈslaɪk"
         },
         {
           "bracket": "[dis]agree",
           "word": "disagree",
-          "gloss": "hold a different view"
+          "gloss": "hold a different view",
+          "ipa": "dɪsəˈɡri"
         }
       ],
       "legacyKeys": [
@@ -495,12 +497,14 @@
         {
           "bracket": "[in]correct",
           "word": "incorrect",
-          "gloss": "wrong"
+          "gloss": "wrong",
+          "ipa": "ˌɪnkɚˈɛkt"
         },
         {
           "bracket": "[im]possible",
           "word": "impossible",
-          "gloss": "unable to happen"
+          "gloss": "unable to happen",
+          "ipa": "ˌɪmˈpɑsəbəl"
         }
       ],
       "legacyKeys": [
@@ -521,12 +525,14 @@
         {
           "bracket": "[inter]national",
           "word": "international",
-          "gloss": "between nations"
+          "gloss": "between nations",
+          "ipa": "ˌɪntɚˈnæʃənəl"
         },
         {
           "bracket": "[inter]act",
           "word": "interact",
-          "gloss": "act upon each other"
+          "gloss": "act upon each other",
+          "ipa": "ˌɪntɚˈækt"
         }
       ],
       "legacyKeys": [
@@ -547,12 +553,14 @@
         {
           "bracket": "[mis]take",
           "word": "mistake",
-          "gloss": "an error"
+          "gloss": "an error",
+          "ipa": "mɪˈsteɪk"
         },
         {
           "bracket": "[mis]understand",
           "word": "misunderstand",
-          "gloss": "get the meaning wrong"
+          "gloss": "get the meaning wrong",
+          "ipa": "ˌmɪsəndɚˈstænd"
         }
       ],
       "legacyKeys": [
@@ -573,12 +581,14 @@
         {
           "bracket": "[over]eat",
           "word": "overeat",
-          "gloss": "eat too much"
+          "gloss": "eat too much",
+          "ipa": "ˈoʊvɚˌit"
         },
         {
           "bracket": "[over]work",
           "word": "overwork",
-          "gloss": "work too hard"
+          "gloss": "work too hard",
+          "ipa": "ˌoʊvɚˈwɝk"
         }
       ],
       "legacyKeys": [
@@ -599,12 +609,14 @@
         {
           "bracket": "[pre]view",
           "word": "preview",
-          "gloss": "advance showing"
+          "gloss": "advance showing",
+          "ipa": "ˈpriˌvju"
         },
         {
           "bracket": "[pre]pare",
           "word": "prepare",
-          "gloss": "get ready beforehand"
+          "gloss": "get ready beforehand",
+          "ipa": "priˈpɛr"
         }
       ],
       "legacyKeys": [
@@ -625,12 +637,14 @@
         {
           "bracket": "[re]turn",
           "word": "return",
-          "gloss": "go back"
+          "gloss": "go back",
+          "ipa": "rɪˈtɝn"
         },
         {
           "bracket": "[re]write",
           "word": "rewrite",
-          "gloss": "write again"
+          "gloss": "write again",
+          "ipa": "riˈraɪt"
         }
       ],
       "legacyKeys": [
@@ -652,22 +666,26 @@
         {
           "bracket": "[sub]way",
           "word": "subway",
-          "gloss": "underground railway"
+          "gloss": "underground railway",
+          "ipa": "ˈsʌbˌweɪ"
         },
         {
           "bracket": "[sub]marine",
           "word": "submarine",
-          "gloss": "undersea vessel"
+          "gloss": "undersea vessel",
+          "ipa": "ˈsʌbmɚˌin"
         },
         {
           "bracket": "[subter]fuge",
           "word": "subterfuge",
-          "gloss": "evasive trick"
+          "gloss": "evasive trick",
+          "ipa": "ˈsʌbtɚˌfjudʒ"
         },
         {
           "bracket": "[sub]jugate",
           "word": "subjugate",
-          "gloss": "bring under control"
+          "gloss": "bring under control",
+          "ipa": "ˈsʌbdʒəˌɡeɪt"
         }
       ],
       "legacyKeys": [
@@ -689,12 +707,14 @@
         {
           "bracket": "[un]happy",
           "word": "unhappy",
-          "gloss": "not happy"
+          "gloss": "not happy",
+          "ipa": "ənˈhæpi"
         },
         {
           "bracket": "[un]fair",
           "word": "unfair",
-          "gloss": "not just"
+          "gloss": "not just",
+          "ipa": "ənˈfɛr"
         }
       ],
       "legacyKeys": [
@@ -715,12 +735,14 @@
         {
           "bracket": "[under]ground",
           "word": "underground",
-          "gloss": "below the surface"
+          "gloss": "below the surface",
+          "ipa": "ˈʌndɚˌɡraʊnd"
         },
         {
           "bracket": "[under]estimate",
           "word": "underestimate",
-          "gloss": "judge too low"
+          "gloss": "judge too low",
+          "ipa": "ˈʌndɚˈɛstəˌmeɪt"
         }
       ],
       "legacyKeys": [
@@ -741,12 +763,14 @@
         {
           "bracket": "[bi]cycle",
           "word": "bicycle",
-          "gloss": "two-wheeled vehicle"
+          "gloss": "two-wheeled vehicle",
+          "ipa": "ˈbaɪsɪkəl"
         },
         {
           "bracket": "[bi]lingual",
           "word": "bilingual",
-          "gloss": "speaking two languages"
+          "gloss": "speaking two languages",
+          "ipa": "baɪˈlɪŋɡwəl"
         }
       ],
       "legacyKeys": [
@@ -767,12 +791,14 @@
         {
           "bracket": "[mega]phone",
           "word": "megaphone",
-          "gloss": "device that makes voices louder"
+          "gloss": "device that makes voices louder",
+          "ipa": "ˈmɛɡəˌfoʊn"
         },
         {
           "bracket": "[mega]city",
           "word": "megacity",
-          "gloss": "huge city"
+          "gloss": "huge city",
+          "ipa": "ˈmɛɡəˌsɪti"
         }
       ],
       "legacyKeys": [
@@ -793,12 +819,14 @@
         {
           "bracket": "[micro]scope",
           "word": "microscope",
-          "gloss": "tool for seeing tiny things"
+          "gloss": "tool for seeing tiny things",
+          "ipa": "ˈmaɪkrəˌskoʊp"
         },
         {
           "bracket": "[micro]wave",
           "word": "microwave",
-          "gloss": "very short radio wave"
+          "gloss": "very short radio wave",
+          "ipa": "ˈmaɪkrəˌweɪv"
         }
       ],
       "legacyKeys": [
@@ -819,12 +847,14 @@
         {
           "bracket": "[mid]night",
           "word": "midnight",
-          "gloss": "middle of the night"
+          "gloss": "middle of the night",
+          "ipa": "ˈmɪdˌnaɪt"
         },
         {
           "bracket": "[mid]term",
           "word": "midterm",
-          "gloss": "middle of a term"
+          "gloss": "middle of a term",
+          "ipa": "ˈmɪdˌtɝm"
         }
       ],
       "legacyKeys": [
@@ -845,12 +875,14 @@
         {
           "bracket": "[multi]media",
           "word": "multimedia",
-          "gloss": "many forms of media"
+          "gloss": "many forms of media",
+          "ipa": "ˌmʌltiˈmidiə"
         },
         {
           "bracket": "[multi]ply",
           "word": "multiply",
-          "gloss": "increase in number"
+          "gloss": "increase in number",
+          "ipa": "ˈmʌltəˌplaɪ"
         }
       ],
       "legacyKeys": [
@@ -871,12 +903,14 @@
         {
           "bracket": "[poly]gon",
           "word": "polygon",
-          "gloss": "closed plane figure bounded by straight sides"
+          "gloss": "closed plane figure bounded by straight sides",
+          "ipa": "ˈpɑlɪˌɡɑn"
         },
         {
           "bracket": "[poly]glot",
           "word": "polyglot",
-          "gloss": "person who knows many languages"
+          "gloss": "person who knows many languages",
+          "ipa": "ˌpɑˌliɡlɑt"
         }
       ],
       "legacyKeys": [
@@ -897,12 +931,14 @@
         {
           "bracket": "[semi]circle",
           "word": "semicircle",
-          "gloss": "half of a disc cut along a diameter"
+          "gloss": "half of a disc cut along a diameter",
+          "ipa": "ˈsɛmiˌsɜrkəl"
         },
         {
           "bracket": "[semi]final",
           "word": "semifinal",
-          "gloss": "next-to-last round"
+          "gloss": "next-to-last round",
+          "ipa": "ˌsɛmiˈfaɪnəl"
         }
       ],
       "legacyKeys": [
@@ -923,12 +959,14 @@
         {
           "bracket": "[super]market",
           "word": "supermarket",
-          "gloss": "large store"
+          "gloss": "large store",
+          "ipa": "ˈsupɚˌmɑrkɪt"
         },
         {
           "bracket": "[super]natural",
           "word": "supernatural",
-          "gloss": "beyond nature"
+          "gloss": "beyond nature",
+          "ipa": "ˌsupɚˈnætʃɚəl"
         }
       ],
       "legacyKeys": [
@@ -950,12 +988,14 @@
         {
           "bracket": "[tri]angle",
           "word": "triangle",
-          "gloss": "polygon with three sides"
+          "gloss": "polygon with three sides",
+          "ipa": "ˈtraɪˌæŋɡəl"
         },
         {
           "bracket": "[tri]ple",
           "word": "triple",
-          "gloss": "three times as much"
+          "gloss": "three times as much",
+          "ipa": "ˈtrɪpəl"
         }
       ],
       "legacyKeys": [
@@ -976,12 +1016,14 @@
         {
           "bracket": "[uni]form",
           "word": "uniform",
-          "gloss": "the same throughout"
+          "gloss": "the same throughout",
+          "ipa": "ˈjunəˌfɔrm"
         },
         {
           "bracket": "[uni]verse",
           "word": "universe",
-          "gloss": "everything as one whole"
+          "gloss": "everything as one whole",
+          "ipa": "ˈjunəˌvɝs"
         }
       ],
       "legacyKeys": [
@@ -1003,12 +1045,14 @@
         {
           "bracket": "read[able]",
           "word": "readable",
-          "gloss": "able to be read"
+          "gloss": "able to be read",
+          "ipa": "ˈridəbəl"
         },
         {
           "bracket": "incred[ible]",
           "word": "incredible",
-          "gloss": "not able to be believed"
+          "gloss": "not able to be believed",
+          "ipa": "ˌɪnˈkrɛdəbəl"
         }
       ],
       "legacyKeys": [
@@ -1031,12 +1075,14 @@
         {
           "bracket": "teach[er]",
           "word": "teacher",
-          "gloss": "one who teaches"
+          "gloss": "one who teaches",
+          "ipa": "ˈtitʃɚ"
         },
         {
           "bracket": "act[or]",
           "word": "actor",
-          "gloss": "one who acts"
+          "gloss": "one who acts",
+          "ipa": "ˈæktɚ"
         }
       ],
       "legacyKeys": [
@@ -1057,12 +1103,14 @@
         {
           "bracket": "use[ful]",
           "word": "useful",
-          "gloss": "full of use"
+          "gloss": "full of use",
+          "ipa": "ˈjusfəl"
         },
         {
           "bracket": "beauti[ful]",
           "word": "beautiful",
-          "gloss": "full of beauty"
+          "gloss": "full of beauty",
+          "ipa": "ˈbjutəfəl"
         }
       ],
       "legacyKeys": [
@@ -1083,12 +1131,14 @@
         {
           "bracket": "child[ish]",
           "word": "childish",
-          "gloss": "like a child"
+          "gloss": "like a child",
+          "ipa": "ˈtʃaɪldɪʃ"
         },
         {
           "bracket": "fool[ish]",
           "word": "foolish",
-          "gloss": "silly"
+          "gloss": "silly",
+          "ipa": "ˈfulɪʃ"
         }
       ],
       "legacyKeys": [
@@ -1109,12 +1159,14 @@
         {
           "bracket": "art[ist]",
           "word": "artist",
-          "gloss": "person who makes art"
+          "gloss": "person who makes art",
+          "ipa": "ˈɑrtəst"
         },
         {
           "bracket": "scient[ist]",
           "word": "scientist",
-          "gloss": "person who studies science"
+          "gloss": "person who studies science",
+          "ipa": "ˈsaɪəntɪst"
         }
       ],
       "legacyKeys": [
@@ -1135,12 +1187,14 @@
         {
           "bracket": "hope[less]",
           "word": "hopeless",
-          "gloss": "without hope"
+          "gloss": "without hope",
+          "ipa": "ˈhoʊpləs"
         },
         {
           "bracket": "home[less]",
           "word": "homeless",
-          "gloss": "without a home"
+          "gloss": "without a home",
+          "ipa": "ˈhoʊmləs"
         }
       ],
       "legacyKeys": [
@@ -1161,12 +1215,14 @@
         {
           "bracket": "quick[ly]",
           "word": "quickly",
-          "gloss": "in a quick way"
+          "gloss": "in a quick way",
+          "ipa": "ˈkwɪkli"
         },
         {
           "bracket": "real[ly]",
           "word": "really",
-          "gloss": "in truth"
+          "gloss": "in truth",
+          "ipa": "ˈrɪli"
         }
       ],
       "legacyKeys": [
@@ -1187,12 +1243,14 @@
         {
           "bracket": "move[ment]",
           "word": "movement",
-          "gloss": "act of moving"
+          "gloss": "act of moving",
+          "ipa": "ˈmuvmənt"
         },
         {
           "bracket": "agree[ment]",
           "word": "agreement",
-          "gloss": "shared view"
+          "gloss": "shared view",
+          "ipa": "əˈɡrimənt"
         }
       ],
       "legacyKeys": [
@@ -1213,12 +1271,14 @@
         {
           "bracket": "happi[ness]",
           "word": "happiness",
-          "gloss": "being happy"
+          "gloss": "being happy",
+          "ipa": "ˈhæpinəs"
         },
         {
           "bracket": "kind[ness]",
           "word": "kindness",
-          "gloss": "being kind"
+          "gloss": "being kind",
+          "ipa": "ˈkaɪndnəs"
         }
       ],
       "legacyKeys": [
@@ -1240,12 +1300,14 @@
         {
           "bracket": "educa[tion]",
           "word": "education",
-          "gloss": "act of teaching"
+          "gloss": "act of teaching",
+          "ipa": "ˌɛdʒəˈkeɪʃən"
         },
         {
           "bracket": "deci[sion]",
           "word": "decision",
-          "gloss": "act of deciding"
+          "gloss": "act of deciding",
+          "ipa": "dɪˈsɪʒən"
         }
       ],
       "legacyKeys": [
@@ -1266,12 +1328,14 @@
         {
           "bracket": "[aud]ience",
           "word": "audience",
-          "gloss": "those who hear"
+          "gloss": "those who hear",
+          "ipa": "ˈɑdiəns"
         },
         {
           "bracket": "[aud]io",
           "word": "audio",
-          "gloss": "relating to heard sound"
+          "gloss": "relating to heard sound",
+          "ipa": "ˈɑdiˌoʊ"
         }
       ],
       "legacyKeys": [
@@ -1292,12 +1356,14 @@
         {
           "bracket": "[bio]logy",
           "word": "biology",
-          "gloss": "study of life"
+          "gloss": "study of life",
+          "ipa": "baɪˈɑlədʒi"
         },
         {
           "bracket": "[bio]graphy",
           "word": "biography",
-          "gloss": "life story"
+          "gloss": "life story",
+          "ipa": "baɪˈɑɡrəfi"
         }
       ],
       "legacyKeys": [
@@ -1318,12 +1384,14 @@
         {
           "bracket": "[dict]ionary",
           "word": "dictionary",
-          "gloss": "book of words"
+          "gloss": "book of words",
+          "ipa": "ˈdɪkʃəˌnɛri"
         },
         {
           "bracket": "pre[dict]",
           "word": "predict",
-          "gloss": "say beforehand"
+          "gloss": "say beforehand",
+          "ipa": "prɪˈdɪkt"
         }
       ],
       "legacyKeys": [
@@ -1344,12 +1412,14 @@
         {
           "bracket": "[geo]graphy",
           "word": "geography",
-          "gloss": "description of the earth"
+          "gloss": "description of the earth",
+          "ipa": "dʒiˈɑɡrəfi"
         },
         {
           "bracket": "[geo]logy",
           "word": "geology",
-          "gloss": "study of the earth's rocks"
+          "gloss": "study of the earth's rocks",
+          "ipa": "dʒiˈɑlədʒi"
         }
       ],
       "legacyKeys": [
@@ -1370,12 +1440,14 @@
         {
           "bracket": "auto[graph]",
           "word": "autograph",
-          "gloss": "signature"
+          "gloss": "signature",
+          "ipa": "ˈɔtəˌɡræf"
         },
         {
           "bracket": "photo[graph]",
           "word": "photograph",
-          "gloss": "picture made by light"
+          "gloss": "picture made by light",
+          "ipa": "ˈfoʊtəˌɡræf"
         }
       ],
       "legacyKeys": [
@@ -1396,12 +1468,14 @@
         {
           "bracket": "tele[phon]e",
           "word": "telephone",
-          "gloss": "device for sound over distance"
+          "gloss": "device for sound over distance",
+          "ipa": "ˈtɛləˌfoʊn"
         },
         {
           "bracket": "sym[phon]y",
           "word": "symphony",
-          "gloss": "harmony of sounds"
+          "gloss": "harmony of sounds",
+          "ipa": "ˈsɪmfəni"
         }
       ],
       "legacyKeys": [
@@ -1422,12 +1496,14 @@
         {
           "bracket": "[port]able",
           "word": "portable",
-          "gloss": "able to be carried"
+          "gloss": "able to be carried",
+          "ipa": "ˈpɔrtəbəl"
         },
         {
           "bracket": "re[port]",
           "word": "report",
-          "gloss": "carry back news"
+          "gloss": "carry back news",
+          "ipa": "riˈpɔrt"
         }
       ],
       "legacyKeys": [
@@ -1449,12 +1525,14 @@
         {
           "bracket": "de[scribe]",
           "word": "describe",
-          "gloss": "tell in words"
+          "gloss": "tell in words",
+          "ipa": "dɪˈskraɪb"
         },
         {
           "bracket": "[script]",
           "word": "script",
-          "gloss": "written text of a play"
+          "gloss": "written text of a play",
+          "ipa": "skrɪpt"
         }
       ],
       "legacyKeys": [
@@ -1475,12 +1553,14 @@
         {
           "bracket": "[spect]ator",
           "word": "spectator",
-          "gloss": "onlooker"
+          "gloss": "onlooker",
+          "ipa": "ˈspɛkteɪtɚ"
         },
         {
           "bracket": "in[spect]",
           "word": "inspect",
-          "gloss": "look closely"
+          "gloss": "look closely",
+          "ipa": "ˌɪnˈspɛkt"
         }
       ],
       "legacyKeys": [
@@ -1501,12 +1581,14 @@
         {
           "bracket": "con[struct]",
           "word": "construct",
-          "gloss": "build"
+          "gloss": "build",
+          "ipa": "kənˈstrʌkt"
         },
         {
           "bracket": "[struct]ure",
           "word": "structure",
-          "gloss": "something built"
+          "gloss": "something built",
+          "ipa": "ˈstrʌktʃɚ"
         }
       ],
       "legacyKeys": [
@@ -1528,22 +1610,26 @@
         {
           "bracket": "[anti]biotic",
           "word": "antibiotic",
-          "gloss": "medicine against bacteria"
+          "gloss": "medicine against bacteria",
+          "ipa": "ˌæntibaɪˈɑtɪk"
         },
         {
           "bracket": "[anti]social",
           "word": "antisocial",
-          "gloss": "hostile to society"
+          "gloss": "hostile to society",
+          "ipa": "ˌæntɪˈsoʊʃəl"
         },
         {
           "bracket": "[anti]thesis",
           "word": "antithesis",
-          "gloss": "direct opposite"
+          "gloss": "direct opposite",
+          "ipa": "ænˈtɪθəsəs"
         },
         {
           "bracket": "[ant]agonist",
           "word": "antagonist",
-          "gloss": "adversary"
+          "gloss": "adversary",
+          "ipa": "ænˈtæɡənəst"
         }
       ],
       "legacyKeys": [
@@ -1565,12 +1651,14 @@
         {
           "bracket": "[auto]graph",
           "word": "autograph",
-          "gloss": "a person's own signature"
+          "gloss": "a person's own signature",
+          "ipa": "ˈɔtəˌɡræf"
         },
         {
           "bracket": "[auto]biography",
           "word": "autobiography",
-          "gloss": "life story written by oneself"
+          "gloss": "life story written by oneself",
+          "ipa": "ˌɔtəbaɪˈɑɡrəfi"
         }
       ],
       "legacyKeys": [
@@ -1592,12 +1680,14 @@
         {
           "bracket": "[co]operate",
           "word": "cooperate",
-          "gloss": "work together"
+          "gloss": "work together",
+          "ipa": "koʊˈɑpɚˌeɪt"
         },
         {
           "bracket": "[con]nect",
           "word": "connect",
-          "gloss": "join together"
+          "gloss": "join together",
+          "ipa": "kəˈnɛkt"
         }
       ],
       "legacyKeys": [
@@ -1618,12 +1708,14 @@
         {
           "bracket": "[de]crease",
           "word": "decrease",
-          "gloss": "become less"
+          "gloss": "become less",
+          "ipa": "dɪˈkris"
         },
         {
           "bracket": "[de]frost",
           "word": "defrost",
-          "gloss": "remove ice"
+          "gloss": "remove ice",
+          "ipa": "dɪˈfrɔst"
         }
       ],
       "legacyKeys": [
@@ -1644,12 +1736,14 @@
         {
           "bracket": "[ex]port",
           "word": "export",
-          "gloss": "send out"
+          "gloss": "send out",
+          "ipa": "ˈɛkspɔrt"
         },
         {
           "bracket": "[ex]clude",
           "word": "exclude",
-          "gloss": "shut out"
+          "gloss": "shut out",
+          "ipa": "ɪkˈsklud"
         }
       ],
       "legacyKeys": [
@@ -1670,22 +1764,26 @@
         {
           "bracket": "[fore]cast",
           "word": "forecast",
-          "gloss": "predict"
+          "gloss": "predict",
+          "ipa": "ˈfɔrˌkæst"
         },
         {
           "bracket": "[fore]head",
           "word": "forehead",
-          "gloss": "front of the head"
+          "gloss": "front of the head",
+          "ipa": "ˈfɔrhɛd"
         },
         {
           "bracket": "[fore]bode",
           "word": "forebode",
-          "gloss": "portend"
+          "gloss": "portend",
+          "ipa": "fɔrˈboʊd"
         },
         {
           "bracket": "[fore]stall",
           "word": "forestall",
-          "gloss": "prevent by acting first"
+          "gloss": "prevent by acting first",
+          "ipa": "fɔrˈstɔl"
         }
       ],
       "legacyKeys": [
@@ -1707,12 +1805,14 @@
         {
           "bracket": "[non]sense",
           "word": "nonsense",
-          "gloss": "meaningless words"
+          "gloss": "meaningless words",
+          "ipa": "ˈnɑnsɛns"
         },
         {
           "bracket": "[non]fiction",
           "word": "nonfiction",
-          "gloss": "true writing"
+          "gloss": "true writing",
+          "ipa": "nɑnˈfɪkʃən"
         }
       ],
       "legacyKeys": [
@@ -1733,12 +1833,14 @@
         {
           "bracket": "[post]war",
           "word": "postwar",
-          "gloss": "after a war"
+          "gloss": "after a war",
+          "ipa": "ˈpoʊsˈtwɔr"
         },
         {
           "bracket": "[post]pone",
           "word": "postpone",
-          "gloss": "delay until later"
+          "gloss": "delay until later",
+          "ipa": "poʊstˈpoʊn"
         }
       ],
       "legacyKeys": [
@@ -1759,12 +1861,14 @@
         {
           "bracket": "[pro]gress",
           "word": "progress",
-          "gloss": "move forward"
+          "gloss": "move forward",
+          "ipa": "ˈprɑˌɡrɛs"
         },
         {
           "bracket": "[pro]pose",
           "word": "propose",
-          "gloss": "put forward"
+          "gloss": "put forward",
+          "ipa": "prəˈpoʊz"
         }
       ],
       "legacyKeys": [
@@ -1785,12 +1889,14 @@
         {
           "bracket": "[tele]phone",
           "word": "telephone",
-          "gloss": "far sound"
+          "gloss": "far sound",
+          "ipa": "ˈtɛləˌfoʊn"
         },
         {
           "bracket": "[tele]scope",
           "word": "telescope",
-          "gloss": "far-seeing instrument"
+          "gloss": "far-seeing instrument",
+          "ipa": "ˈtɛləˌskoʊp"
         }
       ],
       "legacyKeys": [
@@ -1812,22 +1918,26 @@
         {
           "bracket": "[trans]port",
           "word": "transport",
-          "gloss": "carry across"
+          "gloss": "carry across",
+          "ipa": "trænˈspɔrt"
         },
         {
           "bracket": "[trans]late",
           "word": "translate",
-          "gloss": "carry meaning across languages"
+          "gloss": "carry meaning across languages",
+          "ipa": "trænzˈleɪt"
         },
         {
           "bracket": "[trans]gress",
           "word": "transgress",
-          "gloss": "overstep a limit"
+          "gloss": "overstep a limit",
+          "ipa": "trænzˈɡrɛs"
         },
         {
           "bracket": "[tra]duce",
           "word": "traduce",
-          "gloss": "slander"
+          "gloss": "slander",
+          "ipa": "trəˈdus"
         }
       ],
       "legacyKeys": [
@@ -1849,12 +1959,14 @@
         {
           "bracket": "music[al]",
           "word": "musical",
-          "gloss": "relating to music"
+          "gloss": "relating to music",
+          "ipa": "ˈmjuzɪkəl"
         },
         {
           "bracket": "nation[al]",
           "word": "national",
-          "gloss": "relating to a nation"
+          "gloss": "relating to a nation",
+          "ipa": "ˈnæʃənəl"
         }
       ],
       "legacyKeys": [
@@ -1875,12 +1987,14 @@
         {
           "bracket": "wid[en]",
           "word": "widen",
-          "gloss": "make wide"
+          "gloss": "make wide",
+          "ipa": "ˈwaɪdən"
         },
         {
           "bracket": "short[en]",
           "word": "shorten",
-          "gloss": "make short"
+          "gloss": "make short",
+          "ipa": "ˈʃɔrtən"
         }
       ],
       "legacyKeys": [
@@ -1901,12 +2015,14 @@
         {
           "bracket": "child[hood]",
           "word": "childhood",
-          "gloss": "years as a child"
+          "gloss": "years as a child",
+          "ipa": "ˈtʃaɪldˌhʊd"
         },
         {
           "bracket": "neighbor[hood]",
           "word": "neighborhood",
-          "gloss": "local area"
+          "gloss": "local area",
+          "ipa": "ˈneɪbɚˌhʊd"
         }
       ],
       "legacyKeys": [
@@ -1927,12 +2043,14 @@
         {
           "bracket": "tour[ism]",
           "word": "tourism",
-          "gloss": "business of travel"
+          "gloss": "business of travel",
+          "ipa": "ˈtʊˌrɪzəm"
         },
         {
           "bracket": "real[ism]",
           "word": "realism",
-          "gloss": "view that stresses fact"
+          "gloss": "view that stresses fact",
+          "ipa": "ˈriəlɪzəm"
         }
       ],
       "legacyKeys": [
@@ -1953,12 +2071,14 @@
         {
           "bracket": "abil[ity]",
           "word": "ability",
-          "gloss": "quality of being able"
+          "gloss": "quality of being able",
+          "ipa": "əˈbɪləˌti"
         },
         {
           "bracket": "real[ity]",
           "word": "reality",
-          "gloss": "quality of being real"
+          "gloss": "quality of being real",
+          "ipa": "ˌriˈæləˌti"
         }
       ],
       "legacyKeys": [
@@ -1979,12 +2099,14 @@
         {
           "bracket": "act[ive]",
           "word": "active",
-          "gloss": "tending to act"
+          "gloss": "tending to act",
+          "ipa": "ˈæktɪv"
         },
         {
           "bracket": "posit[ive]",
           "word": "positive",
-          "gloss": "tending to affirm"
+          "gloss": "tending to affirm",
+          "ipa": "ˈpɑzətɪv"
         }
       ],
       "legacyKeys": [
@@ -2007,12 +2129,14 @@
         {
           "bracket": "real[ize]",
           "word": "realize",
-          "gloss": "grasp fully"
+          "gloss": "grasp fully",
+          "ipa": "ˈriəˌlaɪz"
         },
         {
           "bracket": "simpl[ify]",
           "word": "simplify",
-          "gloss": "make simple"
+          "gloss": "make simple",
+          "ipa": "ˈsɪmpləˌfaɪ"
         }
       ],
       "legacyKeys": [
@@ -2033,22 +2157,26 @@
         {
           "bracket": "zo[ology]",
           "word": "zoology",
-          "gloss": "study of animals"
+          "gloss": "study of animals",
+          "ipa": "zoʊˈɑlədʒi"
         },
         {
           "bracket": "psych[ology]",
           "word": "psychology",
-          "gloss": "study of the mind"
+          "gloss": "study of the mind",
+          "ipa": "saɪˈkɑlədʒi"
         },
         {
           "bracket": "etym[ology]",
           "word": "etymology",
-          "gloss": "study of word origins"
+          "gloss": "study of word origins",
+          "ipa": "ˌɛtəˈmɑlədʒi"
         },
         {
           "bracket": "ornith[ology]",
           "word": "ornithology",
-          "gloss": "study of birds"
+          "gloss": "study of birds",
+          "ipa": "ˌɔrnɪˈθɑlədʒi"
         }
       ],
       "legacyKeys": [
@@ -2070,12 +2198,14 @@
         {
           "bracket": "fam[ous]",
           "word": "famous",
-          "gloss": "having fame"
+          "gloss": "having fame",
+          "ipa": "ˈfeɪməs"
         },
         {
           "bracket": "danger[ous]",
           "word": "dangerous",
-          "gloss": "full of danger"
+          "gloss": "full of danger",
+          "ipa": "ˈdeɪndʒɚəs"
         }
       ],
       "legacyKeys": [
@@ -2096,12 +2226,14 @@
         {
           "bracket": "friend[ship]",
           "word": "friendship",
-          "gloss": "bond of friends"
+          "gloss": "bond of friends",
+          "ipa": "ˈfrɛndʃɪp"
         },
         {
           "bracket": "leader[ship]",
           "word": "leadership",
-          "gloss": "ability to lead"
+          "gloss": "ability to lead",
+          "ipa": "ˈlidɚˌʃɪp"
         }
       ],
       "legacyKeys": [
@@ -2123,12 +2255,14 @@
         {
           "bracket": "pro[ceed]",
           "word": "proceed",
-          "gloss": "go forward"
+          "gloss": "go forward",
+          "ipa": "prəˈsid"
         },
         {
           "bracket": "suc[ceed]",
           "word": "succeed",
-          "gloss": "achieve one's aim"
+          "gloss": "achieve one's aim",
+          "ipa": "səkˈsid"
         }
       ],
       "legacyKeys": [
@@ -2149,12 +2283,14 @@
         {
           "bracket": "[cred]it",
           "word": "credit",
-          "gloss": "trust"
+          "gloss": "trust",
+          "ipa": "ˈkrɛdət"
         },
         {
           "bracket": "in[cred]ible",
           "word": "incredible",
-          "gloss": "hard to believe"
+          "gloss": "hard to believe",
+          "ipa": "ˌɪnˈkrɛdəbəl"
         }
       ],
       "legacyKeys": [
@@ -2175,12 +2311,14 @@
         {
           "bracket": "pro[duc]e",
           "word": "produce",
-          "gloss": "bring forth"
+          "gloss": "bring forth",
+          "ipa": "prəˈdus"
         },
         {
           "bracket": "e[duc]ate",
           "word": "educate",
-          "gloss": "lead out of ignorance"
+          "gloss": "lead out of ignorance",
+          "ipa": "ˈɛdʒəˌkeɪt"
         }
       ],
       "legacyKeys": [
@@ -2201,12 +2339,14 @@
         {
           "bracket": "trans[fer]",
           "word": "transfer",
-          "gloss": "move across"
+          "gloss": "move across",
+          "ipa": "trænˈsfɝ"
         },
         {
           "bracket": "re[fer]",
           "word": "refer",
-          "gloss": "direct to a source"
+          "gloss": "direct to a source",
+          "ipa": "rəˈfɝ"
         }
       ],
       "legacyKeys": [
@@ -2227,12 +2367,14 @@
         {
           "bracket": "[fin]ish",
           "word": "finish",
-          "gloss": "come to an end"
+          "gloss": "come to an end",
+          "ipa": "ˈfɪnɪʃ"
         },
         {
           "bracket": "in[fin]ite",
           "word": "infinite",
-          "gloss": "without end"
+          "gloss": "without end",
+          "ipa": "ˈɪnfənət"
         }
       ],
       "legacyKeys": [
@@ -2254,12 +2396,14 @@
         {
           "bracket": "sub[mit]",
           "word": "submit",
-          "gloss": "yield to authority"
+          "gloss": "yield to authority",
+          "ipa": "səbˈmɪt"
         },
         {
           "bracket": "[miss]ion",
           "word": "mission",
-          "gloss": "task one is sent on"
+          "gloss": "task one is sent on",
+          "ipa": "ˈmɪʃən"
         }
       ],
       "legacyKeys": [
@@ -2280,12 +2424,14 @@
         {
           "bracket": "de[pend]",
           "word": "depend",
-          "gloss": "rely on"
+          "gloss": "rely on",
+          "ipa": "dɪˈpɛnd"
         },
         {
           "bracket": "sus[pend]",
           "word": "suspend",
-          "gloss": "hang up"
+          "gloss": "hang up",
+          "ipa": "səˈspɛnd"
         }
       ],
       "legacyKeys": [
@@ -2306,12 +2452,14 @@
         {
           "bracket": "im[press]",
           "word": "impress",
-          "gloss": "affect strongly"
+          "gloss": "affect strongly",
+          "ipa": "ˌɪmˈprɛs"
         },
         {
           "bracket": "de[press]",
           "word": "depress",
-          "gloss": "push down"
+          "gloss": "push down",
+          "ipa": "dɪˈprɛs"
         }
       ],
       "legacyKeys": [
@@ -2333,12 +2481,14 @@
         {
           "bracket": "con[vert]",
           "word": "convert",
-          "gloss": "turn into something else"
+          "gloss": "turn into something else",
+          "ipa": "ˈkɑnvɚt"
         },
         {
           "bracket": "[vers]ion",
           "word": "version",
-          "gloss": "a particular form"
+          "gloss": "a particular form",
+          "ipa": "ˈvɝʒən"
         }
       ],
       "legacyKeys": [
@@ -2360,12 +2510,14 @@
         {
           "bracket": "[viv]id",
           "word": "vivid",
-          "gloss": "full of life"
+          "gloss": "full of life",
+          "ipa": "ˈvɪvəd"
         },
         {
           "bracket": "[vit]al",
           "word": "vital",
-          "gloss": "necessary to life"
+          "gloss": "necessary to life",
+          "ipa": "ˈvaɪtəl"
         }
       ],
       "legacyKeys": [
@@ -2386,12 +2538,14 @@
         {
           "bracket": "[aero]plane",
           "word": "aeroplane",
-          "gloss": "air vehicle"
+          "gloss": "air vehicle",
+          "ipa": "ˈɛrəˌpleɪn"
         },
         {
           "bracket": "[aero]dynamics",
           "word": "aerodynamics",
-          "gloss": "forces of moving air"
+          "gloss": "forces of moving air",
+          "ipa": "ˌɛroʊdaɪˈnæmɪks"
         }
       ],
       "legacyKeys": [
@@ -2412,12 +2566,14 @@
         {
           "bracket": "[astro]naut",
           "word": "astronaut",
-          "gloss": "star traveler"
+          "gloss": "star traveler",
+          "ipa": "ˈæstrəˌnɑt"
         },
         {
           "bracket": "[astro]nomy",
           "word": "astronomy",
-          "gloss": "study of stars"
+          "gloss": "study of stars",
+          "ipa": "əˈstrɑnəmi"
         }
       ],
       "legacyKeys": [
@@ -2438,12 +2594,14 @@
         {
           "bracket": "mono[chrom]e",
           "word": "monochrome",
-          "gloss": "one-colored"
+          "gloss": "one-colored",
+          "ipa": "ˈmɑnəˌkroʊm"
         },
         {
           "bracket": "[chrom]atic",
           "word": "chromatic",
-          "gloss": "relating to color"
+          "gloss": "relating to color",
+          "ipa": "kroʊˈmætɪk"
         }
       ],
       "legacyKeys": [
@@ -2464,12 +2622,14 @@
         {
           "bracket": "bi[cycl]e",
           "word": "bicycle",
-          "gloss": "two-wheeler"
+          "gloss": "two-wheeler",
+          "ipa": "ˈbaɪsɪkəl"
         },
         {
           "bracket": "[cycl]one",
           "word": "cyclone",
-          "gloss": "circling storm"
+          "gloss": "circling storm",
+          "ipa": "sɪˈkloʊn"
         }
       ],
       "legacyKeys": [
@@ -2490,12 +2650,14 @@
         {
           "bracket": "[hydro]gen",
           "word": "hydrogen",
-          "gloss": "water-forming element"
+          "gloss": "water-forming element",
+          "ipa": "ˈhaɪdrədʒən"
         },
         {
           "bracket": "[hydro]power",
           "word": "hydropower",
-          "gloss": "energy from water"
+          "gloss": "energy from water",
+          "ipa": "ˈhaɪdroʊˌpaʊr"
         }
       ],
       "legacyKeys": [
@@ -2516,12 +2678,14 @@
         {
           "bracket": "thermo[meter]",
           "word": "thermometer",
-          "gloss": "heat gauge"
+          "gloss": "heat gauge",
+          "ipa": "θɚˈmɑmətɚ"
         },
         {
           "bracket": "kilo[meter]",
           "word": "kilometer",
-          "gloss": "thousand metres"
+          "gloss": "thousand metres",
+          "ipa": "kəˈlɑmətɚ"
         }
       ],
       "legacyKeys": [
@@ -2542,12 +2706,14 @@
         {
           "bracket": "[photo]synthesis",
           "word": "photosynthesis",
-          "gloss": "making food using light"
+          "gloss": "making food using light",
+          "ipa": "ˌfoʊtoʊˈsɪnθəsɪs"
         },
         {
           "bracket": "[photo]copy",
           "word": "photocopy",
-          "gloss": "copy made by light"
+          "gloss": "copy made by light",
+          "ipa": "ˈfoʊtoʊˌkɑpi"
         }
       ],
       "legacyKeys": [
@@ -2568,12 +2734,14 @@
         {
           "bracket": "[psych]ology",
           "word": "psychology",
-          "gloss": "study of the mind"
+          "gloss": "study of the mind",
+          "ipa": "saɪˈkɑlədʒi"
         },
         {
           "bracket": "[psych]iatrist",
           "word": "psychiatrist",
-          "gloss": "doctor of the mind"
+          "gloss": "doctor of the mind",
+          "ipa": "səˈkaɪətrəst"
         }
       ],
       "legacyKeys": [
@@ -2594,12 +2762,14 @@
         {
           "bracket": "micro[scop]e",
           "word": "microscope",
-          "gloss": "views tiny things"
+          "gloss": "views tiny things",
+          "ipa": "ˈmaɪkrəˌskoʊp"
         },
         {
           "bracket": "tele[scop]e",
           "word": "telescope",
-          "gloss": "views far things"
+          "gloss": "views far things",
+          "ipa": "ˈtɛləˌskoʊp"
         }
       ],
       "legacyKeys": [
@@ -2620,12 +2790,14 @@
         {
           "bracket": "[therm]ometer",
           "word": "thermometer",
-          "gloss": "gauge of heat"
+          "gloss": "gauge of heat",
+          "ipa": "θɚˈmɑmətɚ"
         },
         {
           "bracket": "[therm]al",
           "word": "thermal",
-          "gloss": "relating to heat"
+          "gloss": "relating to heat",
+          "ipa": "ˈθɝməl"
         }
       ],
       "legacyKeys": [
@@ -2649,17 +2821,20 @@
         {
           "bracket": "[ad]here",
           "word": "adhere",
-          "gloss": "stick to"
+          "gloss": "stick to",
+          "ipa": "ədˈhɪr"
         },
         {
           "bracket": "[ac]cumulate",
           "word": "accumulate",
-          "gloss": "pile up"
+          "gloss": "pile up",
+          "ipa": "əˈkjumjəˌleɪt"
         },
         {
           "bracket": "[ap]pease",
           "word": "appease",
-          "gloss": "calm down"
+          "gloss": "calm down",
+          "ipa": "əˈpiz"
         }
       ],
       "legacyKeys": [
@@ -2682,17 +2857,20 @@
         {
           "bracket": "[col]laborate",
           "word": "collaborate",
-          "gloss": "work together"
+          "gloss": "work together",
+          "ipa": "kəˈlæbɚˌeɪt"
         },
         {
           "bracket": "[cor]roborate",
           "word": "corroborate",
-          "gloss": "confirm"
+          "gloss": "confirm",
+          "ipa": "kɚˈɑbɚˌeɪt"
         },
         {
           "bracket": "[com]press",
           "word": "compress",
-          "gloss": "squeeze together"
+          "gloss": "squeeze together",
+          "ipa": "ˈkɑmprɛs"
         }
       ],
       "legacyKeys": [
@@ -2714,17 +2892,20 @@
         {
           "bracket": "[dif]fuse",
           "word": "diffuse",
-          "gloss": "spread out"
+          "gloss": "spread out",
+          "ipa": "dɪˈfjus"
         },
         {
           "bracket": "[dif]fer",
           "word": "differ",
-          "gloss": "be unlike"
+          "gloss": "be unlike",
+          "ipa": "ˈdɪfɚ"
         },
         {
           "bracket": "[di]vert",
           "word": "divert",
-          "gloss": "turn aside"
+          "gloss": "turn aside",
+          "ipa": "daɪˈvɝt"
         }
       ],
       "legacyKeys": [
@@ -2746,17 +2927,20 @@
         {
           "bracket": "[ef]face",
           "word": "efface",
-          "gloss": "rub out"
+          "gloss": "rub out",
+          "ipa": "ɪˈfeɪs"
         },
         {
           "bracket": "[e]rode",
           "word": "erode",
-          "gloss": "wear away"
+          "gloss": "wear away",
+          "ipa": "ɪˈroʊd"
         },
         {
           "bracket": "[e]merge",
           "word": "emerge",
-          "gloss": "come out"
+          "gloss": "come out",
+          "ipa": "ɪˈmɝdʒ"
         }
       ],
       "legacyKeys": [
@@ -2778,17 +2962,20 @@
         {
           "bracket": "[il]legible",
           "word": "illegible",
-          "gloss": "unreadable"
+          "gloss": "unreadable",
+          "ipa": "ˌɪˈlɛdʒəbəl"
         },
         {
           "bracket": "[ir]relevant",
           "word": "irrelevant",
-          "gloss": "not pertinent"
+          "gloss": "not pertinent",
+          "ipa": "ˌɪˈrɛləvənt"
         },
         {
           "bracket": "[il]logical",
           "word": "illogical",
-          "gloss": "against reason"
+          "gloss": "against reason",
+          "ipa": "ˌɪˈlɑdʒɪkəl"
         }
       ],
       "legacyKeys": [
@@ -2811,17 +2998,20 @@
         {
           "bracket": "[im]merse",
           "word": "immerse",
-          "gloss": "dip into"
+          "gloss": "dip into",
+          "ipa": "ˌɪˈmɝs"
         },
         {
           "bracket": "[in]cursion",
           "word": "incursion",
-          "gloss": "hostile entry"
+          "gloss": "hostile entry",
+          "ipa": "ˌɪnˈkɝʒən"
         },
         {
           "bracket": "[en]trench",
           "word": "entrench",
-          "gloss": "fix firmly in place"
+          "gloss": "fix firmly in place",
+          "ipa": "ɛnˈtrɛntʃ"
         }
       ],
       "legacyKeys": [
@@ -2843,17 +3033,20 @@
         {
           "bracket": "[intra]venous",
           "word": "intravenous",
-          "gloss": "within a vein"
+          "gloss": "within a vein",
+          "ipa": "ˌɪntrəˈvinəs"
         },
         {
           "bracket": "[intro]spect",
           "word": "introspect",
-          "gloss": "look within"
+          "gloss": "look within",
+          "ipa": "ˈɪntrəˌspɛkt"
         },
         {
           "bracket": "[intra]mural",
           "word": "intramural",
-          "gloss": "within walls"
+          "gloss": "within walls",
+          "ipa": "ˌɪntrəˈmjʊrəl"
         }
       ],
       "legacyKeys": [
@@ -2876,17 +3069,20 @@
         {
           "bracket": "[op]press",
           "word": "oppress",
-          "gloss": "weigh down harshly"
+          "gloss": "weigh down harshly",
+          "ipa": "əˈprɛs"
         },
         {
           "bracket": "[oc]clude",
           "word": "occlude",
-          "gloss": "block"
+          "gloss": "block",
+          "ipa": "əˈklud"
         },
         {
           "bracket": "[of]fend",
           "word": "offend",
-          "gloss": "strike against"
+          "gloss": "strike against",
+          "ipa": "əˈfɛnd"
         }
       ],
       "legacyKeys": [
@@ -2907,17 +3103,20 @@
         {
           "bracket": "[se]cede",
           "word": "secede",
-          "gloss": "withdraw formally"
+          "gloss": "withdraw formally",
+          "ipa": "sɪˈsid"
         },
         {
           "bracket": "[se]gregate",
           "word": "segregate",
-          "gloss": "set apart"
+          "gloss": "set apart",
+          "ipa": "ˈsɛɡrəˌɡeɪt"
         },
         {
           "bracket": "[se]duce",
           "word": "seduce",
-          "gloss": "lead astray"
+          "gloss": "lead astray",
+          "ipa": "sɪˈdus"
         }
       ],
       "legacyKeys": [
@@ -2940,17 +3139,20 @@
         {
           "bracket": "[sup]press",
           "word": "suppress",
-          "gloss": "hold down"
+          "gloss": "hold down",
+          "ipa": "səˈprɛs"
         },
         {
           "bracket": "[suc]cumb",
           "word": "succumb",
-          "gloss": "yield"
+          "gloss": "yield",
+          "ipa": "səˈkʌm"
         },
         {
           "bracket": "[suf]fice",
           "word": "suffice",
-          "gloss": "be enough"
+          "gloss": "be enough",
+          "ipa": "səˈfaɪs"
         }
       ],
       "legacyKeys": [
@@ -2973,17 +3175,20 @@
         {
           "bracket": "[cap]ture",
           "word": "capture",
-          "gloss": "seize"
+          "gloss": "seize",
+          "ipa": "ˈkæptʃɚ"
         },
         {
           "bracket": "ac[cept]",
           "word": "accept",
-          "gloss": "take toward oneself"
+          "gloss": "take toward oneself",
+          "ipa": "ækˈsɛpt"
         },
         {
           "bracket": "re[ceive]",
           "word": "receive",
-          "gloss": "take back"
+          "gloss": "take back",
+          "ipa": "rəˈsiv"
         }
       ],
       "legacyKeys": [
@@ -3005,17 +3210,20 @@
         {
           "bracket": "re[flect]",
           "word": "reflect",
-          "gloss": "bend back"
+          "gloss": "bend back",
+          "ipa": "rɪˈflɛkt"
         },
         {
           "bracket": "[flex]ible",
           "word": "flexible",
-          "gloss": "able to bend"
+          "gloss": "able to bend",
+          "ipa": "ˈflɛksəbəl"
         },
         {
           "bracket": "de[flect]",
           "word": "deflect",
-          "gloss": "bend aside"
+          "gloss": "bend aside",
+          "ipa": "dɪˈflɛkt"
         }
       ],
       "legacyKeys": [
@@ -3037,17 +3245,20 @@
         {
           "bracket": "pro[gress]",
           "word": "progress",
-          "gloss": "step forward"
+          "gloss": "step forward",
+          "ipa": "ˈprɑˌɡrɛs"
         },
         {
           "bracket": "[grad]ual",
           "word": "gradual",
-          "gloss": "step by step"
+          "gloss": "step by step",
+          "ipa": "ˈɡrædʒuəl"
         },
         {
           "bracket": "de[grad]e",
           "word": "degrade",
-          "gloss": "step down"
+          "gloss": "step down",
+          "ipa": "dɪˈɡreɪd"
         }
       ],
       "legacyKeys": [
@@ -3068,17 +3279,20 @@
         {
           "bracket": "pro[ject]",
           "word": "project",
-          "gloss": "throw forward"
+          "gloss": "throw forward",
+          "ipa": "ˈprɑdʒɛkt"
         },
         {
           "bracket": "re[ject]",
           "word": "reject",
-          "gloss": "throw back"
+          "gloss": "throw back",
+          "ipa": "rɪˈdʒɛkt"
         },
         {
           "bracket": "in[ject]",
           "word": "inject",
-          "gloss": "force in"
+          "gloss": "force in",
+          "ipa": "ˌɪnˈdʒɛkt"
         }
       ],
       "legacyKeys": [
@@ -3100,17 +3314,20 @@
         {
           "bracket": "ap[ply]",
           "word": "apply",
-          "gloss": "put to use"
+          "gloss": "put to use",
+          "ipa": "əˈplaɪ"
         },
         {
           "bracket": "com[plic]ated",
           "word": "complicated",
-          "gloss": "folded together"
+          "gloss": "folded together",
+          "ipa": "ˈkɑmpləˌkeɪtəd"
         },
         {
           "bracket": "im[plic]it",
           "word": "implicit",
-          "gloss": "implied"
+          "gloss": "implied",
+          "ipa": "ˌɪmˈplɪsət"
         }
       ],
       "legacyKeys": [
@@ -3131,17 +3348,20 @@
         {
           "bracket": "e[rupt]",
           "word": "erupt",
-          "gloss": "burst out"
+          "gloss": "burst out",
+          "ipa": "ɪˈrʌpt"
         },
         {
           "bracket": "inter[rupt]",
           "word": "interrupt",
-          "gloss": "break into"
+          "gloss": "break into",
+          "ipa": "ˌɪntɚˈʌpt"
         },
         {
           "bracket": "ab[rupt]",
           "word": "abrupt",
-          "gloss": "broken off"
+          "gloss": "broken off",
+          "ipa": "əˈbrʌpt"
         }
       ],
       "legacyKeys": [
@@ -3162,17 +3382,20 @@
         {
           "bracket": "[sci]ence",
           "word": "science",
-          "gloss": "systematic knowledge"
+          "gloss": "systematic knowledge",
+          "ipa": "ˈsaɪəns"
         },
         {
           "bracket": "con[sci]ence",
           "word": "conscience",
-          "gloss": "inner sense of right"
+          "gloss": "inner sense of right",
+          "ipa": "ˈkɑnʃəns"
         },
         {
           "bracket": "pre[sci]ent",
           "word": "prescient",
-          "gloss": "having foreknowledge"
+          "gloss": "having foreknowledge",
+          "ipa": "ˈprɛsiənt"
         }
       ],
       "legacyKeys": [
@@ -3193,17 +3416,20 @@
         {
           "bracket": "in[spir]e",
           "word": "inspire",
-          "gloss": "breathe life into"
+          "gloss": "breathe life into",
+          "ipa": "ˌɪnˈspaɪr"
         },
         {
           "bracket": "re[spir]ation",
           "word": "respiration",
-          "gloss": "breathing"
+          "gloss": "breathing",
+          "ipa": "ˌrɛspɚˈeɪʃən"
         },
         {
           "bracket": "con[spir]e",
           "word": "conspire",
-          "gloss": "plot together"
+          "gloss": "plot together",
+          "ipa": "kənˈspaɪɚ"
         }
       ],
       "legacyKeys": [
@@ -3224,17 +3450,20 @@
         {
           "bracket": "at[tract]",
           "word": "attract",
-          "gloss": "pull toward"
+          "gloss": "pull toward",
+          "ipa": "əˈtrækt"
         },
         {
           "bracket": "ex[tract]",
           "word": "extract",
-          "gloss": "pull out"
+          "gloss": "pull out",
+          "ipa": "ˈɛkˌstrækt"
         },
         {
           "bracket": "sub[tract]",
           "word": "subtract",
-          "gloss": "pull away"
+          "gloss": "pull away",
+          "ipa": "səbˈtrækt"
         }
       ],
       "legacyKeys": [
@@ -3256,17 +3485,20 @@
         {
           "bracket": "[vis]ible",
           "word": "visible",
-          "gloss": "able to be seen"
+          "gloss": "able to be seen",
+          "ipa": "ˈvɪzəbəl"
         },
         {
           "bracket": "e[vid]ent",
           "word": "evident",
-          "gloss": "clear to see"
+          "gloss": "clear to see",
+          "ipa": "ˈɛvədənt"
         },
         {
           "bracket": "pro[vid]e",
           "word": "provide",
-          "gloss": "see ahead"
+          "gloss": "see ahead",
+          "ipa": "prəˈvaɪd"
         }
       ],
       "legacyKeys": [
@@ -3287,17 +3519,20 @@
         {
           "bracket": "tele[gram]",
           "word": "telegram",
-          "gloss": "far message"
+          "gloss": "far message",
+          "ipa": "ˈtɛləˌɡræm"
         },
         {
           "bracket": "dia[gram]",
           "word": "diagram",
-          "gloss": "drawn figure"
+          "gloss": "drawn figure",
+          "ipa": "ˈdaɪəˌɡræm"
         },
         {
           "bracket": "pro[gram]",
           "word": "program",
-          "gloss": "written plan"
+          "gloss": "written plan",
+          "ipa": "ˈproʊˌɡræm"
         }
       ],
       "legacyKeys": [
@@ -3318,17 +3553,20 @@
         {
           "bracket": "[cardi]ac",
           "word": "cardiac",
-          "gloss": "of the heart"
+          "gloss": "of the heart",
+          "ipa": "ˈkɑrdiˌæk"
         },
         {
           "bracket": "[cardi]ology",
           "word": "cardiology",
-          "gloss": "study of the heart"
+          "gloss": "study of the heart",
+          "ipa": "ˌkɑrdiˈɑlədʒi"
         },
         {
           "bracket": "[cardi]ogram",
           "word": "cardiogram",
-          "gloss": "record of the heart"
+          "gloss": "record of the heart",
+          "ipa": "ˈkɑrdiəˌɡræm"
         }
       ],
       "legacyKeys": [
@@ -3349,17 +3587,20 @@
         {
           "bracket": "[derm]atology",
           "word": "dermatology",
-          "gloss": "study of skin"
+          "gloss": "study of skin",
+          "ipa": "ˌdɝməˈtɑlədʒi"
         },
         {
           "bracket": "epi[derm]is",
           "word": "epidermis",
-          "gloss": "outer skin"
+          "gloss": "outer skin",
+          "ipa": "ˌɛpəˈdɝməs"
         },
         {
           "bracket": "hypo[derm]ic",
           "word": "hypodermic",
-          "gloss": "under the skin"
+          "gloss": "under the skin",
+          "ipa": "ˌhaɪpəˈdɝmɪk"
         }
       ],
       "legacyKeys": [
@@ -3380,17 +3621,20 @@
         {
           "bracket": "[gastr]itis",
           "word": "gastritis",
-          "gloss": "stomach inflammation"
+          "gloss": "stomach inflammation",
+          "ipa": "ɡæˈstraɪtəs"
         },
         {
           "bracket": "[gastr]onomy",
           "word": "gastronomy",
-          "gloss": "art of good eating"
+          "gloss": "art of good eating",
+          "ipa": "ɡæˈstrɑnəmi"
         },
         {
           "bracket": "[gastr]ic",
           "word": "gastric",
-          "gloss": "of the stomach"
+          "gloss": "of the stomach",
+          "ipa": "ˈɡæstrɪk"
         }
       ],
       "legacyKeys": [
@@ -3412,17 +3656,20 @@
         {
           "bracket": "[hemo]globin",
           "word": "hemoglobin",
-          "gloss": "blood protein"
+          "gloss": "blood protein",
+          "ipa": "ˌhiməˈɡloʊbən"
         },
         {
           "bracket": "[hem]orrhage",
           "word": "hemorrhage",
-          "gloss": "heavy bleeding"
+          "gloss": "heavy bleeding",
+          "ipa": "ˈhɛmɚɪdʒ"
         },
         {
           "bracket": "[hemo]philia",
           "word": "hemophilia",
-          "gloss": "bleeding disorder"
+          "gloss": "bleeding disorder",
+          "ipa": "ˌhiməˈfiliə"
         }
       ],
       "legacyKeys": [
@@ -3443,17 +3690,20 @@
         {
           "bracket": "[neo]logism",
           "word": "neologism",
-          "gloss": "newly coined word"
+          "gloss": "newly coined word",
+          "ipa": "niˈɑləˌdʒɪzəm"
         },
         {
           "bracket": "[neo]lithic",
           "word": "neolithic",
-          "gloss": "of the new stone age"
+          "gloss": "of the new stone age",
+          "ipa": "ˈnioʊˌlɪθɪk"
         },
         {
           "bracket": "[neo]phyte",
           "word": "neophyte",
-          "gloss": "new convert"
+          "gloss": "new convert",
+          "ipa": "ˈniəˌfaɪt"
         }
       ],
       "legacyKeys": [
@@ -3474,17 +3724,20 @@
         {
           "bracket": "[neur]ology",
           "word": "neurology",
-          "gloss": "study of nerves"
+          "gloss": "study of nerves",
+          "ipa": "nʊˈrɑlədʒi"
         },
         {
           "bracket": "[neur]on",
           "word": "neuron",
-          "gloss": "nerve cell"
+          "gloss": "nerve cell",
+          "ipa": "ˈnʊrɑn"
         },
         {
           "bracket": "[neur]al",
           "word": "neural",
-          "gloss": "relating to nerves"
+          "gloss": "relating to nerves",
+          "ipa": "ˈnʊrəl"
         }
       ],
       "legacyKeys": [
@@ -3505,17 +3758,20 @@
         {
           "bracket": "[ortho]graphy",
           "word": "orthography",
-          "gloss": "correct spelling"
+          "gloss": "correct spelling",
+          "ipa": "ɔrˈθɑɡrəfi"
         },
         {
           "bracket": "[ortho]dontist",
           "word": "orthodontist",
-          "gloss": "tooth straightener"
+          "gloss": "tooth straightener",
+          "ipa": "ˌɔrθəˈdɑntəst"
         },
         {
           "bracket": "[ortho]gonal",
           "word": "orthogonal",
-          "gloss": "perpendicular; having zero inner product"
+          "gloss": "perpendicular; having zero inner product",
+          "ipa": "ɔrˈθɔɡənəl"
         }
       ],
       "legacyKeys": [
@@ -3536,17 +3792,20 @@
         {
           "bracket": "[osteo]porosis",
           "word": "osteoporosis",
-          "gloss": "brittle-bone condition"
+          "gloss": "brittle-bone condition",
+          "ipa": "ˌɔstiˌɑpɚˈoʊsɪs"
         },
         {
           "bracket": "[osteo]path",
           "word": "osteopath",
-          "gloss": "bone therapist"
+          "gloss": "bone therapist",
+          "ipa": "ˈɑstiəˌpæθ"
         },
         {
           "bracket": "[osteo]logy",
           "word": "osteology",
-          "gloss": "study of bones"
+          "gloss": "study of bones",
+          "ipa": "ˌɑstiˈɑlədʒi"
         }
       ],
       "legacyKeys": [
@@ -3567,17 +3826,20 @@
         {
           "bracket": "[pan]orama",
           "word": "panorama",
-          "gloss": "view of all"
+          "gloss": "view of all",
+          "ipa": "ˌpænɚˈæmə"
         },
         {
           "bracket": "[pan]acea",
           "word": "panacea",
-          "gloss": "cure-all"
+          "gloss": "cure-all",
+          "ipa": "ˌpænəˈsiə"
         },
         {
           "bracket": "[pan]demic",
           "word": "pandemic",
-          "gloss": "affecting all people"
+          "gloss": "affecting all people",
+          "ipa": "pænˈdɛmɪk"
         }
       ],
       "legacyKeys": [
@@ -3598,17 +3860,20 @@
         {
           "bracket": "pack[age]",
           "word": "package",
-          "gloss": "wrapped items"
+          "gloss": "wrapped items",
+          "ipa": "ˈpækədʒ"
         },
         {
           "bracket": "mile[age]",
           "word": "mileage",
-          "gloss": "distance in miles"
+          "gloss": "distance in miles",
+          "ipa": "ˈmaɪlədʒ"
         },
         {
           "bracket": "voy[age]",
           "word": "voyage",
-          "gloss": "long journey"
+          "gloss": "long journey",
+          "ipa": "ˈvɔɪədʒ"
         }
       ],
       "legacyKeys": [
@@ -3630,17 +3895,20 @@
         {
           "bracket": "import[ance]",
           "word": "importance",
-          "gloss": "quality of mattering"
+          "gloss": "quality of mattering",
+          "ipa": "ˌɪmˈpɔrtəns"
         },
         {
           "bracket": "depend[ence]",
           "word": "dependence",
-          "gloss": "state of relying"
+          "gloss": "state of relying",
+          "ipa": "dɪˈpɛndəns"
         },
         {
           "bracket": "resist[ance]",
           "word": "resistance",
-          "gloss": "act of opposing"
+          "gloss": "act of opposing",
+          "ipa": "rɪˈzɪstəns"
         }
       ],
       "legacyKeys": [
@@ -3662,17 +3930,20 @@
         {
           "bracket": "assist[ant]",
           "word": "assistant",
-          "gloss": "one who helps"
+          "gloss": "one who helps",
+          "ipa": "əˈsɪstənt"
         },
         {
           "bracket": "resid[ent]",
           "word": "resident",
-          "gloss": "one who dwells"
+          "gloss": "one who dwells",
+          "ipa": "ˈrɛzɪdənt"
         },
         {
           "bracket": "stud[ent]",
           "word": "student",
-          "gloss": "one who studies"
+          "gloss": "one who studies",
+          "ipa": "ˈstudənt"
         }
       ],
       "legacyKeys": [
@@ -3694,17 +3965,20 @@
         {
           "bracket": "libr[ary]",
           "word": "library",
-          "gloss": "place for books"
+          "gloss": "place for books",
+          "ipa": "ˈlaɪbrɛˌri"
         },
         {
           "bracket": "element[ary]",
           "word": "elementary",
-          "gloss": "relating to basics"
+          "gloss": "relating to basics",
+          "ipa": "ˌɛləˈmɛntri"
         },
         {
           "bracket": "brew[ery]",
           "word": "brewery",
-          "gloss": "place for brewing"
+          "gloss": "place for brewing",
+          "ipa": "ˈbruɚi"
         }
       ],
       "legacyKeys": [
@@ -3725,17 +3999,20 @@
         {
           "bracket": "activ[ate]",
           "word": "activate",
-          "gloss": "make active"
+          "gloss": "make active",
+          "ipa": "ˈæktəˌveɪt"
         },
         {
           "bracket": "fortun[ate]",
           "word": "fortunate",
-          "gloss": "having luck"
+          "gloss": "having luck",
+          "ipa": "ˈfɔrtʃənət"
         },
         {
           "bracket": "separ[ate]",
           "word": "separate",
-          "gloss": "set apart"
+          "gloss": "set apart",
+          "ipa": "ˈsɛpɚˌeɪt"
         }
       ],
       "legacyKeys": [
@@ -3756,17 +4033,20 @@
         {
           "bracket": "employ[ee]",
           "word": "employee",
-          "gloss": "one who is hired"
+          "gloss": "one who is hired",
+          "ipa": "ɛmˈplɔɪi"
         },
         {
           "bracket": "trust[ee]",
           "word": "trustee",
-          "gloss": "one entrusted"
+          "gloss": "one entrusted",
+          "ipa": "ˌtrʌˈsti"
         },
         {
           "bracket": "refug[ee]",
           "word": "refugee",
-          "gloss": "one who flees"
+          "gloss": "one who flees",
+          "ipa": "ˈrɛfjudʒi"
         }
       ],
       "legacyKeys": [
@@ -3787,17 +4067,20 @@
         {
           "bracket": "music[ian]",
           "word": "musician",
-          "gloss": "person skilled in music"
+          "gloss": "person skilled in music",
+          "ipa": "mjuˈzɪʃən"
         },
         {
           "bracket": "histor[ian]",
           "word": "historian",
-          "gloss": "scholar of history"
+          "gloss": "scholar of history",
+          "ipa": "hɪˈstɔriən"
         },
         {
           "bracket": "Ital[ian]",
           "word": "Italian",
-          "gloss": "of Italy"
+          "gloss": "of Italy",
+          "ipa": "ˌɪˈtæljən"
         }
       ],
       "legacyKeys": [
@@ -3820,17 +4103,20 @@
         {
           "bracket": "histor[ic]",
           "word": "historic",
-          "gloss": "relating to history"
+          "gloss": "relating to history",
+          "ipa": "hɪˈstɔrɪk"
         },
         {
           "bracket": "log[ical]",
           "word": "logical",
-          "gloss": "relating to reason"
+          "gloss": "relating to reason",
+          "ipa": "ˈlɑdʒɪkəl"
         },
         {
           "bracket": "econom[ic]",
           "word": "economic",
-          "gloss": "relating to the economy"
+          "gloss": "relating to the economy",
+          "ipa": "ˌɛkəˈnɑmɪk"
         }
       ],
       "legacyKeys": [
@@ -3852,17 +4138,20 @@
         {
           "bracket": "book[let]",
           "word": "booklet",
-          "gloss": "small book"
+          "gloss": "small book",
+          "ipa": "ˈbʊklɪt"
         },
         {
           "bracket": "drop[let]",
           "word": "droplet",
-          "gloss": "small drop"
+          "gloss": "small drop",
+          "ipa": "ˈdrɑplət"
         },
         {
           "bracket": "cigar[ette]",
           "word": "cigarette",
-          "gloss": "small cigar"
+          "gloss": "small cigar",
+          "ipa": "ˌsɪɡɚˈɛt"
         }
       ],
       "legacyKeys": [
@@ -3883,17 +4172,20 @@
         {
           "bracket": "press[ure]",
           "word": "pressure",
-          "gloss": "force applied"
+          "gloss": "force applied",
+          "ipa": "ˈprɛʃɚ"
         },
         {
           "bracket": "fail[ure]",
           "word": "failure",
-          "gloss": "lack of success"
+          "gloss": "lack of success",
+          "ipa": "ˈfeɪljɚ"
         },
         {
           "bracket": "clos[ure]",
           "word": "closure",
-          "gloss": "act of closing"
+          "gloss": "act of closing",
+          "ipa": "ˈkloʊʒɚ"
         }
       ],
       "legacyKeys": [
@@ -3915,17 +4207,20 @@
         {
           "bracket": "home[ward]",
           "word": "homeward",
-          "gloss": "toward home"
+          "gloss": "toward home",
+          "ipa": "ˈhoʊmwɚd"
         },
         {
           "bracket": "clock[wise]",
           "word": "clockwise",
-          "gloss": "in clock direction"
+          "gloss": "in clock direction",
+          "ipa": "ˈklɑˌkwaɪz"
         },
         {
           "bracket": "like[wise]",
           "word": "likewise",
-          "gloss": "in the same way"
+          "gloss": "in the same way",
+          "ipa": "ˈlaɪˌkwaɪz"
         }
       ],
       "legacyKeys": [
@@ -3947,12 +4242,14 @@
         {
           "bracket": "[ab]jure",
           "word": "abjure",
-          "gloss": "renounce solemnly"
+          "gloss": "renounce solemnly",
+          "ipa": "æbˈdʒʊr"
         },
         {
           "bracket": "[abs]tain",
           "word": "abstain",
-          "gloss": "refrain deliberately"
+          "gloss": "refrain deliberately",
+          "ipa": "əbˈsteɪn"
         }
       ],
       "legacyKeys": [
@@ -3973,12 +4270,14 @@
         {
           "bracket": "[ambi]valent",
           "word": "ambivalent",
-          "gloss": "torn between opposing feelings"
+          "gloss": "torn between opposing feelings",
+          "ipa": "æmˈbɪvələnt"
         },
         {
           "bracket": "[ambi]ent",
           "word": "ambient",
-          "gloss": "surrounding"
+          "gloss": "surrounding",
+          "ipa": "ˈæmbiənt"
         }
       ],
       "legacyKeys": [
@@ -3999,12 +4298,14 @@
         {
           "bracket": "[ante]diluvian",
           "word": "antediluvian",
-          "gloss": "hopelessly antiquated"
+          "gloss": "hopelessly antiquated",
+          "ipa": "ˌæntidɪˈluviən"
         },
         {
           "bracket": "[ante]cedent",
           "word": "antecedent",
-          "gloss": "a preceding event"
+          "gloss": "a preceding event",
+          "ipa": "ˌænˈtɛsədənt"
         }
       ],
       "legacyKeys": [
@@ -4025,12 +4326,14 @@
         {
           "bracket": "[circum]locution",
           "word": "circumlocution",
-          "gloss": "roundabout speech"
+          "gloss": "roundabout speech",
+          "ipa": "ˌsɜrkəmloʊˈkjuʃən"
         },
         {
           "bracket": "[circum]spect",
           "word": "circumspect",
-          "gloss": "wary"
+          "gloss": "wary",
+          "ipa": "ˈsɝkəmˌspɛkt"
         }
       ],
       "legacyKeys": [
@@ -4051,12 +4354,14 @@
         {
           "bracket": "[contra]vene",
           "word": "contravene",
-          "gloss": "violate a rule"
+          "gloss": "violate a rule",
+          "ipa": "ˈkɑntrəˌvin"
         },
         {
           "bracket": "[contra]band",
           "word": "contraband",
-          "gloss": "smuggled goods"
+          "gloss": "smuggled goods",
+          "ipa": "ˈkɑntrəˌbænd"
         }
       ],
       "legacyKeys": [
@@ -4077,12 +4382,14 @@
         {
           "bracket": "[extra]neous",
           "word": "extraneous",
-          "gloss": "irrelevant"
+          "gloss": "irrelevant",
+          "ipa": "ɛkˈstreɪniəs"
         },
         {
           "bracket": "[extra]polate",
           "word": "extrapolate",
-          "gloss": "infer beyond the known data"
+          "gloss": "infer beyond the known data",
+          "ipa": "ɛkˈstræpəˌleɪt"
         }
       ],
       "legacyKeys": [
@@ -4103,12 +4410,14 @@
         {
           "bracket": "[ob]fuscate",
           "word": "obfuscate",
-          "gloss": "deliberately obscure"
+          "gloss": "deliberately obscure",
+          "ipa": "ˈɑbfəˌskeɪt"
         },
         {
           "bracket": "[ob]streperous",
           "word": "obstreperous",
-          "gloss": "noisily defiant"
+          "gloss": "noisily defiant",
+          "ipa": "əbˈstrɛpɚəs"
         }
       ],
       "legacyKeys": [
@@ -4129,12 +4438,14 @@
         {
           "bracket": "[per]vade",
           "word": "pervade",
-          "gloss": "spread throughout"
+          "gloss": "spread throughout",
+          "ipa": "pɚˈveɪd"
         },
         {
           "bracket": "[per]spicacious",
           "word": "perspicacious",
-          "gloss": "shrewd"
+          "gloss": "shrewd",
+          "ipa": "pɚspəˈkeɪʃəs"
         }
       ],
       "legacyKeys": [
@@ -4155,12 +4466,14 @@
         {
           "bracket": "[retro]grade",
           "word": "retrograde",
-          "gloss": "declining"
+          "gloss": "declining",
+          "ipa": "ˈrɛtrəˌɡreɪd"
         },
         {
           "bracket": "[retro]spective",
           "word": "retrospective",
-          "gloss": "looking back"
+          "gloss": "looking back",
+          "ipa": "ˌrɛtrəˈspɛktɪv"
         }
       ],
       "legacyKeys": [
@@ -4182,12 +4495,14 @@
         {
           "bracket": "[a]pathy",
           "word": "apathy",
-          "gloss": "lack of feeling"
+          "gloss": "lack of feeling",
+          "ipa": "ˈæpəθi"
         },
         {
           "bracket": "[an]odyne",
           "word": "anodyne",
-          "gloss": "pain-relieving"
+          "gloss": "pain-relieving",
+          "ipa": "ˈænəˌdaɪn"
         }
       ],
       "legacyKeys": [
@@ -4208,12 +4523,14 @@
         {
           "bracket": "[cata]strophe",
           "word": "catastrophe",
-          "gloss": "sudden disaster"
+          "gloss": "sudden disaster",
+          "ipa": "kəˈtæstrəfi"
         },
         {
           "bracket": "[cata]clysm",
           "word": "cataclysm",
-          "gloss": "violent upheaval"
+          "gloss": "violent upheaval",
+          "ipa": "ˈkætəˌklɪsəm"
         }
       ],
       "legacyKeys": [
@@ -4234,12 +4551,14 @@
         {
           "bracket": "[dia]phanous",
           "word": "diaphanous",
-          "gloss": "sheer and translucent"
+          "gloss": "sheer and translucent",
+          "ipa": "daɪˈæfənɪs"
         },
         {
           "bracket": "[dia]spora",
           "word": "diaspora",
-          "gloss": "scattering of a people"
+          "gloss": "scattering of a people",
+          "ipa": "daɪˈæspɚə"
         }
       ],
       "legacyKeys": [
@@ -4260,12 +4579,14 @@
         {
           "bracket": "[epi]taph",
           "word": "epitaph",
-          "gloss": "tomb inscription"
+          "gloss": "tomb inscription",
+          "ipa": "ˈɛpəˌtæf"
         },
         {
           "bracket": "[epi]gram",
           "word": "epigram",
-          "gloss": "short witty saying"
+          "gloss": "short witty saying",
+          "ipa": "ˈɛpəˌɡræm"
         }
       ],
       "legacyKeys": [
@@ -4286,12 +4607,14 @@
         {
           "bracket": "[hyper]bole",
           "word": "hyperbole",
-          "gloss": "deliberate exaggeration"
+          "gloss": "deliberate exaggeration",
+          "ipa": "haɪˈpɝbəˌli"
         },
         {
           "bracket": "[hyper]trophy",
           "word": "hypertrophy",
-          "gloss": "abnormal enlargement"
+          "gloss": "abnormal enlargement",
+          "ipa": "ˈhaɪpɚˌtroʊfi"
         }
       ],
       "legacyKeys": [
@@ -4312,12 +4635,14 @@
         {
           "bracket": "[hypo]crisy",
           "word": "hypocrisy",
-          "gloss": "feigned virtue"
+          "gloss": "feigned virtue",
+          "ipa": "hɪˈpɑkrəsi"
         },
         {
           "bracket": "[hypo]thetical",
           "word": "hypothetical",
-          "gloss": "supposed"
+          "gloss": "supposed",
+          "ipa": "ˌhaɪpəˈθɛtəkəl"
         }
       ],
       "legacyKeys": [
@@ -4338,12 +4663,14 @@
         {
           "bracket": "[meta]phor",
           "word": "metaphor",
-          "gloss": "figurative transfer"
+          "gloss": "figurative transfer",
+          "ipa": "ˈmɛtəfɔr"
         },
         {
           "bracket": "[meta]morphosis",
           "word": "metamorphosis",
-          "gloss": "transformation"
+          "gloss": "transformation",
+          "ipa": "ˌmɛtəˈmɔrfəsəs"
         }
       ],
       "legacyKeys": [
@@ -4364,12 +4691,14 @@
         {
           "bracket": "[para]digm",
           "word": "paradigm",
-          "gloss": "model pattern"
+          "gloss": "model pattern",
+          "ipa": "ˈpɛrəˌdaɪm"
         },
         {
           "bracket": "[para]phrase",
           "word": "paraphrase",
-          "gloss": "restate in other words"
+          "gloss": "restate in other words",
+          "ipa": "ˈpɛrəˌfreɪz"
         }
       ],
       "legacyKeys": [
@@ -4390,12 +4719,14 @@
         {
           "bracket": "[peri]phrasis",
           "word": "periphrasis",
-          "gloss": "circumlocution"
+          "gloss": "circumlocution",
+          "ipa": "pəˈrɪfrəsɪs"
         },
         {
           "bracket": "[peri]pheral",
           "word": "peripheral",
-          "gloss": "marginal"
+          "gloss": "marginal",
+          "ipa": "pɚˈɪfɚəl"
         }
       ],
       "legacyKeys": [
@@ -4417,12 +4748,14 @@
         {
           "bracket": "[syn]thesis",
           "word": "synthesis",
-          "gloss": "combination"
+          "gloss": "combination",
+          "ipa": "ˈsɪnθəsəs"
         },
         {
           "bracket": "[sym]biosis",
           "word": "symbiosis",
-          "gloss": "living together"
+          "gloss": "living together",
+          "ipa": "ˌsɪmbaɪˈoʊsəs"
         }
       ],
       "legacyKeys": [
@@ -4443,12 +4776,14 @@
         {
           "bracket": "[ambul]atory",
           "word": "ambulatory",
-          "gloss": "able to walk"
+          "gloss": "able to walk",
+          "ipa": "ˈæmbjələˌtɔri"
         },
         {
           "bracket": "per[ambul]ate",
           "word": "perambulate",
-          "gloss": "stroll through"
+          "gloss": "stroll through",
+          "ipa": "pərˈæmbjəˌleɪt"
         }
       ],
       "legacyKeys": [
@@ -4469,12 +4804,14 @@
         {
           "bracket": "[anim]osity",
           "word": "animosity",
-          "gloss": "hostility"
+          "gloss": "hostility",
+          "ipa": "ˌænəˈmɑsəti"
         },
         {
           "bracket": "magn[anim]ous",
           "word": "magnanimous",
-          "gloss": "noble-minded"
+          "gloss": "noble-minded",
+          "ipa": "mæɡˈnænəməs"
         }
       ],
       "legacyKeys": [
@@ -4496,12 +4833,14 @@
         {
           "bracket": "[belli]gerent",
           "word": "belligerent",
-          "gloss": "hostile"
+          "gloss": "hostile",
+          "ipa": "bəˈlɪdʒɚənt"
         },
         {
           "bracket": "ante[bell]um",
           "word": "antebellum",
-          "gloss": "before the war"
+          "gloss": "before the war",
+          "ipa": "ˌæntɪˈbɛləm"
         }
       ],
       "legacyKeys": [
@@ -4523,12 +4862,14 @@
         {
           "bracket": "de[cad]ence",
           "word": "decadence",
-          "gloss": "decline"
+          "gloss": "decline",
+          "ipa": "ˈdɛkədəns"
         },
         {
           "bracket": "de[cid]uous",
           "word": "deciduous",
-          "gloss": "shedding leaves"
+          "gloss": "shedding leaves",
+          "ipa": "ˌdɪˈsɪdʒuəs"
         }
       ],
       "legacyKeys": [
@@ -4549,12 +4890,14 @@
         {
           "bracket": "[capit]ulate",
           "word": "capitulate",
-          "gloss": "surrender"
+          "gloss": "surrender",
+          "ipa": "kəˈpɪtʃulɪt"
         },
         {
           "bracket": "de[capit]ate",
           "word": "decapitate",
-          "gloss": "behead"
+          "gloss": "behead",
+          "ipa": "diˈkæpəˌteɪt"
         }
       ],
       "legacyKeys": [
@@ -4576,12 +4919,14 @@
         {
           "bracket": "se[clud]e",
           "word": "seclude",
-          "gloss": "isolate"
+          "gloss": "isolate",
+          "ipa": "səˈklud"
         },
         {
           "bracket": "pre[clud]e",
           "word": "preclude",
-          "gloss": "make impossible"
+          "gloss": "make impossible",
+          "ipa": "prɪˈklud"
         }
       ],
       "legacyKeys": [
@@ -4602,12 +4947,14 @@
         {
           "bracket": "con[cord]",
           "word": "concord",
-          "gloss": "harmony"
+          "gloss": "harmony",
+          "ipa": "ˈkɑnˌkɔrd"
         },
         {
           "bracket": "[cord]ial",
           "word": "cordial",
-          "gloss": "warm"
+          "gloss": "warm",
+          "ipa": "ˈkɔrdʒəl"
         }
       ],
       "legacyKeys": [
@@ -4628,12 +4975,14 @@
         {
           "bracket": "[culp]able",
           "word": "culpable",
-          "gloss": "deserving blame"
+          "gloss": "deserving blame",
+          "ipa": "ˈkʌlpəbəl"
         },
         {
           "bracket": "ex[culp]ate",
           "word": "exculpate",
-          "gloss": "clear of blame"
+          "gloss": "clear of blame",
+          "ipa": "ˌɛkˈskʌlpeɪt"
         }
       ],
       "legacyKeys": [
@@ -4654,12 +5003,14 @@
         {
           "bracket": "[dur]ess",
           "word": "duress",
-          "gloss": "coercion"
+          "gloss": "coercion",
+          "ipa": "ˈdʊrɛs"
         },
         {
           "bracket": "ob[dur]ate",
           "word": "obdurate",
-          "gloss": "stubborn"
+          "gloss": "stubborn",
+          "ipa": "ˈɑbdɚət"
         }
       ],
       "legacyKeys": [
@@ -4680,12 +5031,14 @@
         {
           "bracket": "[equ]itable",
           "word": "equitable",
-          "gloss": "fair"
+          "gloss": "fair",
+          "ipa": "ˈɛkwətəbəl"
         },
         {
           "bracket": "[equ]animity",
           "word": "equanimity",
-          "gloss": "composure"
+          "gloss": "composure",
+          "ipa": "ˌikwəˈnɪmɪti"
         }
       ],
       "legacyKeys": [
@@ -4706,12 +5059,14 @@
         {
           "bracket": "mis[anthrop]e",
           "word": "misanthrope",
-          "gloss": "hater of humankind"
+          "gloss": "hater of humankind",
+          "ipa": "ˈmɪsənˌθroʊp"
         },
         {
           "bracket": "[anthrop]ology",
           "word": "anthropology",
-          "gloss": "study of humanity"
+          "gloss": "study of humanity",
+          "ipa": "ˌænθrəˈpɑlədʒi"
         }
       ],
       "legacyKeys": [
@@ -4732,12 +5087,14 @@
         {
           "bracket": "[arch]etype",
           "word": "archetype",
-          "gloss": "original model"
+          "gloss": "original model",
+          "ipa": "ˈɑrkɪˌtaɪp"
         },
         {
           "bracket": "olig[arch]y",
           "word": "oligarchy",
-          "gloss": "rule by a few"
+          "gloss": "rule by a few",
+          "ipa": "ˈɑləˌɡɑrki"
         }
       ],
       "legacyKeys": [
@@ -4758,12 +5115,14 @@
         {
           "bracket": "ana[chron]ism",
           "word": "anachronism",
-          "gloss": "thing out of its time"
+          "gloss": "thing out of its time",
+          "ipa": "əˈnækrəˌnɪzəm"
         },
         {
           "bracket": "syn[chron]ous",
           "word": "synchronous",
-          "gloss": "simultaneous"
+          "gloss": "simultaneous",
+          "ipa": "ˈsɪŋkrənəs"
         }
       ],
       "legacyKeys": [
@@ -4784,12 +5143,14 @@
         {
           "bracket": "[cosm]opolitan",
           "word": "cosmopolitan",
-          "gloss": "worldly"
+          "gloss": "worldly",
+          "ipa": "ˌkɑzməˈpɑlətən"
         },
         {
           "bracket": "micro[cosm]",
           "word": "microcosm",
-          "gloss": "small-scale world"
+          "gloss": "small-scale world",
+          "ipa": "ˈmaɪkrəˌkɑzəm"
         }
       ],
       "legacyKeys": [
@@ -4810,12 +5171,14 @@
         {
           "bracket": "auto[crat]",
           "word": "autocrat",
-          "gloss": "absolute ruler"
+          "gloss": "absolute ruler",
+          "ipa": "ˈɔtəˌkræt"
         },
         {
           "bracket": "pluto[crat]",
           "word": "plutocrat",
-          "gloss": "wealthy elite"
+          "gloss": "wealthy elite",
+          "ipa": "ˈplutəˌkræt"
         }
       ],
       "legacyKeys": [
@@ -4836,12 +5199,14 @@
         {
           "bracket": "[dem]agogue",
           "word": "demagogue",
-          "gloss": "rabble-rouser"
+          "gloss": "rabble-rouser",
+          "ipa": "ˈdɛməˌɡɑɡ"
         },
         {
           "bracket": "en[dem]ic",
           "word": "endemic",
-          "gloss": "native to a region"
+          "gloss": "native to a region",
+          "ipa": "ɛnˈdɛmɪk"
         }
       ],
       "legacyKeys": [
@@ -4862,12 +5227,14 @@
         {
           "bracket": "ortho[dox]",
           "word": "orthodox",
-          "gloss": "conventional"
+          "gloss": "conventional",
+          "ipa": "ˈɔrθəˌdɑks"
         },
         {
           "bracket": "hetero[dox]",
           "word": "heterodox",
-          "gloss": "unorthodox"
+          "gloss": "unorthodox",
+          "ipa": "ˈhɛtɚəˌdɑks"
         }
       ],
       "legacyKeys": [
@@ -4888,12 +5255,14 @@
         {
           "bracket": "[gen]esis",
           "word": "genesis",
-          "gloss": "origin"
+          "gloss": "origin",
+          "ipa": "ˈdʒɛnəsəs"
         },
         {
           "bracket": "[gen]ealogy",
           "word": "genealogy",
-          "gloss": "study of ancestry"
+          "gloss": "study of ancestry",
+          "ipa": "ˌdʒiniˈɑlədʒi"
         }
       ],
       "legacyKeys": [
@@ -4914,12 +5283,14 @@
         {
           "bracket": "poly[morph]ous",
           "word": "polymorphous",
-          "gloss": "many-shaped"
+          "gloss": "many-shaped",
+          "ipa": "ˌpɑliˈmɔrfəs"
         },
         {
           "bracket": "a[morph]ous",
           "word": "amorphous",
-          "gloss": "shapeless"
+          "gloss": "shapeless",
+          "ipa": "əˈmɔrfəs"
         }
       ],
       "legacyKeys": [
@@ -4940,12 +5311,14 @@
         {
           "bracket": "auto[nom]y",
           "word": "autonomy",
-          "gloss": "self-governance"
+          "gloss": "self-governance",
+          "ipa": "ɔˈtɑnəmi"
         },
         {
           "bracket": "astro[nom]y",
           "word": "astronomy",
-          "gloss": "law of the stars"
+          "gloss": "law of the stars",
+          "ipa": "əˈstrɑnəmi"
         }
       ],
       "legacyKeys": [
@@ -4966,12 +5339,14 @@
         {
           "bracket": "syn[onym]",
           "word": "synonym",
-          "gloss": "equivalent word"
+          "gloss": "equivalent word",
+          "ipa": "ˈsɪnəˌnɪm"
         },
         {
           "bracket": "pseud[onym]",
           "word": "pseudonym",
-          "gloss": "false name"
+          "gloss": "false name",
+          "ipa": "ˈsudəˌnɪm"
         }
       ],
       "legacyKeys": [
@@ -4992,12 +5367,14 @@
         {
           "bracket": "wis[dom]",
           "word": "wisdom",
-          "gloss": "accumulated knowledge"
+          "gloss": "accumulated knowledge",
+          "ipa": "ˈwɪzdəm"
         },
         {
           "bracket": "thral[dom]",
           "word": "thraldom",
-          "gloss": "bondage"
+          "gloss": "bondage",
+          "ipa": "ˈθrɔldəm"
         }
       ],
       "legacyKeys": [
@@ -5018,12 +5395,14 @@
         {
           "bracket": "hire[ling]",
           "word": "hireling",
-          "gloss": "mercenary"
+          "gloss": "mercenary",
+          "ipa": "ˈhaɪərlɪŋ"
         },
         {
           "bracket": "found[ling]",
           "word": "foundling",
-          "gloss": "abandoned child"
+          "gloss": "abandoned child",
+          "ipa": "ˈfaʊndlɪŋ"
         }
       ],
       "legacyKeys": [
@@ -5044,12 +5423,14 @@
         {
           "bracket": "wed[lock]",
           "word": "wedlock",
-          "gloss": "marriage"
+          "gloss": "marriage",
+          "ipa": "ˈwɛdˌlɑk"
         },
         {
           "bracket": "fore[lock]",
           "word": "forelock",
-          "gloss": "tuft of hair"
+          "gloss": "tuft of hair",
+          "ipa": "ˈfɔrˌlɑk"
         }
       ],
       "legacyKeys": [
@@ -5070,12 +5451,14 @@
         {
           "bracket": "irk[some]",
           "word": "irksome",
-          "gloss": "tedious"
+          "gloss": "tedious",
+          "ipa": "ˈɝksəm"
         },
         {
           "bracket": "loath[some]",
           "word": "loathsome",
-          "gloss": "repugnant"
+          "gloss": "repugnant",
+          "ipa": "ˈloʊðsəm"
         }
       ],
       "legacyKeys": [
@@ -5096,12 +5479,14 @@
         {
           "bracket": "spin[ster]",
           "word": "spinster",
-          "gloss": "unmarried woman"
+          "gloss": "unmarried woman",
+          "ipa": "ˈspɪnstɚ"
         },
         {
           "bracket": "trick[ster]",
           "word": "trickster",
-          "gloss": "deceiver"
+          "gloss": "deceiver",
+          "ipa": "ˈtrɪkstɚ"
         }
       ],
       "legacyKeys": [
@@ -5122,12 +5507,14 @@
         {
           "bracket": "ship[wright]",
           "word": "shipwright",
-          "gloss": "boat builder"
+          "gloss": "boat builder",
+          "ipa": "ˈʃɪˌpraɪt"
         },
         {
           "bracket": "play[wright]",
           "word": "playwright",
-          "gloss": "dramatist"
+          "gloss": "dramatist",
+          "ipa": "ˈpleɪˌraɪt"
         }
       ],
       "legacyKeys": [
@@ -5148,12 +5535,14 @@
         {
           "bracket": "[be]reave",
           "word": "bereave",
-          "gloss": "deprive"
+          "gloss": "deprive",
+          "ipa": "bɚˈiv"
         },
         {
           "bracket": "[be]smirch",
           "word": "besmirch",
-          "gloss": "stain"
+          "gloss": "stain",
+          "ipa": "bɪˈsmɜrtʃ"
         }
       ],
       "legacyKeys": [
@@ -5174,12 +5563,14 @@
         {
           "bracket": "[for]lorn",
           "word": "forlorn",
-          "gloss": "abandoned"
+          "gloss": "abandoned",
+          "ipa": "fɚˈlɔrn"
         },
         {
           "bracket": "[for]swear",
           "word": "forswear",
-          "gloss": "renounce on oath"
+          "gloss": "renounce on oath",
+          "ipa": "fɔrˈswɛr"
         }
       ],
       "legacyKeys": [
@@ -5200,12 +5591,14 @@
         {
           "bracket": "[with]stand",
           "word": "withstand",
-          "gloss": "resist"
+          "gloss": "resist",
+          "ipa": "wɪθˈstænd"
         },
         {
           "bracket": "[with]hold",
           "word": "withhold",
-          "gloss": "keep back"
+          "gloss": "keep back",
+          "ipa": "wɪθˈhoʊld"
         }
       ],
       "legacyKeys": [
@@ -5226,12 +5619,14 @@
         {
           "bracket": "per[fid]y",
           "word": "perfidy",
-          "gloss": "treachery"
+          "gloss": "treachery",
+          "ipa": "ˈpɝfɪdi"
         },
         {
           "bracket": "[fid]uciary",
           "word": "fiduciary",
-          "gloss": "trustee"
+          "gloss": "trustee",
+          "ipa": "fəˈduʃiˌɛri"
         }
       ],
       "legacyKeys": [
@@ -5253,12 +5648,14 @@
         {
           "bracket": "af[flu]ent",
           "word": "affluent",
-          "gloss": "wealthy"
+          "gloss": "wealthy",
+          "ipa": "ˈæfluənt"
         },
         {
           "bracket": "[fluct]uate",
           "word": "fluctuate",
-          "gloss": "vary irregularly"
+          "gloss": "vary irregularly",
+          "ipa": "ˈflʌktʃəˌweɪt"
         }
       ],
       "legacyKeys": [
@@ -5279,12 +5676,14 @@
         {
           "bracket": "in[grat]iate",
           "word": "ingratiate",
-          "gloss": "win favor"
+          "gloss": "win favor",
+          "ipa": "ˌɪŋˈɡreɪʃiˌeɪt"
         },
         {
           "bracket": "[grat]uitous",
           "word": "gratuitous",
-          "gloss": "unwarranted"
+          "gloss": "unwarranted",
+          "ipa": "ɡrəˈtuətəs"
         }
       ],
       "legacyKeys": [
@@ -5306,12 +5705,14 @@
         {
           "bracket": "[jur]isdiction",
           "word": "jurisdiction",
-          "gloss": "legal authority"
+          "gloss": "legal authority",
+          "ipa": "ˌdʒʊrəsˈdɪkʃən"
         },
         {
           "bracket": "per[jur]y",
           "word": "perjury",
-          "gloss": "lying under oath"
+          "gloss": "lying under oath",
+          "ipa": "ˈpɝdʒɚi"
         }
       ],
       "legacyKeys": [
@@ -5333,12 +5734,14 @@
         {
           "bracket": "[loqu]acious",
           "word": "loquacious",
-          "gloss": "talkative"
+          "gloss": "talkative",
+          "ipa": "loʊˈkweɪʃəs"
         },
         {
           "bracket": "e[locut]ion",
           "word": "elocution",
-          "gloss": "manner of speaking"
+          "gloss": "manner of speaking",
+          "ipa": "ˌɛləˈkjuʃən"
         }
       ],
       "legacyKeys": [
@@ -5359,12 +5762,14 @@
         {
           "bracket": "[magn]ate",
           "word": "magnate",
-          "gloss": "powerful person"
+          "gloss": "powerful person",
+          "ipa": "ˈmæɡnət"
         },
         {
           "bracket": "[magn]iloquent",
           "word": "magniloquent",
-          "gloss": "lofty in speech"
+          "gloss": "lofty in speech",
+          "ipa": "mæɡˈnɪləkwənt"
         }
       ],
       "legacyKeys": [
@@ -5386,12 +5791,14 @@
         {
           "bracket": "[mal]evolent",
           "word": "malevolent",
-          "gloss": "wishing harm"
+          "gloss": "wishing harm",
+          "ipa": "məˈlɛvələnt"
         },
         {
           "bracket": "[male]diction",
           "word": "malediction",
-          "gloss": "a curse"
+          "gloss": "a curse",
+          "ipa": "ˌmælɪˈdɪkʃən"
         }
       ],
       "legacyKeys": [
@@ -5412,12 +5819,14 @@
         {
           "bracket": "[mort]ify",
           "word": "mortify",
-          "gloss": "humiliate"
+          "gloss": "humiliate",
+          "ipa": "ˈmɔrtɪˌfaɪ"
         },
         {
           "bracket": "[mort]uary",
           "word": "mortuary",
-          "gloss": "place for the dead"
+          "gloss": "place for the dead",
+          "ipa": "ˈmɔrtʃuˌɛri"
         }
       ],
       "legacyKeys": [
@@ -5439,12 +5848,14 @@
         {
           "bracket": "im[pel]",
           "word": "impel",
-          "gloss": "urge forward"
+          "gloss": "urge forward",
+          "ipa": "ˌɪmˈpɛl"
         },
         {
           "bracket": "re[puls]ive",
           "word": "repulsive",
-          "gloss": "causing aversion"
+          "gloss": "causing aversion",
+          "ipa": "riˈpʌlsɪv"
         }
       ],
       "legacyKeys": [
@@ -5466,12 +5877,14 @@
         {
           "bracket": "non [sequ]itur",
           "word": "non sequitur",
-          "gloss": "illogical conclusion"
+          "gloss": "illogical conclusion",
+          "ipa": "nɑn ˈsɛkwɪtɚ"
         },
         {
           "bracket": "per[secut]e",
           "word": "persecute",
-          "gloss": "harass"
+          "gloss": "harass",
+          "ipa": "ˈpɝsəˌkjut"
         }
       ],
       "legacyKeys": [
@@ -5493,12 +5906,14 @@
         {
           "bracket": "in[fract]ion",
           "word": "infraction",
-          "gloss": "violation"
+          "gloss": "violation",
+          "ipa": "ˌɪnˈfrækʃən"
         },
         {
           "bracket": "re[fract]ory",
           "word": "refractory",
-          "gloss": "stubbornly resistant"
+          "gloss": "stubbornly resistant",
+          "ipa": "rəˈfræktɚi"
         }
       ],
       "legacyKeys": [
@@ -5520,12 +5935,14 @@
         {
           "bracket": "de[lud]e",
           "word": "delude",
-          "gloss": "mislead"
+          "gloss": "mislead",
+          "ipa": "dɪˈlud"
         },
         {
           "bracket": "al[lus]ion",
           "word": "allusion",
-          "gloss": "indirect reference"
+          "gloss": "indirect reference",
+          "ipa": "əˈluʒən"
         }
       ],
       "legacyKeys": [
@@ -5546,12 +5963,14 @@
         {
           "bracket": "[sanct]imonious",
           "word": "sanctimonious",
-          "gloss": "feigning piety"
+          "gloss": "feigning piety",
+          "ipa": "ˌsæŋktəˈmoʊniəs"
         },
         {
           "bracket": "[sanct]um",
           "word": "sanctum",
-          "gloss": "sacred place"
+          "gloss": "sacred place",
+          "ipa": "ˈsæŋktəm"
         }
       ],
       "legacyKeys": [
@@ -5573,12 +5992,14 @@
         {
           "bracket": "ab[solv]e",
           "word": "absolve",
-          "gloss": "free from blame"
+          "gloss": "free from blame",
+          "ipa": "əbˈzɑlv"
         },
         {
           "bracket": "dis[solut]e",
           "word": "dissolute",
-          "gloss": "dissipated"
+          "gloss": "dissipated",
+          "ipa": "ˈdɪsəˌlut"
         }
       ],
       "legacyKeys": [
@@ -5600,12 +6021,14 @@
         {
           "bracket": "[tang]ential",
           "word": "tangential",
-          "gloss": "only slightly relevant"
+          "gloss": "only slightly relevant",
+          "ipa": "tænˈdʒɛnʃəl"
         },
         {
           "bracket": "con[tig]uous",
           "word": "contiguous",
-          "gloss": "adjacent"
+          "gloss": "adjacent",
+          "ipa": "kənˈtɪɡjuəs"
         }
       ],
       "legacyKeys": [
@@ -5626,12 +6049,14 @@
         {
           "bracket": "[ten]acious",
           "word": "tenacious",
-          "gloss": "holding firm"
+          "gloss": "holding firm",
+          "ipa": "təˈneɪʃəs"
         },
         {
           "bracket": "[ten]et",
           "word": "tenet",
-          "gloss": "held principle"
+          "gloss": "held principle",
+          "ipa": "ˈtɛnət"
         }
       ],
       "legacyKeys": [
@@ -5653,12 +6078,14 @@
         {
           "bracket": "con[vene]",
           "word": "convene",
-          "gloss": "assemble"
+          "gloss": "assemble",
+          "ipa": "kənˈvin"
         },
         {
           "bracket": "circum[vent]",
           "word": "circumvent",
-          "gloss": "evade"
+          "gloss": "evade",
+          "ipa": "ˌsɝkəmˈvɛnt"
         }
       ],
       "legacyKeys": [
@@ -5679,12 +6106,14 @@
         {
           "bracket": "[ver]acious",
           "word": "veracious",
-          "gloss": "truthful"
+          "gloss": "truthful",
+          "ipa": "vəˈreɪʃəs"
         },
         {
           "bracket": "[ver]isimilitude",
           "word": "verisimilitude",
-          "gloss": "appearance of truth"
+          "gloss": "appearance of truth",
+          "ipa": "ˌvɛrəsəˈmɪləˌtud"
         }
       ],
       "legacyKeys": [
@@ -5705,12 +6134,14 @@
         {
           "bracket": "e[voc]ative",
           "word": "evocative",
-          "gloss": "summoning feelings"
+          "gloss": "summoning feelings",
+          "ipa": "ɪˈvɑkətɪv"
         },
         {
           "bracket": "equi[voc]ate",
           "word": "equivocate",
-          "gloss": "hedge"
+          "gloss": "hedge",
+          "ipa": "ɪˈkwɪvəˌkeɪt"
         }
       ],
       "legacyKeys": [
@@ -5732,12 +6163,14 @@
         {
           "bracket": "con[volut]ed",
           "word": "convoluted",
-          "gloss": "needlessly intricate"
+          "gloss": "needlessly intricate",
+          "ipa": "ˈkɑnvəˌlutəd"
         },
         {
           "bracket": "e[volv]e",
           "word": "evolve",
-          "gloss": "develop gradually"
+          "gloss": "develop gradually",
+          "ipa": "ɪˈvɑlv"
         }
       ],
       "legacyKeys": [
@@ -5758,12 +6191,14 @@
         {
           "bracket": "[dys]topia",
           "word": "dystopia",
-          "gloss": "nightmare society"
+          "gloss": "nightmare society",
+          "ipa": "dɪˈstoʊpiə"
         },
         {
           "bracket": "[dys]phemism",
           "word": "dysphemism",
-          "gloss": "harsh substitute term"
+          "gloss": "harsh substitute term",
+          "ipa": "ˈdɪsfəˌmɪzəm"
         }
       ],
       "legacyKeys": [
@@ -5784,12 +6219,14 @@
         {
           "bracket": "[eu]phemism",
           "word": "euphemism",
-          "gloss": "mild substitute"
+          "gloss": "mild substitute",
+          "ipa": "ˈjufəˌmɪzəm"
         },
         {
           "bracket": "[eu]logy",
           "word": "eulogy",
-          "gloss": "speech of praise"
+          "gloss": "speech of praise",
+          "ipa": "ˈjulədʒi"
         }
       ],
       "legacyKeys": [
@@ -5810,12 +6247,14 @@
         {
           "bracket": "[lex]icon",
           "word": "lexicon",
-          "gloss": "vocabulary"
+          "gloss": "vocabulary",
+          "ipa": "ˈlɛksɪˌkɑn"
         },
         {
           "bracket": "[lex]icography",
           "word": "lexicography",
-          "gloss": "dictionary-making"
+          "gloss": "dictionary-making",
+          "ipa": "ˌlɛksɪˈkɑɡrəfi"
         }
       ],
       "legacyKeys": [
@@ -5836,12 +6275,14 @@
         {
           "bracket": "mono[lith]",
           "word": "monolith",
-          "gloss": "single block of stone"
+          "gloss": "single block of stone",
+          "ipa": "ˈmɑnəˌlɪθ"
         },
         {
           "bracket": "[lith]ograph",
           "word": "lithograph",
-          "gloss": "print from stone"
+          "gloss": "print from stone",
+          "ipa": "ˈlɪθəˌɡræf"
         }
       ],
       "legacyKeys": [
@@ -5862,12 +6303,14 @@
         {
           "bracket": "biblio[mania]",
           "word": "bibliomania",
-          "gloss": "obsessive book collecting"
+          "gloss": "obsessive book collecting",
+          "ipa": "ˌbɪbliəˈmeɪniə"
         },
         {
           "bracket": "klepto[mania]",
           "word": "kleptomania",
-          "gloss": "compulsive stealing"
+          "gloss": "compulsive stealing",
+          "ipa": "ˌklɛptəˈmeɪniə"
         }
       ],
       "legacyKeys": [
@@ -5888,12 +6331,14 @@
         {
           "bracket": "anti[path]y",
           "word": "antipathy",
-          "gloss": "deep aversion"
+          "gloss": "deep aversion",
+          "ipa": "ænˈtɪpəθi"
         },
         {
           "bracket": "[path]os",
           "word": "pathos",
-          "gloss": "quality evoking pity"
+          "gloss": "quality evoking pity",
+          "ipa": "ˈpeɪθɑs"
         }
       ],
       "legacyKeys": [
@@ -5914,12 +6359,14 @@
         {
           "bracket": "[phil]ology",
           "word": "philology",
-          "gloss": "love of words and texts"
+          "gloss": "love of words and texts",
+          "ipa": "fɪˈlɑlədʒi"
         },
         {
           "bracket": "biblio[phil]e",
           "word": "bibliophile",
-          "gloss": "book lover"
+          "gloss": "book lover",
+          "ipa": "ˈbɪbliəˌfaɪl"
         }
       ],
       "legacyKeys": [
@@ -5940,12 +6387,14 @@
         {
           "bracket": "xeno[phob]ia",
           "word": "xenophobia",
-          "gloss": "fear of strangers"
+          "gloss": "fear of strangers",
+          "ipa": "ˌzɛnəˈfoʊbiə"
         },
         {
           "bracket": "agora[phob]ia",
           "word": "agoraphobia",
-          "gloss": "fear of open spaces"
+          "gloss": "fear of open spaces",
+          "ipa": "əˌɡɔrəˈfoʊbiə"
         }
       ],
       "legacyKeys": [
@@ -5966,12 +6415,14 @@
         {
           "bracket": "[pseud]epigrapha",
           "word": "pseudepigrapha",
-          "gloss": "falsely attributed writings"
+          "gloss": "falsely attributed writings",
+          "ipa": "ˌsudəˈpɪɡrəfə"
         },
         {
           "bracket": "[pseud]onym",
           "word": "pseudonym",
-          "gloss": "false name"
+          "gloss": "false name",
+          "ipa": "ˈsudəˌnɪm"
         }
       ],
       "legacyKeys": [
@@ -5992,12 +6443,14 @@
         {
           "bracket": "[soph]istry",
           "word": "sophistry",
-          "gloss": "deceptive reasoning"
+          "gloss": "deceptive reasoning",
+          "ipa": "ˈsɔfɪˌstri"
         },
         {
           "bracket": "philo[soph]y",
           "word": "philosophy",
-          "gloss": "love of wisdom"
+          "gloss": "love of wisdom",
+          "ipa": "fəˈlɑsəfi"
         }
       ],
       "legacyKeys": [
@@ -6018,12 +6471,14 @@
         {
           "bracket": "[theo]cracy",
           "word": "theocracy",
-          "gloss": "rule by priests"
+          "gloss": "rule by priests",
+          "ipa": "θiˈɑkrəsi"
         },
         {
           "bracket": "[theo]dicy",
           "word": "theodicy",
-          "gloss": "defense of God's justice"
+          "gloss": "defense of God's justice",
+          "ipa": "θiˈɑdəsi"
         }
       ],
       "legacyKeys": [
@@ -6044,12 +6499,14 @@
         {
           "bracket": "herb[aceous]",
           "word": "herbaceous",
-          "gloss": "plantlike"
+          "gloss": "plantlike",
+          "ipa": "ɚˈbeɪʃəs"
         },
         {
           "bracket": "farin[aceous]",
           "word": "farinaceous",
-          "gloss": "starchy"
+          "gloss": "starchy",
+          "ipa": "ˌfærɪˈneɪʃəs"
         }
       ],
       "legacyKeys": [
@@ -6071,12 +6528,14 @@
         {
           "bracket": "loqu[acious]",
           "word": "loquacious",
-          "gloss": "talkative"
+          "gloss": "talkative",
+          "ipa": "loʊˈkweɪʃəs"
         },
         {
           "bracket": "vor[acious]",
           "word": "voracious",
-          "gloss": "ravenous"
+          "gloss": "ravenous",
+          "ipa": "vɔˈreɪʃəs"
         }
       ],
       "legacyKeys": [
@@ -6097,12 +6556,14 @@
         {
           "bracket": "pictur[esque]",
           "word": "picturesque",
-          "gloss": "charming as a picture"
+          "gloss": "charming as a picture",
+          "ipa": "ˈpɪktʃɚəsk"
         },
         {
           "bracket": "Kafka[esque]",
           "word": "Kafkaesque",
-          "gloss": "nightmarishly bureaucratic"
+          "gloss": "nightmarishly bureaucratic",
+          "ipa": "ˈkɑfkəˈɛsk"
         }
       ],
       "legacyKeys": [
@@ -6123,12 +6584,14 @@
         {
           "bracket": "sopor[ific]",
           "word": "soporific",
-          "gloss": "sleep-inducing"
+          "gloss": "sleep-inducing",
+          "ipa": "ˌsɑpəˈrɪfɪk"
         },
         {
           "bracket": "ter[rific]",
           "word": "terrific",
-          "gloss": "causing terror"
+          "gloss": "causing terror",
+          "ipa": "tɚˈɪfɪk"
         }
       ],
       "legacyKeys": [
@@ -6149,12 +6612,14 @@
         {
           "bracket": "frag[ile]",
           "word": "fragile",
-          "gloss": "easily broken"
+          "gloss": "easily broken",
+          "ipa": "ˈfrædʒəl"
         },
         {
           "bracket": "doc[ile]",
           "word": "docile",
-          "gloss": "compliant"
+          "gloss": "compliant",
+          "ipa": "ˈdɑsəl"
         }
       ],
       "legacyKeys": [
@@ -6175,12 +6640,14 @@
         {
           "bracket": "lup[ine]",
           "word": "lupine",
-          "gloss": "wolflike"
+          "gloss": "wolflike",
+          "ipa": "ˈluˌpaɪn"
         },
         {
           "bracket": "vulp[ine]",
           "word": "vulpine",
-          "gloss": "foxlike"
+          "gloss": "foxlike",
+          "ipa": "ˈvʌlpaɪn"
         }
       ],
       "legacyKeys": [
@@ -6201,12 +6668,14 @@
         {
           "bracket": "surrept[itious]",
           "word": "surreptitious",
-          "gloss": "stealthy"
+          "gloss": "stealthy",
+          "ipa": "ˌsɝəpˈtɪʃəs"
         },
         {
           "bracket": "fict[itious]",
           "word": "fictitious",
-          "gloss": "imaginary"
+          "gloss": "imaginary",
+          "ipa": "fɪkˈtɪʃəs"
         }
       ],
       "legacyKeys": [
@@ -6228,12 +6697,14 @@
         {
           "bracket": "perfunct[ory]",
           "word": "perfunctory",
-          "gloss": "done mechanically"
+          "gloss": "done mechanically",
+          "ipa": "pɚˈfʌŋktɚi"
         },
         {
           "bracket": "deroga[tory]",
           "word": "derogatory",
-          "gloss": "disparaging"
+          "gloss": "disparaging",
+          "ipa": "dɚˈɑɡəˌtɔri"
         }
       ],
       "legacyKeys": [
@@ -6255,12 +6726,14 @@
         {
           "bracket": "verb[ose]",
           "word": "verbose",
-          "gloss": "wordy"
+          "gloss": "wordy",
+          "ipa": "vərˈboʊs"
         },
         {
           "bracket": "turb[ulent]",
           "word": "turbulent",
-          "gloss": "agitated"
+          "gloss": "agitated",
+          "ipa": "ˈtɝbjələnt"
         }
       ],
       "legacyKeys": [
@@ -6281,12 +6754,14 @@
         {
           "bracket": "pisci[vorous]",
           "word": "piscivorous",
-          "gloss": "fish-eating"
+          "gloss": "fish-eating",
+          "ipa": "pɪˈsɪvərəs"
         },
         {
           "bracket": "insecti[vorous]",
           "word": "insectivorous",
-          "gloss": "insect-eating"
+          "gloss": "insect-eating",
+          "ipa": "ˌɪnsɛkˈtɪvɚəs"
         }
       ],
       "legacyKeys": [
@@ -6307,12 +6782,14 @@
         {
           "bracket": "mon[archy]",
           "word": "monarchy",
-          "gloss": "rule by one"
+          "gloss": "rule by one",
+          "ipa": "ˈmɑnɑrki"
         },
         {
           "bracket": "an[archy]",
           "word": "anarchy",
-          "gloss": "absence of rule"
+          "gloss": "absence of rule",
+          "ipa": "ˈænɚˌki"
         }
       ],
       "legacyKeys": [
@@ -6334,12 +6811,14 @@
         {
           "bracket": "slugg[ard]",
           "word": "sluggard",
-          "gloss": "lazy person"
+          "gloss": "lazy person",
+          "ipa": "ˈslʌɡərd"
         },
         {
           "bracket": "bragg[art]",
           "word": "braggart",
-          "gloss": "boaster"
+          "gloss": "boaster",
+          "ipa": "ˈbræɡərt"
         }
       ],
       "legacyKeys": [
@@ -6360,12 +6839,14 @@
         {
           "bracket": "regi[cide]",
           "word": "regicide",
-          "gloss": "killing of a king"
+          "gloss": "killing of a king",
+          "ipa": "ˈrɛdʒəˌsaɪd"
         },
         {
           "bracket": "pesti[cide]",
           "word": "pesticide",
-          "gloss": "pest killer"
+          "gloss": "pest killer",
+          "ipa": "ˈpɛstəˌsaɪd"
         }
       ],
       "legacyKeys": [
@@ -6386,12 +6867,14 @@
         {
           "bracket": "append[ectomy]",
           "word": "appendectomy",
-          "gloss": "removal of the appendix"
+          "gloss": "removal of the appendix",
+          "ipa": "ˌæpɪnˈdɛktəmi"
         },
         {
           "bracket": "tonsill[ectomy]",
           "word": "tonsillectomy",
-          "gloss": "removal of tonsils"
+          "gloss": "removal of tonsils",
+          "ipa": "ˌtɑnsɪˈlɛktəˌmi"
         }
       ],
       "legacyKeys": [
@@ -6412,12 +6895,14 @@
         {
           "bracket": "apt[itude]",
           "word": "aptitude",
-          "gloss": "natural talent"
+          "gloss": "natural talent",
+          "ipa": "ˈæptəˌtud"
         },
         {
           "bracket": "pulchr[itude]",
           "word": "pulchritude",
-          "gloss": "physical beauty"
+          "gloss": "physical beauty",
+          "ipa": "ˈpʌlkrɪˌtud"
         }
       ],
       "legacyKeys": [
@@ -6438,12 +6923,14 @@
         {
           "bracket": "solilo[quy]",
           "word": "soliloquy",
-          "gloss": "speaking to oneself"
+          "gloss": "speaking to oneself",
+          "ipa": "səˈlɪləkwi"
         },
         {
           "bracket": "ventrilo[quy]",
           "word": "ventriloquy",
-          "gloss": "voice-throwing"
+          "gloss": "voice-throwing",
+          "ipa": "vɛnˈtrɪləkwi"
         }
       ],
       "legacyKeys": [
@@ -6464,12 +6951,14 @@
         {
           "bracket": "necro[mancy]",
           "word": "necromancy",
-          "gloss": "conjuring the dead"
+          "gloss": "conjuring the dead",
+          "ipa": "ˈnɛkrəˌmænsi"
         },
         {
           "bracket": "chiro[mancy]",
           "word": "chiromancy",
-          "gloss": "palm reading"
+          "gloss": "palm reading",
+          "ipa": "ˈkaɪrəˌmænsi"
         }
       ],
       "legacyKeys": [
@@ -6490,12 +6979,14 @@
         {
           "bracket": "acri[mony]",
           "word": "acrimony",
-          "gloss": "bitterness"
+          "gloss": "bitterness",
+          "ipa": "ˈækrɪˌmoʊni"
         },
         {
           "bracket": "parsi[mony]",
           "word": "parsimony",
-          "gloss": "stinginess"
+          "gloss": "stinginess",
+          "ipa": "ˈpɑrsəˌmoʊni"
         }
       ],
       "legacyKeys": [
@@ -6517,12 +7008,14 @@
         {
           "bracket": "glob[ule]",
           "word": "globule",
-          "gloss": "tiny globe"
+          "gloss": "tiny globe",
+          "ipa": "ˈɡlɑbjul"
         },
         {
           "bracket": "minus[cule]",
           "word": "minuscule",
-          "gloss": "very small"
+          "gloss": "very small",
+          "ipa": "ˈmɪnəˌskjul"
         }
       ],
       "legacyKeys": [

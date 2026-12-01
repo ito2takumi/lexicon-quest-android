@@ -102,7 +102,7 @@ fun GlossaryScreen(viewModel: GlossaryViewModel, onBack: () -> Unit, modifier: M
                                 Text("  ${el.meaning}")
                             }
                             Text(
-                                el.examples.joinToString(" · ") { "${it.word} (${it.gloss})" },
+                                el.examples.joinToString(" · ") { e -> e.word + (e.ipa?.let { " /$it/" } ?: "") + " (${e.gloss})" },
                                 color = LqTheme.colors.muted,
                                 style = MaterialTheme.typography.bodySmall,
                             )

@@ -20,6 +20,12 @@ class ComponentsTest {
     }
 
     @Test
+    fun everyExampleHasIpa() {
+        val missing = data.elements.flatMap { it.examples }.filter { it.ipa.isNullOrBlank() }.map { it.word }
+        assertEquals(emptyList<String>(), missing)
+    }
+
+    @Test
     fun blankedReplacesBracketedPart() {
         assertEquals("＿＿＿biotic", Example("antibiotic", "[anti]biotic", "x").blanked)
     }
