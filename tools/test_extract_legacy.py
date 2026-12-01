@@ -31,6 +31,14 @@ class MergeElementsTest(unittest.TestCase):
         self.assertEqual(self.merged["el_in_not"]["meaning"], "not")
         self.assertEqual(self.merged["el_in_into"]["meaning"], "in; into")
 
+    def test_every_element_has_valid_origins(self):
+        allowed = {"latin", "greek", "oe", "other"}
+        for m in self.merged.values():
+            self.assertTrue(m["origins"], m["id"])
+            self.assertTrue(set(m["origins"]) <= allowed, m["id"])
+        self.assertEqual(self.merged["el_tri"]["origins"], ["latin", "greek"])
+        self.assertEqual(self.merged["el_un"]["origins"], ["oe"])
+
     def test_hyphen_position_matters(self):
         self.assertEqual(self.merged["el_en"]["kind"], "s")
         self.assertIn("ant-", self.merged["el_anti"]["forms"])

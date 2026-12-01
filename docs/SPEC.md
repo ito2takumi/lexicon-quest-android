@@ -168,12 +168,13 @@ azure.speech.region=<リージョン。例: japaneast>
   "units":  [ { "id": "un_1_pre_01", "level": 1, "kind": "p|r|s|o",
                 "title": "...", "icon": "🌱", "elementIds": ["el_un", ...] } ],
   "elements": [ { "id": "el_anti", "forms": ["anti-", "ant-"], "meaning": "against; opposite",
-                  "kind": "p|r|s", "origin": "latin|greek|oe|other",
+                  "kind": "p|r|s", "origins": ["latin|greek|oe|other", ...],
                   "examples": [ { "word": "antibiotic", "bracket": "[anti]biotic",
                                   "gloss": "medicine against bacteria" } ] } ]
 }
 ```
-- `origin` はタグとして持ち、単元名にはしない。
+- `origins` はタグの配列として持ち、単元名にはしない。起源が2つあるもの(例: `tri-` はラテン語とギリシャ語、`-er/-or` は英語本来とラテン語)は両方を、主なものを先に入れる。フランス語経由などで源がはっきりしないものは `other`。
+- 単元名から起源がわからない要素の起源は、`tools/extract_legacy.py` の `ORIGIN_BY_ID` で付ける。
 - 同じ要素は全体で1項目にする(例: `anti-`、`trans-`、`sub-`、`fore-`、`-ology` はそれぞれ1つ)。複数の起源や意味は `meaning` に集約するか、`notes` に書く。
 - 重複の判定は、ハイフンの位置を含めた表記で行う(接頭辞 `ant-` と接尾辞 `-ant` は別物)。重複の一覧は `python tools/extract_legacy.py duplicates` で出す。
 - まとめ方:

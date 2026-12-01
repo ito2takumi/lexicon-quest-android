@@ -125,6 +125,39 @@ ID_OVERRIDES = {
 ORIGIN_BY_TITLE = (("Latin", "latin"), ("Greek", "greek"), ("Old English", "oe"))
 KIND_LETTER = {"prefix": "p", "root": "r", "suffix": "s"}
 
+# Origins for elements whose unit title does not say (SPEC 5.2). Assigned from etymology.
+# "other" = mainly via French with an unclear source.
+_L, _G, _O = ("latin",), ("greek",), ("oe",)
+ORIGIN_BY_ID = {
+    # Level 1: prefixes
+    "el_dis": _L, "el_in_not": _L, "el_inter": _L, "el_mis": _O, "el_over": _O, "el_pre": _L,
+    "el_re": _L, "el_un": _O, "el_under": _O,
+    "el_bi": _L, "el_mega": _G, "el_micro": _G, "el_mid": _O, "el_multi": _L, "el_poly": _G,
+    "el_semi": _L, "el_super": _L, "el_tri": ("latin", "greek"), "el_uni": _L,
+    # Level 1: suffixes and roots
+    "el_able": _L, "el_er": ("oe", "latin"), "el_ful": _O, "el_ish": _O, "el_ist": _G, "el_less": _O,
+    "el_ly": _O, "el_ment": _L, "el_ness": _O, "el_tion": _L,
+    "el_aud": _L, "el_bio": _G, "el_dict": _L, "el_geo": _G, "el_graph": _G, "el_phon": _G,
+    "el_port": _L, "el_scrib": _L, "el_spect": _L, "el_struct": _L,
+    # Level 2
+    "el_auto": _G, "el_co": _L, "el_de": _L, "el_ex": _L, "el_non": _L, "el_post": _L, "el_pro": _L,
+    "el_tele": _G,
+    "el_al": _L, "el_en": _O, "el_hood": _O, "el_ism": _G, "el_ity": _L, "el_ive": _L,
+    "el_ize": ("greek", "latin"), "el_ology": _G, "el_ous": _L, "el_ship": _O,
+    # Level 3
+    "el_ad": _L, "el_com": _L, "el_dif": _L, "el_ef": _L, "el_il": _L, "el_in_into": _L, "el_intra": _L,
+    "el_op": _L, "el_se": _L, "el_sup": _L,
+    "el_gram": _G, "el_cardi": _G, "el_derm": _G, "el_gastr": _G, "el_hem": _G, "el_neo": _G,
+    "el_neur": _G, "el_ortho": _G, "el_osteo": _G, "el_pan": _G,
+    "el_age": _L, "el_ance": _L, "el_ant": _L, "el_ary": _L, "el_ate": _L, "el_ee": _L, "el_ian": _L,
+    "el_ic": ("greek", "latin"), "el_let": ("other",), "el_ure": _L, "el_ward": _O,
+    # Level 6
+    "el_aceous": _L, "el_acious": _L, "el_esque": ("other",), "el_ific": _L, "el_ile": _L,
+    "el_ine": _L, "el_itious": _L, "el_ory": _L, "el_ose": _L, "el_vorous": _L,
+    "el_archy": _G, "el_ard": ("other",), "el_cide": _L, "el_ectomy": _G, "el_itude": _L,
+    "el_loquy": _L, "el_mancy": _G, "el_mony": _L, "el_ule": _L,
+}
+
 
 def _origin(unit_title: str) -> str | None:
     for word, tag in ORIGIN_BY_TITLE:
@@ -181,6 +214,17 @@ def merge_elements(rows: list[dict]) -> list[dict]:
     clash = {k: v for k, v in ids.items() if len(v) > 1}
     if clash:
         raise ValueError(f"ID collision: {clash}")
+    for m in merged:
+        extra = ORIGIN_BY_ID.get(m["id"])
+        if m["origins"] and extra:
+            raise ValueError(f"{m['id']}: origin already set by unit title; remove it from ORIGIN_BY_ID")
+        if not m["origins"]:
+            if not extra:
+                raise ValueError(f"{m['id']}: origin unknown; add it to ORIGIN_BY_ID")
+            m["origins"] = list(extra)
+    unused = set(ORIGIN_BY_ID) - set(ids)
+    if unused:
+        raise ValueError(f"ORIGIN_BY_ID has unknown IDs: {sorted(unused)}")
     return sorted(merged, key=lambda m: (m["level"], m["legacyKeys"][0]))
 
 
