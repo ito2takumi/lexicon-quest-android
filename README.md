@@ -1,1 +1,0 @@
-# lexicon-quest-android
