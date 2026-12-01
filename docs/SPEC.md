@@ -25,6 +25,9 @@ Web版 Lexicon Quest(`legacy/index.html`、単一HTML、約1,660行)の次の3�
 - 利用者は1人(開発者本人)。1日の利用はアプリを開いて約30分、発話は正味で数分。
 - 発音以外はすべて端末内で完結し、オフラインで動く。
 - 英語の手本は米音(General American, `en-US`)。
+- リポジトリは Public。個人の進捗データ、バックアップの実データ、キー類は絶対にコミットしない(4.1、8.2)。
+- 動作確認は Android の実機だけで行う。エミュレータ(AVD)は作らない。
+- Web版は、Android版が使えるようになるまで使い続ける(8.5)。
 
 ---
 
@@ -36,7 +39,7 @@ Web版 Lexicon Quest(`legacy/index.html`、単一HTML、約1,660行)の次の3�
 | UI | Jetpack Compose + Material 3。独自のテーマで Duolingo 風の見た目にする |
 | 最低 SDK | 26 を既定とする。Azure Speech SDK の要件を公式ドキュメントで確認し、必要なら引き上げる |
 | compileSdk / targetSdk | 37.2 / 37(Compose 1.13 が compileSdk 37.1 以上を要求するため) |
-| パッケージ名 | `app.lexiconquest`(仮。12章) |
+| パッケージ名 | `io.github.ito2takumi.lexiconquest`(applicationId と namespace。最初のインストール後は変更しない) |
 | 状態・永続化 | Room(進捗・復習・単語帳)、DataStore(設定) |
 | 非同期 | Kotlin Coroutines / Flow |
 | データ形式 | `assets/` の JSON(kotlinx.serialization) |
@@ -85,6 +88,8 @@ lexicon-quest-android/
 - ファイル名は大文字小文字を区別して扱う(Linuxは区別する)。大文字小文字だけが違うファイルを作らない。Kotlin のファイル名はクラス名と一致させる。
 - パスはコード内で `/` 区切りか `pathlib` を使い、OS固有のパスを書かない。
 - マシン固有の設定は `local.properties` に閉じ込める。Gitに入れない。
+- リポジトリは Public。進捗データ、バックアップの実データ(`private/`、`.gitignore` 済み)、キー類はコミットしない。テストデータは架空の値で作り、`tools/fixtures/` に置く。
+- 動作確認は実機(USB デバッグ)だけで行う。エミュレータ(AVD)は作らない。
 - JDK は Android Studio 同梱のものを使う(別途インストールしない)。
 
 ### 4.2 `.gitattributes`
@@ -128,9 +133,9 @@ azure.speech.region=<リージョン。例: japaneast>
 ### 4.7 Kubuntu での準備(移行時)
 1. Android Studio を JetBrains Toolbox か tar.gz で入れる。
 2. `adb` の udev ルールを入れる(`android-sdk-platform-tools-common` など)。ユーザーを必要なグループに追加する。
-3. エミュレータを使うなら KVM を有効にする(`qemu-kvm`、ユーザーを `kvm` グループへ)。実機があるので必須ではない。
-4. `git clone` → `local.properties` を作成 → `./gradlew assembleDebug` が通ることを確認する。
-5. Claude Code は同じ手順(ターミナルから `claude`)で動く。
+3. `git clone` → `local.properties` を作成 → `./gradlew assembleDebug` が通ることを確認する。
+4. Claude Code は同じ手順(ターミナルから `claude`)で動く。
+(エミュレータは作らないので、KVM の設定は不要。)
 
 ### 4.8 Python ツール
 - Python 3.10 以上。外部パッケージは使わない(標準ライブラリのみ)。
@@ -454,6 +459,10 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 - 書き出し: 全状態を1つの JSON(`format: "lexicon-quest-android"`、`version`、`exportedAt`、各テーブル)で保存し、共有できる。
 - 読み込み: 同じ形式を読み込む。バージョンが新しすぎる場合は拒否する。
 
+### 8.5 Web版からの切り替え
+- Web版は、Android版が使えるようになるまで使い続ける。
+- 引き継ぎ用のバックアップは、切り替えの直前に Web版で書き出し直す(開発中に `private/` に置いたものは形式確認用で、引き継ぎには使わない)。
+
 ---
 
 ## 9. 非機能要件
@@ -484,7 +493,6 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 ---
 
 ## 12. 未確定事項
-- アプリのパッケージ名(applicationId。現在は仮に `app.lexiconquest`。実機に入れた後は変えるとデータが別アプリ扱いになるので、最初のインストール前に確定する)
 - Azure Speech SDK の最低 SDK 要件(2章)
 - Azure が返す IPA の実際の記号(7.3)
 - 弱点の閾値(75)と習得判定の仕様(通算か連続か。現在は通算2回)

@@ -4,7 +4,7 @@ plugins {
 }
 
 android {
-  namespace = "app.lexiconquest"
+  namespace = "io.github.ito2takumi.lexiconquest"
   compileSdk {
     version = release(37) {
       minorApiLevel = 2
@@ -12,7 +12,7 @@ android {
   }
 
   defaultConfig {
-    applicationId = "app.lexiconquest"
+    applicationId = "io.github.ito2takumi.lexiconquest"
     minSdk = 26
     targetSdk = 37
     versionCode = 1

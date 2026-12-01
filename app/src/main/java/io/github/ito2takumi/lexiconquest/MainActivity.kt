@@ -1,4 +1,4 @@
-package app.lexiconquest
+package io.github.ito2takumi.lexiconquest
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
