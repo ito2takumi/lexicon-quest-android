@@ -12,7 +12,7 @@
 Web版 Lexicon Quest(`legacy/index.html`、単一HTML、約1,660行)の次の3機能を Kotlin のネイティブ Android アプリとして作り直し、独立した発音練習モジュールを新規に加える。
 
 1. Word Components(接頭辞・語根・接尾辞の学習)
-2. Vocabulary Lab(診断テスト、語彙パック、単語帳、復習)
+2. Vocabulary Lab(語彙パック、単語帳、復習。診断テストは tools が生成するブラウザ用の HTML で受け、結果をアプリに取り込む)
 3. Rewards(XP、連続日数、ランク、テーマ、アバター)
 4. 発音モジュール(新規。Azure Pronunciation Assessment による音素単位の採点と弱点練習)
 
@@ -61,7 +61,8 @@ lexicon-quest-android/
 │  └─ SPEC.md                 # この文書
 ├─ legacy/
 │  └─ index.html              # Web版(参照専用、編集しない)
-├─ tools/                     # データ変換・検証スクリプト(Python)
+├─ tools/                     # データ変換・検証スクリプト(Python)、診断HTMLの生成
+├─ third_party/cmudict/       # CMUdict のデータとライセンス(5.7)
 ├─ app/                       # アプリ本体(ナビゲーション、AppContainer)
 ├─ core/                      # 純Kotlin(Android非依存): 間隔反復、連続日数、報酬、出題生成
 ├─ data/                      # Room、JSONローダ、バックアップのインポート/エクスポート
@@ -154,8 +155,9 @@ azure.speech.region=<リージョン。例: japaneast>
 | 単元 | `un_<level>_<kind>_<番号>` | `un_2_root_01` |
 | 語彙 | `wd_<ascii小文字>`(同綴りの別語義は `wd_<語>_2`) | `wd_ductile` |
 | ユーザー追加語(データにない語) | `uw_<ascii小文字>`(空白・記号は `_`。衝突したら `_2`, `_3`…) | `uw_zephyrine` |
-| パック | `pk_<slug>` | `pk_steel` |
-| 診断セット | `A` / `B` / `C` | |
+| パック | `pk_<slug>`(英語の名前から作る) | `pk_steel`, `pk_academic_adjectives` |
+| 分野 | 英語の短い小文字1語(5.3の表) | `anthropology`, `space` |
+| 文脈問題 | `cx_<3桁>` | `cx_001` |
 | 練習文(発音) | `ps_<3桁>` | `ps_001` |
 
 一度付けたIDは変更しない。削除した場合も欠番にする(再利用しない)。
@@ -170,9 +172,10 @@ azure.speech.region=<リージョン。例: japaneast>
   "elements": [ { "id": "el_anti", "forms": ["anti-", "ant-"], "meaning": "against; opposite",
                   "kind": "p|r|s", "origins": ["latin|greek|oe|other", ...],
                   "examples": [ { "word": "antibiotic", "bracket": "[anti]biotic",
-                                  "gloss": "medicine against bacteria" } ] } ]
+                                  "gloss": "medicine against bacteria", "ipa": "ˌæntibaɪˈɑtɪk" } ] } ]
 }
 ```
+- 例語の `ipa` は 5.7 の方法で `tools/` が生成する。
 - `origins` はタグの配列として持ち、単元名にはしない。起源が2つあるもの(例: `tri-` はラテン語とギリシャ語、`-er/-or` は英語本来とラテン語)は両方を、主なものを先に入れる。フランス語経由などで源がはっきりしないものは `other`。
 - 単元名から起源がわからない要素の起源は、`tools/extract_legacy.py` の `ORIGIN_BY_ID` で付ける。
 - 同じ要素は全体で1項目にする(例: `anti-`、`trans-`、`sub-`、`fore-`、`-ology` はそれぞれ1つ)。複数の起源や意味は `meaning` に集約するか、`notes` に書く。
@@ -190,29 +193,48 @@ azure.speech.region=<リージョン。例: japaneast>
 - 増量はしない。現在の要素(226)の重複整理が目的。例語は削らず、現状のもの(2〜3語、まとめた要素ではそれ以上)を維持する。
 - 単元は6レベル(Beginner / Intermediate / Bridge(Upper-Intermediate) / Advanced / Expert / Virtuoso)に再配置する。ラテン語根は I/II/III などの区分をやめ、頻度順にレベル分けする。
 
-### 5.3 Vocabulary Lab(`vocab_words.json`、`vocab_packs.json`、`diagnostic.json`)
+### 5.3 Vocabulary Lab(`vocab_words.json`、`vocab_packs.json`、`context_items.json`)
 
 **語彙**
 ```
-{ "id": "wd_ductile", "headword": "ductile", "pos": "adj",
+{ "id": "wd_ductile", "headword": "ductile", "pos": "adj|noun|verb|adv|phrase",
   "definition": "able to be drawn out into thin wire",
   "example": "Copper is [ductile], so it is ideal for electrical wire.",
   "etymology": "Latin ducere (to lead)",        // 空可
-  "domain": "engineering",                      // 5.3の分野ID(25分野)
+  "domain": "engineering" | null,               // 分野ID(下の表)。分野のない語(gap・文脈など)は null
   "difficulty": 1|2|3,                          // 易・中・難
-  "diagnosticSet": "A"|"B"|"C"|null }
+  "inDiagnosticPool": true|false,               // 診断のプールに入る語か
+  "ipa": "ˈdʌktəl",                             // 5.7 で生成
+  "breakdown": {                                // 語の分解。なければ null
+    "text": "duct (lead) + -ile (able to be)" | null,   // 手書きの説明(あれば優先して表示)
+    "parts": [ { "text": "duct", "meaning": "lead", "elementId": "el_duct" | null } ] },
+  "legacyHeadwords": ["artefact"] }             // Web版のつづりが違う場合のみ(8.3 の対応づけに使う)
 ```
 - 定義・例文は自作する。辞書や他サイトの文面を転載しない。
-- 例文中の `[...]` は対象語の位置を示す(穴埋め問題に使う)。
+- 例文中の `[...]` は対象語の位置を示す(穴埋め問題に使う)。すべての語に例文を付ける。
+- 見出し語は米式のつづりにする(英語の手本が米音のため)。Web版の英式のつづり(`artefact`、`haemorrhage` など)は `legacyHeadwords` に残す。
+- 語の分解: Web版は「区切り方」(`CBX`)と「手書きの説明」(`BREAKDOWN_ROWS`)を語ごとに持ち、各部分の意味は要素一覧から実行時に引いていた。新アプリでは `tools/` がこの計算を先に行い、結果を `breakdown` に入れる(アプリは計算しない)。新しく書く語は、要素に分けられる語だけ区切り方を書き、分けられない語は `breakdown: null`(語源で補う)。
 
-**分野(25)**: Anthropology, Archaeology, Chemistry, Geology, Space Science, Physics, Biology, Ecology & Environment, Medicine & Anatomy, Genetics & Evolution, Psychology, Linguistics, Sociology & Education, Economics & Finance, Politics & Law, Philosophy & Logic, Mathematics & Statistics, Computing & Technology, Engineering & Metallurgy, Architecture & Urban Planning, Meteorology & Climate, Oceanography & Geography, Agriculture & Food, Arts & Literature, History & Religion。
+**分野(25)**
+| ID | 名前 | ID | 名前 | ID | 名前 |
+|---|---|---|---|---|---|
+| `anthropology` | Anthropology | `archaeology` | Archaeology | `chemistry` | Chemistry |
+| `geology` | Geology | `space` | Space Science | `physics` | Physics |
+| `biology` | Biology | `ecology` | Ecology & Environment | `medicine` | Medicine & Anatomy |
+| `genetics` | Genetics & Evolution | `psychology` | Psychology | `linguistics` | Linguistics |
+| `sociology` | Sociology & Education | `economics` | Economics & Finance | `politics` | Politics & Law |
+| `philosophy` | Philosophy & Logic | `mathematics` | Mathematics & Statistics | `computing` | Computing & Technology |
+| `engineering` | Engineering & Metallurgy | `architecture` | Architecture & Urban Planning | `meteorology` | Meteorology & Climate |
+| `oceanography` | Oceanography & Geography | `agriculture` | Agriculture & Food | `arts` | Arts & Literature |
+| `history` | History & Religion | | | | |
 
 **パック**
 ```
 { "id": "pk_steel", "title": "Steel & Metalworking", "icon": "🏭",
   "group": "foundation|field|gap|phrase|context",
-  "domain": "engineering" | null, "wordIds": ["wd_ore", ...] }
+  "domain": "engineering" | null, "wordIds": ["wd_ore", ...], "legacyIds": ["0"] }
 ```
+- Web版のパックの種類: 基礎 `0`〜`3` → `foundation`、分野 `e0`〜`e6` → `field`、`g0`〜`g2` → `gap`、`g3`(Fixed Phrases)・`g4`(Collocations)→ `phrase`、`ielts-context` → `context`。
 - 1レッスン = 6語。語の追加で区切りが変わっても、進捗は語単位の復習状態から計算する(5.6を参照)。
 - 文脈パック(`context`)は後述の言い換え問題を使う。
 
@@ -224,15 +246,15 @@ azure.speech.region=<リージョン。例: japaneast>
   "distractors": ["...", "...", "..."] }
 ```
 
-**診断**
-- 25分野 × 8語 = 200問を1セットとし、A / B / C の3セット(互いに重複しない)を用意する。診断対象は600語。
-- 各セットは、分野ごとに難易度が易・中・難(おおよそ 3:3:2)になるよう選ぶ。
-- 受ける回ごとに順に A → B → C を使う。同じセットは繰り返さない。
+**診断のプール**
+- プールは600語(25分野 × 24語)。既存の診断300語と、新しく書く300語で作る。`inDiagnosticPool: true` の語がプール。
+- 各分野の24語は、難易度が易・中・難 = 9:9:6。
+- 固定のセット(A/B/C)は作らない。1回の診断はプールから200問を選ぶ(6.3)。
 
 **増量目標**
-- 診断対象の語: 現状300 → 600(A/B/C 各200)。
+- 診断のプール: 現状300 → 600。
 - 学習用のパック語: 現状約180項目+文脈問題18 → 約2倍(語約360、文脈問題約36)。
-- 増量した語は `tools/validate_vocab.py` で、ID重複、同一見出し語の重複、定義の欠落、例文に `[...]` がないものを検査する。
+- `tools/validate_vocab.py` で次を検査する: ID重複、同一見出し語の重複、定義の欠落、例文に `[...]` がないもの、IPA の欠落、診断プールの分野ごとの語数(24)と難易度の配分(9:9:6)、プールの語に分野があること。
 
 ### 5.4 練習文(`passages.json`)
 ```
@@ -251,12 +273,19 @@ azure.speech.region=<リージョン。例: japaneast>
 - `PackLessonProgress`: packId, lessonIndex, done
 - `ReviewItem`: key(`el:<elementId>` または `wd:<wordId>`。wordId は `wd_…` か `uw_…`)、exposedDay, stage(0〜5)、dueDay
 - `WordBank`: wordId(`wd_…` か `uw_…`)、headword、definition、example。期限は持たない(並び順は `ReviewItem` の dueDay を使う。6.3)
-- `DiagnosticResult`: setId(`A` / `B` / `C`、Web版から引き継いだものは `legacy`)、takenAt(引き継ぎ分は空)、answers(wordId → correct/unknown/選択した文字列)
+- `DiagnosticResult`: resultId(結果文字列から作るハッシュ。同じ結果の二重取り込みを防ぐ)、source(`html` = 診断HTML、`legacy` = Web版から引き継ぎ)、takenAt(引き継ぎ分は空)、answers(wordId → `c` 正解 / `u` わからない / 選んだ誤答の wordId。Web版から引き継いだ分は選んだ定義の文字列)
 - `LegacyUnmapped`: Web版から引き継いだが新IDに対応づけられなかった復習項目。originalKey(`e:…` / `v:…` の原文)、t、n、due。捨てずに保持し、一覧で確認できるようにする
 - 日付は端末のローカル日付を整数の日数(エポックからの日数)で持つ。
 
 ### 5.6 進捗の再計算ルール
 パックのレッスン完了や単元の「点」は保存値だけに頼らず、必要なときに復習状態から再計算できるようにする(語や単元の組み替えで保存値が合わなくなるのを避ける)。
+
+### 5.7 発音記号(IPA)と CMUdict
+- 語彙と Word Components の例語の IPA は、`tools/` が生成して JSON に入れる(オフラインで表示するため)。
+- 探す順: ① CMUdict(最初の発音) → ② Web版の `IPA` 表 → ③ `tools/` に置く手書きの表。新しい語で ①② にないものは手書きの表に足す。句は語ごとの IPA を空白でつなぐ。
+- CMUdict の ARPAbet から IPA への変換は 7.3 の表を使う。強勢のない `AH` は `ə`、強勢のある `AH` は `ʌ`。`ER` は強勢ありが `ɝ`、なしが `ɚ`。強勢記号(`ˈ` `ˌ`)は音節の頭に置く(音節の区切りは子音をなるべく後ろの音節に付ける)。表示用に `R` は `r` と書く。
+- CMUdict は `third_party/cmudict/` に、データファイル・ライセンス・取得元(リポジトリと commit)と一緒に置く。発音モジュール(7.5)もここから使う。
+- ライセンス: CMUdict は BSD 2条項に近いライセンス(研究・商用とも自由、再配布可)。再配布の条件として著作権表示と免責文を残す。リポジトリには `third_party/cmudict/LICENSE` を置き、アプリにはライセンス表示の画面(9章)を設ける。
 
 ---
 
@@ -286,20 +315,24 @@ azure.speech.region=<リージョン。例: japaneast>
 - 復習: 期限の来た要素(`el:` のキー)を最大12問。ホームに「Component Review」を表示する。
 
 ### 6.3 Vocabulary Lab
-**診断**
+**診断(アプリの外。ブラウザで受ける)**
+- 診断は Android アプリには入れない。`python tools/build_diagnostic.py` が語の JSON から**1枚の HTML**(外部ファイルや通信なしで動く)を生成し、ブラウザで開いて受ける。生成物は `build/` に出し、コミットしない。
+- 出題: HTML を開くたびに、プールから200問をブラウザ側でランダムに選ぶ(各分野8問、難易度 易3・中3・難2)。前回までに出た語を避ける仕組みは作らない。
 - 1問: 見出し語を表示し、4つの定義から選ぶ(「I don't know」ボタン付き)。回答中は正誤を表示しない。
-- 誤答候補: 同じ分野で同じ語の型(形容詞風/動詞(`to ...`)/名詞)を優先し、足りなければ他分野から。
-- 終了後の結果: 総得点、分野ごとの棒グラフ、誤答と未回答の見直し、結果のテキスト書き出し(コピー)。
-- 同じセットを繰り返さない(5.3)。
+- 誤答候補: 同じ分野で同じ品詞(`pos`)の語を優先し、足りなければ他分野の同じ品詞から。
+- 終了後(HTML 内): 総得点、分野ごとの棒グラフ、誤答と未回答の見直し、**結果の文字列**のコピー。
+- 結果の文字列: `LQD1.` + base64(UTF-8 の JSON)。JSON は `{ "v": 1, "takenAt": "<ISO 8601>", "answers": [["wd_kinship", "c"], ["wd_taboo", "u"], ["wd_clan", "wd_totem"]] }`(2番目は `c` / `u` / 選んだ誤答の wordId)。
+- アプリでの取り込み: Vocabulary Lab の「診断結果を取り込む」に文字列を貼る。形式を検査し、`DiagnosticResult` に保存する(同じ結果は二重に保存しない)。間違えた語・わからなかった語は単語帳に入れる。アプリには分野ごとの得点の要約を表示する。
+- 新アプリで取り込んだ結果がまだないときは、Web版から引き継いだ診断結果(8.3)を使う。
 
 **パック**
-- 並び順: ①診断で間違えた語のパック(分野に4語以上間違いがあれば分野別、それ以外は「Scattered misses」にまとめる。点の低い分野から)、②文脈パック、③「学術語彙」系、④分野パック、⑤基礎パック。診断で正答率が低い分野(目安: 3分の1以下)には印を付ける。
+- 並び順: ①最新の診断結果で間違えた語のパック(分野に4語以上間違いがあれば分野別、それ以外は「Scattered misses」にまとめる。点の低い分野から)、②文脈パック、③「学術語彙」系、④分野パック、⑤基礎パック。診断で正答率が低い分野(目安: 3分の1以下)には印を付ける。
 - レッスン: 6語を学習(カード表示)→ クイズ。クイズは各語を2回(シャッフル)。文脈パックは各項目1回。
 - 問題の種類: ①語 → 意味、②定義 → 語、③例文の穴埋め(例文がある語のみ)、文脈パックは「最も近い言い換え」。
 - クイズで初めて出会った語は復習に登録し、単語帳にも入れる。
 
 **単語帳**
-- 診断で間違えた語を自動で追加。手動追加(語、意味、例文。例文には対象語を含める)も可能。
+- 取り込んだ診断結果で間違えた語・わからなかった語を自動で追加。手動追加(語、意味、例文。例文には対象語を含める)も可能。
 - 一覧は期限の近い順(`ReviewItem` の dueDay。復習に未登録・stage 5 の語は後ろ)に最大60件、各語の習熟度の点(5段階 = stage)を表示。
 
 **復習**
@@ -470,7 +503,8 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
   - 新IDに対応づけられない `e:` / `v:` は `LegacyUnmapped` に原文のまま保存し、インポート結果に一覧で出す。
   - `wb` は語IDを引いて `WordBank` に入れる(なければ `uw_`)。意味 `d` と例文 `e` はバックアップの値を使う。
   - `done`(単元の点)とパックのレッスン完了は、旧い番号を新しい単元・パックに自動対応づけできないため、復習状態から再計算する。再計算できないものは0とする。
-  - 診断の回答(`lqd2`)は、添字から語(8.1)を引き、新しい語IDに対応づけて `setId = legacy` の履歴として保存する(新しい診断セット A/B/C とは別扱い)。途中の回答も保存する。
+  - 診断の回答(`lqd2`)は、添字から語(8.1)を引き、新しい語IDに対応づけて `source = legacy` の `DiagnosticResult` として保存する。途中の回答も保存する。
+  - Web版のつづりで語を引くときは、見出し語に加えて `legacyHeadwords`(5.3)も使う。
 - インポートは冪等にする。何度実行しても、状態が壊れたり二重加算されたりしない。実行前に現在の状態を自動バックアップする。
 - 連続日数は最終活動日に依存する(6.5)。インポート直後は、最終活動日からの経過日数で連続が途切れる場合がある。インポート時に、その旨を画面に表示する。
 
@@ -485,17 +519,18 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 ---
 
 ## 9. 非機能要件
-- オフライン: 発音以外はネットワーク不要。
+- オフライン: 発音以外はネットワーク不要。IPA と語の分解もアプリ内のデータだけで表示する。
 - 起動: コールドスタートでホーム表示まで2秒程度(目安)。JSONの読み込みは起動時に非同期で行う。
 - 保存: レッスン完了ごとに保存する。強制終了で進捗を失わない。
 - アクセシビリティ: 文字の拡大に追従する。色だけに頼らず、正誤にアイコンも併記する。
 - プライバシー: Azure へ送るのは発音練習の音声のみ。保存はしない。
+- ライセンス表示: アプリ内に、同梱したデータ(CMUdict など)の著作権表示とライセンス文を表示する画面を置く。
 
 ---
 
 ## 10. テスト
 - `core` の単体テスト(必須): 間隔反復(6.4の例を網羅)、連続日数(境界: 1日/2日/凍結あり・なし)、XP計算、出題生成(誤答候補の条件)、インポート変換。
-- `tools/` の検査スクリプトが、データ追加のたびに通ること(ID重複、診断セットの重複、練習文の音素網羅)。
+- `tools/` の検査スクリプトが、データ追加のたびに通ること(ID重複、診断プールの分野・難易度の配分、IPA の欠落、練習文の音素網羅)。
 - 実機での手動確認: マイク権限、録音、Azure 採点の往復、通知なし。
 
 ---
@@ -503,7 +538,7 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 ## 11. マイルストーン
 1. リポジトリと環境、データの JSON 変換(`tools/` で `legacy/index.html` から取り出す。Word Components の分。語彙は難易度や診断セットを新たに決める必要があるため、3 で行う)
 2. Word Components(重なりの整理を含む)
-3. Vocabulary Lab(語彙の JSON 変換、整理、増量、診断の抜粋セット)
+3. Vocabulary Lab。次の順に進める: a. 既存495語の JSON 変換(品詞・難易度・分野・IPA・分解を付ける) → b. 画面と診断HTML → c. 増量(分野ごとに数回に分ける)
 4. Rewards と、バックアップのインポート/エクスポート
 5. 発音モジュール(まず単体で実機確認し、その後に練習文・弱点・音素練習)
 
@@ -516,5 +551,4 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 - Azure Speech SDK の最低 SDK 要件(2章)
 - Azure が返す IPA の実際の記号(7.3)
 - 弱点の閾値(75)と習得判定の仕様(通算か連続か。現在は通算2回)
-- 診断の難易度配分(3:3:2)
 - 練習文の本数(最初は10本程度から)
