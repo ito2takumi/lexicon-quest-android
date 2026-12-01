@@ -153,7 +153,7 @@ azure.speech.region=<リージョン。例: japaneast>
 |---|---|---|
 | 要素(接頭辞・語根・接尾辞) | `el_<ascii小文字>`(同じ表記で意味が違う要素は `el_<表記>_<意味の短い英語>`) | `el_anti`, `el_ology`, `el_in_not`, `el_in_into` |
 | 単元 | `un_<level>_<kind>_<番号>` | `un_2_root_01` |
-| 語彙 | `wd_<ascii小文字>`(同綴りの別語義は `wd_<語>_2`) | `wd_ductile` |
+| 語彙 | `wd_<ascii小文字>`(句の空白・記号は `_`。同綴りの別語義は `wd_<語>_2`。米式つづりから作る) | `wd_ductile`, `wd_take_issue_with` |
 | ユーザー追加語(データにない語) | `uw_<ascii小文字>`(空白・記号は `_`。衝突したら `_2`, `_3`…) | `uw_zephyrine` |
 | パック | `pk_<slug>`(英語の名前から作る) | `pk_steel`, `pk_academic_adjectives` |
 | 分野 | 英語の短い小文字1語(5.3の表) | `anthropology`, `space` |
@@ -208,8 +208,11 @@ azure.speech.region=<リージョン。例: japaneast>
   "breakdown": {                                // 語の分解。なければ null
     "text": "duct (lead) + -ile (able to be)" | null,   // 手書きの説明(あれば優先して表示)
     "parts": [ { "text": "duct", "meaning": "lead", "elementId": "el_duct" | null } ] },
-  "legacyHeadwords": ["artefact"] }             // Web版のつづりが違う場合のみ(8.3 の対応づけに使う)
+  "legacyHeadwords": ["artefact"],              // Web版のつづりが違う場合のみ(8.3 の対応づけに使う)
+  "legacyDiagnosticIndex": 0 }                  // Web版の診断の添字(0〜299。8.1 の lqd2 の対応づけに使う)。Web版の診断の語のみ
 ```
+- `vocab_words.json`・`vocab_packs.json`・`context_items.json` は `python tools/build_vocab.py` で生成する(手で編集しない)。元データは `legacy/index.html` と `tools/vocab_src/`(Web版の語の品詞・難易度・米式つづりは `meta.tsv`)。
+- 語の分解の `elementId` は、区切った部分が Word Components の要素の表記(ハイフンの位置を含む)と一致するときだけ付ける。Web版が分解用に足していた要素(`duct` など、Word Components にないもの)は意味だけを持つ。
 - 定義・例文は自作する。辞書や他サイトの文面を転載しない。
 - 例文中の `[...]` は対象語の位置を示す(穴埋め問題に使う)。すべての語に例文を付ける。
 - 見出し語は米式のつづりにする(英語の手本が米音のため)。Web版の英式のつづり(`artefact`、`haemorrhage` など)は `legacyHeadwords` に残す。
@@ -240,7 +243,7 @@ azure.speech.region=<リージョン。例: japaneast>
 
 **文脈問題(`context_items.json`)**
 ```
-{ "id": "cx_001", "phrase": "bear on", "definition": "...", "note": "...",
+{ "id": "cx_001", "wordId": "wd_bear_on", "note": "...",    // 句と定義は語(vocab_words)の側に持つ
   "sentence": "The soil samples [bear on] the debate...",
   "correct": "The samples are relevant to the debate.",
   "distractors": ["...", "...", "..."] }

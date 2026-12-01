@@ -1,0 +1,526 @@
+# Notes for the Web version's words (SPEC 5.3). Columns: Web headword <TAB> pos (n/v/adj/adv/phr) <TAB> difficulty (1 easy, 2 medium, 3 hard) [<TAB> US spelling]
+# Difficulty guide: 1 = an academic word an educated general reader knows, 2 = a basic term in the field, 3 = specialized or rare
+# --- Diagnostic: Anthropology
+kinship	n	1
+polygamy	n	2
+taboo	n	1
+ethnography	n	3
+hominid	n	3
+clan	n	1
+fieldwork	n	1
+patrilineal	adj	3
+matriarchy	n	2
+totem	n	2
+initiation	n	1
+assimilation	n	2
+# --- Archaeology
+excavation	n	1
+stratigraphy	n	3
+midden	n	3
+potsherd	n	3
+provenance	n	2
+lithic	adj	3
+megalith	n	2
+hoard	n	1
+tumulus	n	3
+palaeolithic	adj	2	paleolithic
+cairn	n	2
+papyrus	n	1
+# --- Chemistry
+solvent	n	1
+solute	n	2
+precipitate	n	2
+oxidation	n	2
+isotope	n	2
+covalent	adj	3
+titration	n	3
+reagent	n	3
+distillation	n	2
+polymer	n	2
+inert	adj	2
+volatile	adj	1
+# --- Geology
+magma	n	1
+igneous	adj	2
+sedimentary	adj	2
+metamorphic	adj	2
+fault	n	1
+tectonic	adj	2
+strata	n	2
+obsidian	n	3
+basalt	n	3
+mantle	n	1
+aquifer	n	3
+fossilise	v	2	fossilize
+# --- Space Science
+nebula	n	2
+supernova	n	1
+exoplanet	n	2
+perihelion	n	3
+redshift	n	3
+asteroid	n	1
+quasar	n	3
+eclipse	n	1
+pulsar	n	3
+constellation	n	1
+zenith	n	2
+meteorite	n	1
+# --- Physics
+momentum	n	1
+entropy	n	3
+friction	n	1
+inertia	n	2
+refraction	n	2
+wavelength	n	1
+conductor	n	1
+velocity	n	1
+kinetic	adj	2
+thermodynamics	n	2
+resonance	n	2
+amplitude	n	3
+# --- Biology
+enzyme	n	2
+chromosome	n	2
+photosynthesis	n	1
+mitosis	n	3
+osmosis	n	2
+organelle	n	3
+pathogen	n	2
+symbiosis	n	2
+metabolism	n	1
+nucleus	n	1
+larva	n	2
+vertebrate	adj	1
+# --- Ecology & Environment
+ecosystem	n	1
+invasive	adj	1
+wetland	n	1
+pollutant	n	1
+extinction	n	1
+endangered	adj	1
+pollination	n	2
+scavenger	n	2
+decompose	v	1
+emission	n	1
+landfill	n	1
+overgrazing	n	2
+# --- Medicine & Anatomy
+artery	n	1
+ligament	n	2
+cartilage	n	2
+inflammation	n	1
+antibody	n	2
+vaccine	n	1
+benign	adj	2
+malignant	adj	2
+anaesthetic	n	2	anesthetic
+prognosis	n	2
+pulmonary	adj	3
+haemorrhage	n	3	hemorrhage
+# --- Genetics & Evolution
+genome	n	2
+allele	n	3
+heredity	n	2
+dominant	adj	1
+recessive	adj	2
+adaptation	n	1
+speciation	n	3
+genotype	n	3
+phenotype	n	3
+vestigial	adj	3
+lineage	n	2
+hybrid	n	1
+# --- Psychology
+heuristic	n	3
+conditioning	n	2
+empathy	n	1
+subconscious	adj	1
+phobia	n	1
+repression	n	2
+introvert	n	1
+trauma	n	1
+ego	n	1
+attachment	n	1
+impulsive	adj	1
+resilience	n	1
+# --- Linguistics
+syntax	n	2
+phoneme	n	3
+morpheme	n	3
+dialect	n	1
+lexicon	n	2
+etymology	n	2
+semantics	n	2
+pragmatics	n	3
+inflection	n	2
+idiom	n	1
+syllable	n	1
+vernacular	n	3
+# --- Sociology & Education
+stratification	n	3
+norm	n	1
+cohort	n	2
+pedagogy	n	3
+mentor	n	1
+socialisation	n	2	socialization
+marginalise	v	2	marginalize
+vocational	adj	2
+autonomy	n	2
+welfare	n	1
+pluralism	n	3
+tuition	n	1
+# --- Economics & Finance
+equity	n	2
+dividend	n	2
+liquidity	n	3
+deficit	n	1
+tariff	n	1
+monopoly	n	1
+austerity	n	2
+depreciation	n	2
+collateral	n	2
+fiscal	adj	2
+volatility	n	2
+oligopoly	n	3
+# --- Politics & Law
+sovereignty	n	2
+ballot	n	1
+coalition	n	1
+statute	n	2
+plaintiff	n	2
+verdict	n	1
+treaty	n	1
+veto	n	1
+referendum	n	1
+amendment	n	1
+bureaucracy	n	1
+lobby	v	2
+# --- Philosophy & Logic
+premise	n	2
+fallacy	n	2
+axiom	n	2
+dualism	n	3
+empiricism	n	3
+ethics	n	1
+metaphysics	n	2
+paradox	n	1
+syllogism	n	3
+utilitarian	adj	2
+deduce	v	1
+nihilism	n	3
+# --- Mathematics & Statistics
+integer	n	1
+hypotenuse	n	2
+derivative	n	2
+variance	n	2
+median	n	1
+correlation	n	1
+theorem	n	1
+asymptote	n	3
+vector	n	2
+logarithm	n	2
+coefficient	n	2
+permutation	n	3
+# --- Computing & Technology
+firewall	n	1
+encryption	n	1
+malware	n	1
+database	n	1
+cache	n	2
+protocol	n	2
+processor	n	1
+semiconductor	n	2
+binary	adj	1
+robotics	n	1
+biometric	adj	2
+iteration	n	2
+# --- Engineering & Metallurgy
+annealing	n	3
+fatigue	n	2
+torque	n	2
+viscosity	n	2
+hydraulic	adj	2
+turbine	n	1
+ductility	n	3
+tolerance	n	2
+rivet	n	2
+gasket	n	3
+composite	n	2
+brittle	adj	1
+# --- Architecture & Urban Planning
+facade	n	2
+cantilever	n	3
+vault	n	2
+zoning	n	2
+gentrification	n	2
+atrium	n	2
+ornate	adj	2
+colonnade	n	3
+buttress	n	3
+sprawl	n	2
+mezzanine	n	2
+restoration	n	1
+# --- Meteorology & Climate
+humidity	n	1
+precipitation	n	1
+monsoon	n	1
+cyclone	n	1
+barometer	n	2
+atmosphere	n	1
+frost	n	1
+tornado	n	1
+permafrost	n	2
+aerosol	n	2
+turbulent	adj	2
+sleet	n	2
+# --- Oceanography & Geography
+tide	n	1
+archipelago	n	2
+salinity	n	2
+tsunami	n	1
+latitude	n	1
+longitude	n	1
+isthmus	n	3
+fjord	n	2
+atoll	n	3
+tundra	n	2
+savanna	n	2
+plankton	n	2
+# --- Agriculture & Food
+fallow	adj	3
+livestock	n	1
+fertiliser	n	1	fertilizer
+tillage	n	3
+organic	adj	1
+monoculture	n	2
+famine	n	1
+ferment	v	2
+preservative	n	1
+malnutrition	n	1
+arable	adj	3
+forage	n	3
+# --- Arts & Literature
+allegory	n	2
+satire	n	2
+protagonist	n	1
+sonnet	n	2
+irony	n	1
+motif	n	2
+fresco	n	2
+baroque	adj	2
+aesthetic	adj	2
+anthology	n	2
+elegy	n	3
+pastiche	n	3
+# --- History & Religion
+feudalism	n	2
+pilgrim	n	1
+monastery	n	1
+schism	n	3
+heresy	n	2
+scripture	n	2
+secular	adj	2
+colonialism	n	1
+armistice	n	3
+propaganda	n	1
+emancipation	n	2
+crusade	n	1
+# --- Pack: foundation
+ore	n	1
+alloy	n	1
+smelt	v	2
+ingot	n	2
+slag	n	3
+foundry	n	2
+coke	n	2
+molten	adj	1
+ductile	adj	3
+tensile	adj	2
+malleable	adj	2
+corrosion	n	1
+refine	v	1
+impurity	n	1
+scrap	n	1
+cast	v	1
+forge	v	1
+weld	v	1
+girder	n	2
+temper	v	2
+anneal	v	3
+quench	v	2
+crucible	n	2
+kiln	n	2
+arid	adj	1
+terrain	n	1
+sediment	n	1
+plateau	n	1
+basin	n	1
+delta	n	1
+gorge	n	1
+ridge	n	1
+peninsula	n	1
+estuary	n	2
+strait	n	2
+barren	adj	1
+dynasty	n	1
+relic	n	1
+settlement	n	1
+empire	n	1
+monarch	n	1
+rebellion	n	1
+invasion	n	1
+ruins	n	1
+tribute	n	2
+decree	n	2
+reign	n	1
+abdicate	v	2
+mutation	n	1
+dormant	adj	1
+sector	n	1
+congestion	n	1
+curtail	v	2
+elicit	v	2
+dwindle	v	2
+surge	n	1
+plummet	v	1
+fluctuate	v	1
+stagnate	v	2
+bottleneck	n	1
+# --- Pack: field
+artefact	n	2	artifact
+radiocarbon	n	2
+necropolis	n	3
+sarcophagus	n	3
+hieroglyph	n	2
+amphora	n	3
+inscription	n	1
+obelisk	n	2
+molecule	n	1
+compound	n	1
+ion	n	1
+electrolysis	n	2
+combustion	n	1
+corrosive	adj	1
+synthesise	v	2	synthesize
+saturated	adj	2
+contagious	adj	1
+epidemic	n	1
+antibiotic	n	1
+dehydration	n	1
+cardiac	adj	1
+arthritis	n	1
+therapy	n	1
+sedative	n	2
+blueprint	n	1
+spire	n	2
+dome	n	1
+turret	n	2
+cornice	n	3
+balustrade	n	3
+pavilion	n	1
+cloister	n	3
+revenue	n	1
+subsidy	n	1
+bankruptcy	n	1
+mortgage	n	1
+recession	n	1
+capital	n	1
+audit	n	1
+commodity	n	2
+tissue	n	1
+organism	n	1
+species	n	1
+genus	n	2
+carnivore	n	1
+herbivore	n	1
+amphibian	n	1
+nutrient	n	1
+crust	n	1
+mineral	n	1
+fossil	n	1
+granite	n	1
+limestone	n	1
+seismograph	n	2
+epicentre	n	2	epicenter
+geyser	n	2
+# --- Pack: gap / phrase
+tepid	adj	2
+anecdotal	adj	2
+ephemeral	adj	3
+irreconcilable	adj	3
+contentious	adj	2
+stringent	adj	2
+tenuous	adj	3
+untenable	adj	3
+ameliorate	v	3
+dearth	n	3
+take issue with	phr	2
+bear the brunt of	phr	2
+allude to	phr	2
+go into liquidation	phr	2
+acute	adj	2
+strike a balance	phr	1
+spurious	adj	3
+cogent	adj	3
+equivocal	adj	3
+fallacious	adj	3
+perfunctory	adj	3
+conspicuous	adj	2
+dogmatic	adj	2
+ambivalent	adj	2
+exhaustive	adj	2
+nascent	adj	3
+innocuous	adj	3
+redundant	adj	1
+alleviate	v	2
+augment	v	2
+corroborate	v	3
+delineate	v	3
+discern	v	2
+disseminate	v	3
+engender	v	3
+expedite	v	2
+hamper	v	2
+impede	v	2
+underscore	v	2
+warrant	v	2
+at odds with	phr	2
+fall short of	phr	1
+contingent on	phr	2
+pave the way for	phr	1
+lend weight to	phr	2
+by no means	phr	1
+give rise to	phr	2
+call into question	phr	2
+shed light on	phr	1
+in the wake of	phr	2
+run counter to	phr	3
+stem from	phr	2
+draw a conclusion	phr	1
+pose a threat	phr	1
+raise concerns	phr	1
+exert influence	phr	2
+yield results	phr	2
+reach a consensus	phr	1
+conduct research	phr	1
+draw attention to	phr	1
+bring about change	phr	1
+take into account	phr	1
+gain momentum	phr	1
+impose restrictions	phr	2
+# --- Pack: context
+bear on	phr	2
+account for	phr	1
+stop short of	phr	2
+a finding holds	phr	2
+consistent with	phr	1
+qualify an endorsement	phr	3
+yield evidence	phr	2
+reflect a change	phr	1
+a crude measure	phr	2
+at the expense of	phr	1
+make up	phr	1
+follow from	phr	2
+rule out	phr	1
+point to	phr	1
+hold up under scrutiny	phr	2

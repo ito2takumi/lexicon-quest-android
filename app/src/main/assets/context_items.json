@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "cx_001",
+      "wordId": "wd_bear_on",
+      "note": "bear on + question, issue or decision = have a connection that matters",
+      "sentence": "The soil samples [bear on] the debate about when farming began.",
+      "correct": "The samples are relevant to the debate.",
+      "distractors": [
+        "The samples settle the debate.",
+        "The debate casts doubt on the samples.",
+        "The samples impose a cost on the researchers."
+      ]
+    },
+    {
+      "id": "cx_002",
+      "wordId": "wd_account_for",
+      "note": "account for + difference or result = explain it; with a percentage, the phrase can mean make up that share",
+      "sentence": "A change in the survey method could [account for] part of the decline.",
+      "correct": "The change might explain some of the decline.",
+      "distractors": [
+        "The change certainly caused the entire decline.",
+        "The decline explains why the method changed.",
+        "The change might make the decline harder to describe."
+      ]
+    },
+    {
+      "id": "cx_003",
+      "wordId": "wd_stop_short_of",
+      "note": "stop short of + noun or -ing form = refrain from going that far",
+      "sentence": "The panel acknowledged the decline but [stopped short of calling] it irreversible.",
+      "correct": "The panel accepted the decline had occurred but did not say it could never be reversed.",
+      "distractors": [
+        "The panel said the decline would certainly be reversed.",
+        "The panel said the decline was permanent.",
+        "The panel refused to acknowledge any decline."
+      ]
+    },
+    {
+      "id": "cx_004",
+      "wordId": "wd_a_finding_holds",
+      "note": "hold = remain valid; hold even after + a further check or adjustment",
+      "sentence": "The conclusion [holds] even when the most recent survey is omitted.",
+      "correct": "The conclusion is still valid without that survey.",
+      "distractors": [
+        "The conclusion was reached before the survey began.",
+        "The survey caused the outcome described.",
+        "The conclusion applies only to the excluded survey."
+      ]
+    },
+    {
+      "id": "cx_005",
+      "wordId": "wd_consistent_with",
+      "note": "consistent with = fits; whether it proves the explanation is a separate question",
+      "sentence": "The pattern is [consistent with] the migration hypothesis.",
+      "correct": "The pattern fits what the hypothesis would lead us to expect.",
+      "distractors": [
+        "The pattern establishes that the hypothesis is true.",
+        "The pattern repeats at regular intervals.",
+        "The hypothesis conflicts with the pattern."
+      ]
+    },
+    {
+      "id": "cx_006",
+      "wordId": "wd_qualify_an_endorsement",
+      "note": "qualify + claim, endorsement or conclusion = add a reservation or restriction",
+      "sentence": "The committee [qualified its endorsement] by noting that the scheme worked only in small towns.",
+      "correct": "The committee supported the scheme with a reservation about where it worked.",
+      "distractors": [
+        "The committee granted the scheme official permission.",
+        "The committee withdrew all support for the scheme.",
+        "The committee confirmed the scheme worked everywhere."
+      ]
+    },
+    {
+      "id": "cx_007",
+      "wordId": "wd_yield_evidence",
+      "note": "yield = produce or provide; here it describes what an investigation turns up",
+      "sentence": "Repeated surveys [yielded little evidence] of recovery.",
+      "correct": "The surveys produced little evidence of recovery.",
+      "distractors": [
+        "The surveys established that no recovery had occurred.",
+        "Recovery made the surveys easier to carry out.",
+        "The surveys uncovered strong evidence of recovery."
+      ]
+    },
+    {
+      "id": "cx_008",
+      "wordId": "wd_reflect_a_change",
+      "note": "A may reflect B = A may indicate B or be a consequence of B",
+      "sentence": "The fall in reported crime may [reflect a change] in how offences are classified.",
+      "correct": "The fall may be partly due to a change in classification.",
+      "distractors": [
+        "The fall definitely occurred because offences were classified differently.",
+        "The change in classification was caused by a real fall in crime.",
+        "The way offences are classified must have stayed the same."
+      ]
+    },
+    {
+      "id": "cx_009",
+      "wordId": "wd_a_crude_measure",
+      "note": "crude = rough or imprecise; measure = indicator or estimate",
+      "sentence": "The number of books in a home is [a crude measure] of access to educational resources.",
+      "correct": "Book counts provide only a rough indication of access to resources.",
+      "distractors": [
+        "Book counts reveal the exact resources available.",
+        "Book counts are irrelevant to access in every household.",
+        "Book counts determine how many resources households receive."
+      ]
+    },
+    {
+      "id": "cx_010",
+      "wordId": "wd_at_the_expense_of",
+      "note": "at the expense of + the quality or benefit that suffers",
+      "sentence": "The redesign improved speed [at the expense of] durability.",
+      "correct": "The redesign made the product faster but less durable.",
+      "distractors": [
+        "Speed and durability both improved.",
+        "The redesign made the product slower but more durable.",
+        "The durability of the product paid for the redesign."
+      ]
+    },
+    {
+      "id": "cx_011",
+      "wordId": "wd_make_up",
+      "note": "make up + proportion = constitute that proportion",
+      "sentence": "Part-time staff [make up] a third of the workforce.",
+      "correct": "One in three workers is part-time.",
+      "distractors": [
+        "The number of part-time staff increased by a third.",
+        "A third of part-time staff joined recently.",
+        "Part-time staff account for two-thirds of all workers."
+      ]
+    },
+    {
+      "id": "cx_012",
+      "wordId": "wd_follow_from",
+      "note": "conclusion follows from evidence = the evidence supports deriving it",
+      "sentence": "The claim that the scheme caused the decline does not [follow from] the observation that both happened together.",
+      "correct": "The observation alone does not justify the claim of causation.",
+      "distractors": [
+        "The decline happened before the scheme began.",
+        "The observation proves the scheme had no effect.",
+        "The scheme and the decline occurred at different times."
+      ]
+    },
+    {
+      "id": "cx_013",
+      "wordId": "wd_rule_out",
+      "note": "rule out + possibility = conclude it is not possible or cannot explain the result",
+      "sentence": "The study could not [rule out] changes in diet as an explanation.",
+      "correct": "Dietary changes remained a possible explanation.",
+      "distractors": [
+        "The study found that changes in diet were the sole cause.",
+        "The study demonstrated that diet had no effect.",
+        "The study declined to collect any data on diet."
+      ]
+    },
+    {
+      "id": "cx_014",
+      "wordId": "wd_point_to",
+      "note": "point to + explanation = give evidence in its direction",
+      "sentence": "Several observations [point to] a shift in migration routes.",
+      "correct": "The observations suggest that the routes changed.",
+      "distractors": [
+        "The observations establish exactly when the routes changed.",
+        "The observations contradict the idea that the routes changed.",
+        "The observations specify the destination reached by every animal."
+      ]
+    },
+    {
+      "id": "cx_015",
+      "wordId": "wd_stem_from",
+      "note": "effect stems from source = effect arises from source",
+      "sentence": "The discrepancy may [stem from] differences in data collection.",
+      "correct": "Differences in collection methods may have caused the discrepancy.",
+      "distractors": [
+        "The discrepancy may have caused the collection methods to differ.",
+        "The collection methods definitely caused the entire discrepancy.",
+        "The collection methods were identical across all sites."
+      ]
+    },
+    {
+      "id": "cx_016",
+      "wordId": "wd_give_rise_to",
+      "note": "cause gives rise to effect = cause brings the effect about",
+      "sentence": "Repeated flooding [gave rise to] a new system of drainage channels.",
+      "correct": "Repeated flooding led to the development of new drainage channels.",
+      "distractors": [
+        "The new drainage channels caused repeated flooding.",
+        "Repeated flooding began after the channels were removed.",
+        "The channels were built without any connection to flooding."
+      ]
+    },
+    {
+      "id": "cx_017",
+      "wordId": "wd_hold_up_under_scrutiny",
+      "note": "hold up = withstand a test; scrutiny = close examination",
+      "sentence": "The estimate [held up under scrutiny] once the original measurements were checked.",
+      "correct": "The estimate remained credible after the measurements were checked.",
+      "distractors": [
+        "The measurements showed that the estimate was unreliable.",
+        "The estimate delayed examination of the original figures.",
+        "The estimate was withheld until all measurements were replaced."
+      ]
+    },
+    {
+      "id": "cx_018",
+      "wordId": "wd_fall_short_of",
+      "note": "fall short of + benchmark = achieve less than the benchmark",
+      "sentence": "The pilot [fell short of] the council’s target for reducing waste.",
+      "correct": "The pilot reduced waste by less than the council had aimed for.",
+      "distractors": [
+        "The pilot reduced waste by more than the council had aimed for.",
+        "The council set its target after the pilot ended.",
+        "The pilot showed that the target was met exactly."
+      ]
+    }
+  ]
+}

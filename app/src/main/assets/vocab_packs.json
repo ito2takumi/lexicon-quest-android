@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "packs": [
+    {
+      "id": "pk_steel",
+      "title": "Steel & Metalworking",
+      "icon": "🏭",
+      "group": "foundation",
+      "domain": "engineering",
+      "wordIds": [
+        "wd_ore",
+        "wd_alloy",
+        "wd_smelt",
+        "wd_ingot",
+        "wd_slag",
+        "wd_foundry",
+        "wd_coke",
+        "wd_molten",
+        "wd_ductile",
+        "wd_tensile",
+        "wd_malleable",
+        "wd_corrosion",
+        "wd_refine",
+        "wd_impurity",
+        "wd_scrap",
+        "wd_cast",
+        "wd_forge",
+        "wd_weld",
+        "wd_girder",
+        "wd_temper",
+        "wd_anneal",
+        "wd_quench",
+        "wd_crucible",
+        "wd_kiln"
+      ],
+      "legacyIds": [
+        "0"
+      ]
+    },
+    {
+      "id": "pk_land",
+      "title": "Land & Landscape",
+      "icon": "🏔️",
+      "group": "foundation",
+      "domain": "oceanography",
+      "wordIds": [
+        "wd_arid",
+        "wd_terrain",
+        "wd_sediment",
+        "wd_plateau",
+        "wd_basin",
+        "wd_delta",
+        "wd_gorge",
+        "wd_ridge",
+        "wd_peninsula",
+        "wd_estuary",
+        "wd_strait",
+        "wd_barren"
+      ],
+      "legacyIds": [
+        "1"
+      ]
+    },
+    {
+      "id": "pk_history_power",
+      "title": "History & Power",
+      "icon": "👑",
+      "group": "foundation",
+      "domain": "history",
+      "wordIds": [
+        "wd_dynasty",
+        "wd_relic",
+        "wd_settlement",
+        "wd_empire",
+        "wd_monarch",
+        "wd_rebellion",
+        "wd_invasion",
+        "wd_ruins",
+        "wd_tribute",
+        "wd_decree",
+        "wd_reign",
+        "wd_abdicate"
+      ],
+      "legacyIds": [
+        "2"
+      ]
+    },
+    {
+      "id": "pk_change",
+      "title": "Change, Pressure & Gaps",
+      "icon": "📈",
+      "group": "foundation",
+      "domain": null,
+      "wordIds": [
+        "wd_mutation",
+        "wd_dormant",
+        "wd_sector",
+        "wd_congestion",
+        "wd_curtail",
+        "wd_elicit",
+        "wd_dwindle",
+        "wd_surge",
+        "wd_plummet",
+        "wd_fluctuate",
+        "wd_stagnate",
+        "wd_bottleneck"
+      ],
+      "legacyIds": [
+        "3"
+      ]
+    },
+    {
+      "id": "pk_archaeology",
+      "title": "Archaeology Essentials",
+      "icon": "🏺",
+      "group": "field",
+      "domain": "archaeology",
+      "wordIds": [
+        "wd_artifact",
+        "wd_radiocarbon",
+        "wd_necropolis",
+        "wd_sarcophagus",
+        "wd_hieroglyph",
+        "wd_amphora",
+        "wd_inscription",
+        "wd_obelisk"
+      ],
+      "legacyIds": [
+        "e0"
+      ]
+    },
+    {
+      "id": "pk_chemistry",
+      "title": "Chemistry Essentials",
+      "icon": "⚗️",
+      "group": "field",
+      "domain": "chemistry",
+      "wordIds": [
+        "wd_molecule",
+        "wd_compound",
+        "wd_ion",
+        "wd_electrolysis",
+        "wd_combustion",
+        "wd_corrosive",
+        "wd_synthesize",
+        "wd_saturated"
+      ],
+      "legacyIds": [
+        "e1"
+      ]
+    },
+    {
+      "id": "pk_medicine",
+      "title": "Medicine Essentials",
+      "icon": "🩺",
+      "group": "field",
+      "domain": "medicine",
+      "wordIds": [
+        "wd_contagious",
+        "wd_epidemic",
+        "wd_antibiotic",
+        "wd_dehydration",
+        "wd_cardiac",
+        "wd_arthritis",
+        "wd_therapy",
+        "wd_sedative"
+      ],
+      "legacyIds": [
+        "e2"
+      ]
+    },
+    {
+      "id": "pk_architecture",
+      "title": "Architecture Essentials",
+      "icon": "🏛️",
+      "group": "field",
+      "domain": "architecture",
+      "wordIds": [
+        "wd_blueprint",
+        "wd_spire",
+        "wd_dome",
+        "wd_turret",
+        "wd_cornice",
+        "wd_balustrade",
+        "wd_pavilion",
+        "wd_cloister"
+      ],
+      "legacyIds": [
+        "e3"
+      ]
+    },
+    {
+      "id": "pk_economics",
+      "title": "Economics Essentials",
+      "icon": "📊",
+      "group": "field",
+      "domain": "economics",
+      "wordIds": [
+        "wd_revenue",
+        "wd_subsidy",
+        "wd_bankruptcy",
+        "wd_mortgage",
+        "wd_recession",
+        "wd_capital",
+        "wd_audit",
+        "wd_commodity"
+      ],
+      "legacyIds": [
+        "e4"
+      ]
+    },
+    {
+      "id": "pk_biology",
+      "title": "Biology Essentials",
+      "icon": "🧫",
+      "group": "field",
+      "domain": "biology",
+      "wordIds": [
+        "wd_tissue",
+        "wd_organism",
+        "wd_species",
+        "wd_genus",
+        "wd_carnivore",
+        "wd_herbivore",
+        "wd_amphibian",
+        "wd_nutrient"
+      ],
+      "legacyIds": [
+        "e5"
+      ]
+    },
+    {
+      "id": "pk_geology",
+      "title": "Geology Essentials",
+      "icon": "🪨",
+      "group": "field",
+      "domain": "geology",
+      "wordIds": [
+        "wd_crust",
+        "wd_mineral",
+        "wd_fossil",
+        "wd_granite",
+        "wd_limestone",
+        "wd_seismograph",
+        "wd_epicenter",
+        "wd_geyser"
+      ],
+      "legacyIds": [
+        "e6"
+      ]
+    },
+    {
+      "id": "pk_gaps",
+      "title": "Your 8.5 Gaps",
+      "icon": "🎯",
+      "group": "gap",
+      "domain": null,
+      "wordIds": [
+        "wd_tepid",
+        "wd_anecdotal",
+        "wd_ephemeral",
+        "wd_irreconcilable",
+        "wd_contentious",
+        "wd_stringent",
+        "wd_tenuous",
+        "wd_untenable",
+        "wd_ameliorate",
+        "wd_dearth",
+        "wd_take_issue_with",
+        "wd_bear_the_brunt_of",
+        "wd_allude_to",
+        "wd_go_into_liquidation",
+        "wd_acute",
+        "wd_strike_a_balance"
+      ],
+      "legacyIds": [
+        "g0"
+      ]
+    },
+    {
+      "id": "pk_academic_adjectives",
+      "title": "Academic Adjectives",
+      "icon": "🧠",
+      "group": "gap",
+      "domain": null,
+      "wordIds": [
+        "wd_spurious",
+        "wd_cogent",
+        "wd_equivocal",
+        "wd_fallacious",
+        "wd_perfunctory",
+        "wd_conspicuous",
+        "wd_dogmatic",
+        "wd_ambivalent",
+        "wd_exhaustive",
+        "wd_nascent",
+        "wd_innocuous",
+        "wd_redundant"
+      ],
+      "legacyIds": [
+        "g1"
+      ]
+    },
+    {
+      "id": "pk_academic_verbs",
+      "title": "Academic Verbs II",
+      "icon": "⚙️",
+      "group": "gap",
+      "domain": null,
+      "wordIds": [
+        "wd_alleviate",
+        "wd_augment",
+        "wd_corroborate",
+        "wd_delineate",
+        "wd_discern",
+        "wd_disseminate",
+        "wd_engender",
+        "wd_expedite",
+        "wd_hamper",
+        "wd_impede",
+        "wd_underscore",
+        "wd_warrant"
+      ],
+      "legacyIds": [
+        "g2"
+      ]
+    },
+    {
+      "id": "pk_fixed_phrases",
+      "title": "Fixed Phrases for Reading",
+      "icon": "🔗",
+      "group": "phrase",
+      "domain": null,
+      "wordIds": [
+        "wd_at_odds_with",
+        "wd_fall_short_of",
+        "wd_contingent_on",
+        "wd_pave_the_way_for",
+        "wd_lend_weight_to",
+        "wd_by_no_means",
+        "wd_give_rise_to",
+        "wd_call_into_question",
+        "wd_shed_light_on",
+        "wd_in_the_wake_of",
+        "wd_run_counter_to",
+        "wd_stem_from"
+      ],
+      "legacyIds": [
+        "g3"
+      ]
+    },
+    {
+      "id": "pk_collocations",
+      "title": "Academic Collocations",
+      "icon": "🧩",
+      "group": "phrase",
+      "domain": null,
+      "wordIds": [
+        "wd_draw_a_conclusion",
+        "wd_pose_a_threat",
+        "wd_raise_concerns",
+        "wd_exert_influence",
+        "wd_yield_results",
+        "wd_reach_a_consensus",
+        "wd_conduct_research",
+        "wd_draw_attention_to",
+        "wd_bring_about_change",
+        "wd_take_into_account",
+        "wd_gain_momentum",
+        "wd_impose_restrictions"
+      ],
+      "legacyIds": [
+        "g4"
+      ]
+    },
+    {
+      "id": "pk_context",
+      "title": "IELTS Reading · Phrasal Verbs in Context",
+      "icon": "🔎",
+      "group": "context",
+      "domain": null,
+      "wordIds": [
+        "wd_bear_on",
+        "wd_account_for",
+        "wd_stop_short_of",
+        "wd_a_finding_holds",
+        "wd_consistent_with",
+        "wd_qualify_an_endorsement",
+        "wd_yield_evidence",
+        "wd_reflect_a_change",
+        "wd_a_crude_measure",
+        "wd_at_the_expense_of",
+        "wd_make_up",
+        "wd_follow_from",
+        "wd_rule_out",
+        "wd_point_to",
+        "wd_stem_from",
+        "wd_give_rise_to",
+        "wd_hold_up_under_scrutiny",
+        "wd_fall_short_of"
+      ],
+      "legacyIds": [
+        "ielts-context"
+      ]
+    }
+  ]
+}
