@@ -20,8 +20,9 @@ class BuildVocabTest(unittest.TestCase):
             self.assertEqual(data, on_disk, f"run: python tools/build_vocab.py ({name})")
 
     def test_counts(self):
-        self.assertEqual(len(self.words["words"]), 495)
-        self.assertEqual(sum(w["inDiagnosticPool"] for w in self.words["words"]), 300)
+        n_new = len(b.load_new_words())
+        self.assertEqual(len(self.words["words"]), 495 + n_new)
+        self.assertEqual(sum(w["inDiagnosticPool"] for w in self.words["words"]), 300 + n_new)
         self.assertEqual(len(self.packs["packs"]), 17)
         self.assertEqual(len(self.context["items"]), 18)
 

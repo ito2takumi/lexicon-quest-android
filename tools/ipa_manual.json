@@ -1,4 +1,15 @@
 {
-  "_comment": "Hand-written IPA for words found in neither CMUdict nor the Web version (SPEC 5.7). Key: lowercase word or phrase, value: IPA (stress marks before the syllable, r written as r).",
-  "_example": "ductile: ˈdʌktəl"
+  "_comment": "Hand-written IPA for words found in neither CMUdict nor the Web version (SPEC 5.7). Key: lowercase word or phrase, value: IPA (US pronunciation, stress marks before the syllable, r written as r, unstressed ER as ɚ).",
+  "acculturation": "əˌkʌltʃɚˈeɪʃən",
+  "aphelion": "æˈfiliən",
+  "bipedal": "baɪˈpidəl",
+  "exogamy": "ɛkˈsɑɡəmi",
+  "lithosphere": "ˈlɪθəˌsfɪr",
+  "magnetosphere": "mæɡˈnitəˌsfɪr",
+  "ossuary": "ˈɑʃuˌɛri",
+  "outcrop": "ˈaʊtˌkrɑp",
+  "stalactite": "stəˈlækˌtaɪt",
+  "stoichiometry": "ˌstɔɪkiˈɑmətri",
+  "subduction": "səbˈdʌkʃən",
+  "sublimation": "ˌsʌbləˈmeɪʃən"
 }

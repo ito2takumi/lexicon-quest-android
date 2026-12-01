@@ -94,6 +94,31 @@ def load_edits() -> dict[str, dict]:
     return edits
 
 
+NEW_WORD_COLUMNS = ("domain", "headword", "pos", "difficulty", "definition", "example", "split")
+
+
+def load_new_words() -> list[dict]:
+    """vocab_src/new_words_*.tsv: new words for the diagnostic pool (SPEC 5.3). Self-written.
+    Columns: domain ID, headword (US spelling), pos (n/v/adj/adv/phr), difficulty (1-3), definition, example ([...] required),
+    split (optional, CBX form such as "duct|ile". Only for words that split into elements)"""
+    out = []
+    for path in sorted(SRC.glob("new_words_*.tsv")):
+        with path.open(encoding="utf-8", newline="") as f:
+            for n, row in enumerate(csv.reader(f, delimiter="	", quoting=csv.QUOTE_NONE), start=1):
+                if not row or row[0].startswith("#"):
+                    continue
+                if len(row) < 6:
+                    raise ValueError(f"{path.name}:{n}: too few columns")
+                rec = dict(zip(NEW_WORD_COLUMNS, (row + [""])[:7]))
+                if rec["domain"] not in DOMAIN_IDS:
+                    raise ValueError(f"{path.name}:{n}: unknown domain {rec['domain']!r}")
+                rec["pos"] = POS[rec["pos"]]
+                rec["difficulty"] = int(rec["difficulty"])
+                rec["where"] = f"{path.name}:{n}"
+                out.append(rec)
+    return out
+
+
 # ---------- Word breakdowns (port of the Web version's cbOf) ----------
 
 def _template_block(src: str, start: str) -> str:
@@ -132,6 +157,11 @@ def cb_of(word: str, el: list[dict], cbx: dict[str, str]) -> list[dict] | None:
     sp = cbx.get(word.lower().strip())
     if not sp:
         return None
+    return cb_split(sp, el)
+
+
+def cb_split(sp: str, el: list[dict]) -> list[dict]:
+    """A split string in CBX form ("cor=thoroughly|ros|ion") -> parts. Same rules as the Web version's cbOf."""
     ps = sp.split("|")
     n = len(ps)
     out = []
@@ -167,9 +197,9 @@ def element_index(src: str) -> dict[tuple[str, str], str]:
     return idx
 
 
-def make_breakdown(legacy_hw: str, el, cbx, written, elements) -> dict | None:
-    parts = cb_of(legacy_hw, el, cbx)
-    text = written.get(legacy_hw)
+def make_breakdown(legacy_hw: str, el, cbx, written, elements, split: str | None = None) -> dict | None:
+    parts = cb_split(split, el) if split else cb_of(legacy_hw, el, cbx)
+    text = None if split else written.get(legacy_hw)
     if parts is None and text is None:
         return None
     out_parts = [{
@@ -248,6 +278,29 @@ def build(src: str) -> tuple[dict, dict, dict]:
             "domain": DOMAIN_IDS[p["dm"]] if p["dm"] is not None else None,
             "wordIds": [id_of[x["w"]] for x in p["words"]],
             "legacyIds": [p["id"]],
+        })
+
+    for rec in load_new_words():
+        hw = rec["headword"].strip()
+        wid = word_id(hw)
+        if wid in id_of.values() or any(w["id"] == wid for w in words):
+            raise ValueError(f"{rec['where']}: duplicate ID {wid} ({hw})")
+        value, _src = ipa.lookup(hw)
+        if value is None:
+            raise ValueError(f"{rec['where']}: no IPA for {hw!r}; add it to tools/ipa_manual.json")
+        words.append({
+            "id": wid,
+            "headword": hw,
+            "pos": rec["pos"],
+            "definition": rec["definition"].strip(),
+            "example": rec["example"].strip(),
+            "etymology": None,
+            "domain": rec["domain"],
+            "difficulty": rec["difficulty"],
+            "inDiagnosticPool": True,
+            "ipa": value,
+            "breakdown": make_breakdown(hw, el, cbx, written, elements, split=rec["split"].strip() or None)
+            if rec["split"].strip() else None,
         })
 
     edits = load_edits()

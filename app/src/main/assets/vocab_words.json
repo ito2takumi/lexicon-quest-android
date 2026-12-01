@@ -11111,6 +11111,1523 @@
         "parts": []
       },
       "legacyDiagnosticIndex": 299
+    },
+    {
+      "id": "wd_ritual",
+      "headword": "ritual",
+      "pos": "noun",
+      "definition": "set of actions performed in a fixed way",
+      "example": "The harvest [ritual] has been repeated for centuries.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈrɪtʃuəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_tribe",
+      "headword": "tribe",
+      "pos": "noun",
+      "definition": "group of families with shared customs and leaders",
+      "example": "The [tribe] moved camp with the seasons.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "traɪb",
+      "breakdown": null
+    },
+    {
+      "id": "wd_ancestor",
+      "headword": "ancestor",
+      "pos": "noun",
+      "definition": "person from whom one is descended",
+      "example": "Her [ancestor] arrived in the country three centuries ago.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈænˌsɛstɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_nomad",
+      "headword": "nomad",
+      "pos": "noun",
+      "definition": "member of a people who move from place to place",
+      "example": "Each [nomad] family carried its tent on camels.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈnoʊˌmæd",
+      "breakdown": null
+    },
+    {
+      "id": "wd_folklore",
+      "headword": "folklore",
+      "pos": "noun",
+      "definition": "traditional stories and beliefs of a people",
+      "example": "Trolls are common figures in Norwegian [folklore].",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈfoʊˌklɔr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_heritage",
+      "headword": "heritage",
+      "pos": "noun",
+      "definition": "traditions passed down from earlier generations",
+      "example": "The festival celebrates the town's cultural [heritage].",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhɛrətədʒ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_custom",
+      "headword": "custom",
+      "pos": "noun",
+      "definition": "usual way of behaving in a society",
+      "example": "It is the [custom] to remove your shoes indoors.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkʌstəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_monogamy",
+      "headword": "monogamy",
+      "pos": "noun",
+      "definition": "having only one partner at a time",
+      "example": "[Monogamy] is the norm in most modern societies.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "məˈnɑɡəmi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "mono",
+            "meaning": "one",
+            "elementId": null
+          },
+          {
+            "text": "gamy",
+            "meaning": "marriage",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_shaman",
+      "headword": "shaman",
+      "pos": "noun",
+      "definition": "person believed to contact the spirit world",
+      "example": "The [shaman] was called to heal the sick child.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈʃeɪmən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_diaspora",
+      "headword": "diaspora",
+      "pos": "noun",
+      "definition": "people living far from their original homeland",
+      "example": "The Irish [diaspora] is spread across the world.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "daɪˈæspɚə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_indigenous",
+      "headword": "indigenous",
+      "pos": "adj",
+      "definition": "native to a particular place",
+      "example": "[Indigenous] groups have lived in the forest for thousands of years.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnˈdɪdʒənəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_matrilineal",
+      "headword": "matrilineal",
+      "pos": "adj",
+      "definition": "relating to descent through the female line",
+      "example": "In a [matrilineal] society, property passes from mother to daughter.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌmætrɪˈlɪniəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_bipedal",
+      "headword": "bipedal",
+      "pos": "adj",
+      "definition": "walking on two legs",
+      "example": "Early humans became fully [bipedal] long before they made tools.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "baɪˈpidəl",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "bi",
+            "meaning": "two",
+            "elementId": "el_bi"
+          },
+          {
+            "text": "ped",
+            "meaning": "foot",
+            "elementId": null
+          },
+          {
+            "text": "al",
+            "meaning": "relating to",
+            "elementId": "el_al"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_dowry",
+      "headword": "dowry",
+      "pos": "noun",
+      "definition": "property a bride's family gives at marriage",
+      "example": "Her family paid a large [dowry] of cattle and cloth.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈdaʊri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_acculturation",
+      "headword": "acculturation",
+      "pos": "noun",
+      "definition": "taking on parts of another culture",
+      "example": "[Acculturation] was fastest among the migrants' children.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "əˌkʌltʃɚˈeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_exogamy",
+      "headword": "exogamy",
+      "pos": "noun",
+      "definition": "marriage outside one's own group",
+      "example": "Strict [exogamy] required people to marry outside the clan.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ɛkˈsɑɡəmi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "exo",
+            "meaning": "outside",
+            "elementId": null
+          },
+          {
+            "text": "gamy",
+            "meaning": "marriage",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_potlatch",
+      "headword": "potlatch",
+      "pos": "noun",
+      "definition": "feast at which a host gives away goods",
+      "example": "The chief held a [potlatch] to display his generosity.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɑtˌlætʃ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_animism",
+      "headword": "animism",
+      "pos": "noun",
+      "definition": "belief that natural things have spirits",
+      "example": "[Animism] treats rivers and mountains as living beings.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈænəˌmɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_moiety",
+      "headword": "moiety",
+      "pos": "noun",
+      "definition": "one of two halves into which a society is divided",
+      "example": "Each person belongs to one [moiety] by birth.",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmɔɪəˌti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_ethnocentrism",
+      "headword": "ethnocentrism",
+      "pos": "noun",
+      "definition": "judging other cultures by one's own standards",
+      "example": "Early travel writing is full of [ethnocentrism].",
+      "etymology": null,
+      "domain": "anthropology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɛθnoʊˈsɛntrɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_tomb",
+      "headword": "tomb",
+      "pos": "noun",
+      "definition": "stone room or grave for a dead person",
+      "example": "Robbers had emptied the [tomb] long ago.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "tum",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pottery",
+      "headword": "pottery",
+      "pos": "noun",
+      "definition": "pots and dishes made from baked clay",
+      "example": "Fragments of [pottery] were found in every trench.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɑtɚi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_mummy",
+      "headword": "mummy",
+      "pos": "noun",
+      "definition": "body preserved by drying and wrapping",
+      "example": "The [mummy] was wrapped in hundreds of meters of linen.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmʌmi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pyramid",
+      "headword": "pyramid",
+      "pos": "noun",
+      "definition": "large monument with a square base and sloping sides",
+      "example": "The [pyramid] was built as a tomb for a king.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɪrəmɪd",
+      "breakdown": null
+    },
+    {
+      "id": "wd_prehistoric",
+      "headword": "prehistoric",
+      "pos": "adj",
+      "definition": "from the time before written records",
+      "example": "[Prehistoric] people painted these animals on the rock.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌprihɪˈstɔrɪk",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "pre",
+            "meaning": "before",
+            "elementId": "el_pre"
+          },
+          {
+            "text": "histor",
+            "meaning": "history",
+            "elementId": null
+          },
+          {
+            "text": "ic",
+            "meaning": "relating to",
+            "elementId": "el_ic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_antiquity",
+      "headword": "antiquity",
+      "pos": "noun",
+      "definition": "the distant past, especially before the Middle Ages",
+      "example": "The statue dates from classical [antiquity].",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ænˈtɪkwəti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_burial",
+      "headword": "burial",
+      "pos": "noun",
+      "definition": "act of placing a body in a grave",
+      "example": "The [burial] included weapons and jewelry.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbɛriəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_carving",
+      "headword": "carving",
+      "pos": "noun",
+      "definition": "shape or design cut into a hard material",
+      "example": "A [carving] of a deer decorates the bone handle.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɑrvɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_treasure",
+      "headword": "treasure",
+      "pos": "noun",
+      "definition": "collection of valuable objects such as gold and jewels",
+      "example": "Divers found [treasure] in the wreck of the old ship.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtrɛʒɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_mosaic",
+      "headword": "mosaic",
+      "pos": "noun",
+      "definition": "picture made from small pieces of stone or glass",
+      "example": "A Roman [mosaic] covered the floor of the villa.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "moʊˈzeɪɪk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_neolithic",
+      "headword": "neolithic",
+      "pos": "adj",
+      "definition": "relating to the later Stone Age, when farming began",
+      "example": "[Neolithic] villagers grew wheat and kept goats.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈnioʊˌlɪθɪk",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "neo",
+            "meaning": "new",
+            "elementId": "el_neo"
+          },
+          {
+            "text": "lith",
+            "meaning": "stone",
+            "elementId": "el_lith"
+          },
+          {
+            "text": "ic",
+            "meaning": "relating to",
+            "elementId": "el_ic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_flint",
+      "headword": "flint",
+      "pos": "noun",
+      "definition": "hard gray stone used for early tools",
+      "example": "The hunters chipped [flint] into sharp arrowheads.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "flɪnt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_trowel",
+      "headword": "trowel",
+      "pos": "noun",
+      "definition": "small hand tool for scraping soil",
+      "example": "She used a [trowel] to clear the soil around the bone.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtraʊwɛl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_citadel",
+      "headword": "citadel",
+      "pos": "noun",
+      "definition": "fortress on high ground protecting a city",
+      "example": "The [citadel] overlooks the ruined town.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɪtəˌdɛl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_quarry",
+      "headword": "quarry",
+      "pos": "noun",
+      "definition": "place where stone is dug out",
+      "example": "The temple stones came from a [quarry] nearby.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkwɔri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_rampart",
+      "headword": "rampart",
+      "pos": "noun",
+      "definition": "wide wall of earth or stone for defense",
+      "example": "Grass now covers the old [rampart] of the hill fort.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈræmˌpɑrt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_catacomb",
+      "headword": "catacomb",
+      "pos": "noun",
+      "definition": "underground passage with graves",
+      "example": "Early Christians were buried in the [catacomb] under the city.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkætəˌkoʊm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_dendrochronology",
+      "headword": "dendrochronology",
+      "pos": "noun",
+      "definition": "dating wood by counting tree rings",
+      "example": "[Dendrochronology] dated the beam to the year 1102.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌdɛnˌdroʊkrəˈnɑlədʒi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "dendro",
+            "meaning": "tree",
+            "elementId": null
+          },
+          {
+            "text": "chron",
+            "meaning": "time",
+            "elementId": "el_chron"
+          },
+          {
+            "text": "ology",
+            "meaning": "study of",
+            "elementId": "el_ology"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_petroglyph",
+      "headword": "petroglyph",
+      "pos": "noun",
+      "definition": "image carved into rock",
+      "example": "The [petroglyph] shows a hunter with a bow.",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɛtroʊˌɡlɪf",
+      "breakdown": null
+    },
+    {
+      "id": "wd_ossuary",
+      "headword": "ossuary",
+      "pos": "noun",
+      "definition": "container or room for bones of the dead",
+      "example": "The monks stored the bones in an [ossuary].",
+      "etymology": null,
+      "domain": "archaeology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɑʃuˌɛri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_acid",
+      "headword": "acid",
+      "pos": "noun",
+      "definition": "sour substance that can burn or dissolve things",
+      "example": "Lemon juice contains a weak [acid].",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈæsəd",
+      "breakdown": null
+    },
+    {
+      "id": "wd_catalyst",
+      "headword": "catalyst",
+      "pos": "noun",
+      "definition": "substance that speeds up a reaction without being used up",
+      "example": "Platinum acts as a [catalyst] in car exhausts.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkætələst",
+      "breakdown": null
+    },
+    {
+      "id": "wd_element",
+      "headword": "element",
+      "pos": "noun",
+      "definition": "substance made of only one kind of atom",
+      "example": "Oxygen is the most common [element] in the Earth's crust.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɛləmənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_atom",
+      "headword": "atom",
+      "pos": "noun",
+      "definition": "smallest unit of a chemical element",
+      "example": "A water molecule contains one oxygen [atom].",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈætəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_crystal",
+      "headword": "crystal",
+      "pos": "noun",
+      "definition": "solid with a regular repeating structure",
+      "example": "Salt forms a cube-shaped [crystal].",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkrɪstəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_mixture",
+      "headword": "mixture",
+      "pos": "noun",
+      "definition": "substances combined but not chemically joined",
+      "example": "Air is a [mixture] of several gases.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmɪkstʃɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_reaction",
+      "headword": "reaction",
+      "pos": "noun",
+      "definition": "process in which substances change into new ones",
+      "example": "The [reaction] gave off a lot of heat.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "riˈækʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_evaporation",
+      "headword": "evaporation",
+      "pos": "noun",
+      "definition": "change of a liquid into a gas",
+      "example": "[Evaporation] leaves salt behind in the pans.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ɪˌvæpɚˈeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_solution",
+      "headword": "solution",
+      "pos": "noun",
+      "definition": "liquid in which something is dissolved",
+      "example": "A weak salt [solution] is used to clean the wound.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "səˈluʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_residue",
+      "headword": "residue",
+      "pos": "noun",
+      "definition": "what remains after a process",
+      "example": "A sticky [residue] was left in the bottom of the flask.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈrɛzəˌdu",
+      "breakdown": null
+    },
+    {
+      "id": "wd_alkali",
+      "headword": "alkali",
+      "pos": "noun",
+      "definition": "substance that neutralizes acids",
+      "example": "Soap is made by mixing fat with an [alkali].",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈælkəˌlaɪ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_electron",
+      "headword": "electron",
+      "pos": "noun",
+      "definition": "tiny particle with a negative charge",
+      "example": "An [electron] moves around the nucleus of an atom.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪˈlɛktrɑn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_emulsion",
+      "headword": "emulsion",
+      "pos": "noun",
+      "definition": "mixture of liquids that do not normally blend",
+      "example": "Mayonnaise is an [emulsion] of oil and egg.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ɪˈmʌlʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_insoluble",
+      "headword": "insoluble",
+      "pos": "adj",
+      "definition": "not able to dissolve",
+      "example": "Sand is [insoluble] in water.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnˈsɑljəbəl",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "in",
+            "meaning": "not",
+            "elementId": "el_in_not"
+          },
+          {
+            "text": "solu",
+            "meaning": "dissolve",
+            "elementId": null
+          },
+          {
+            "text": "ble",
+            "meaning": "able to be",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_condensation",
+      "headword": "condensation",
+      "pos": "noun",
+      "definition": "change of a gas into a liquid",
+      "example": "[Condensation] formed on the cold glass.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌkɑndənˈseɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_valence",
+      "headword": "valence",
+      "pos": "noun",
+      "definition": "number of bonds an atom can form",
+      "example": "Carbon has a [valence] of four.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈveɪləns",
+      "breakdown": null
+    },
+    {
+      "id": "wd_halogen",
+      "headword": "halogen",
+      "pos": "noun",
+      "definition": "reactive element such as chlorine or fluorine",
+      "example": "Chlorine is a [halogen] used to clean pools.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhælədʒən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_isomer",
+      "headword": "isomer",
+      "pos": "noun",
+      "definition": "compound with the same atoms arranged differently",
+      "example": "Each [isomer] of the sugar has a slightly different shape.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈaɪsəmɚ",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "iso",
+            "meaning": "equal",
+            "elementId": null
+          },
+          {
+            "text": "mer",
+            "meaning": "part",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_sublimation",
+      "headword": "sublimation",
+      "pos": "noun",
+      "definition": "change of a solid directly into a gas",
+      "example": "Dry ice disappears by [sublimation].",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌsʌbləˈmeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_stoichiometry",
+      "headword": "stoichiometry",
+      "pos": "noun",
+      "definition": "calculation of amounts in chemical reactions",
+      "example": "[Stoichiometry] tells you how much product to expect.",
+      "etymology": null,
+      "domain": "chemistry",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌstɔɪkiˈɑmətri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_volcano",
+      "headword": "volcano",
+      "pos": "noun",
+      "definition": "mountain from which lava and gas erupt",
+      "example": "The [volcano] last erupted in 1980.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "vɑlˈkeɪnoʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_earthquake",
+      "headword": "earthquake",
+      "pos": "noun",
+      "definition": "sudden shaking of the ground",
+      "example": "The [earthquake] damaged hundreds of buildings.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɝθˌkweɪk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_erosion",
+      "headword": "erosion",
+      "pos": "noun",
+      "definition": "wearing away of land by water or wind",
+      "example": "Coastal [erosion] is threatening the village.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ɪˈroʊʒən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_glacier",
+      "headword": "glacier",
+      "pos": "noun",
+      "definition": "slow-moving river of ice",
+      "example": "The [glacier] has shrunk by a kilometer since 1950.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɡleɪʃɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_lava",
+      "headword": "lava",
+      "pos": "noun",
+      "definition": "hot liquid rock that flows from a volcano",
+      "example": "Glowing [lava] poured down the mountainside.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlɑvə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_boulder",
+      "headword": "boulder",
+      "pos": "noun",
+      "definition": "very large rock",
+      "example": "A [boulder] blocked the mountain road.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈboʊldɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_canyon",
+      "headword": "canyon",
+      "pos": "noun",
+      "definition": "deep valley with steep sides",
+      "example": "The river carved the [canyon] over millions of years.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkænjən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_landslide",
+      "headword": "landslide",
+      "pos": "noun",
+      "definition": "mass of earth sliding down a slope",
+      "example": "Heavy rain triggered a [landslide].",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlændˌslaɪd",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pebble",
+      "headword": "pebble",
+      "pos": "noun",
+      "definition": "small smooth stone",
+      "example": "He skipped a flat [pebble] across the lake.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɛbəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_quartz",
+      "headword": "quartz",
+      "pos": "noun",
+      "definition": "hard clear or white mineral",
+      "example": "[Quartz] is one of the most common minerals in sand.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "kwɔrts",
+      "breakdown": null
+    },
+    {
+      "id": "wd_weathering",
+      "headword": "weathering",
+      "pos": "noun",
+      "definition": "breaking down of rock by weather",
+      "example": "Frost [weathering] split the rock into pieces.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈwɛðɚɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_bedrock",
+      "headword": "bedrock",
+      "pos": "noun",
+      "definition": "solid rock under the soil",
+      "example": "The tower's foundations rest on [bedrock].",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbɛˌdrɑk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_stalactite",
+      "headword": "stalactite",
+      "pos": "noun",
+      "definition": "stone spike hanging from a cave roof",
+      "example": "Water dripped from the tip of the [stalactite].",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "stəˈlækˌtaɪt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_geothermal",
+      "headword": "geothermal",
+      "pos": "adj",
+      "definition": "relating to heat from inside the earth",
+      "example": "Iceland heats many homes with [geothermal] energy.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌdʒioʊˈθɝməl",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "geo",
+            "meaning": "earth",
+            "elementId": null
+          },
+          {
+            "text": "therm",
+            "meaning": "heat",
+            "elementId": "el_therm"
+          },
+          {
+            "text": "al",
+            "meaning": "relating to",
+            "elementId": "el_al"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_outcrop",
+      "headword": "outcrop",
+      "pos": "noun",
+      "definition": "rock that shows above the ground",
+      "example": "The climbers rested on a granite [outcrop].",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈaʊtˌkrɑp",
+      "breakdown": null
+    },
+    {
+      "id": "wd_schist",
+      "headword": "schist",
+      "pos": "noun",
+      "definition": "rock that splits into thin layers",
+      "example": "The cliff is made of shiny gray [schist].",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ʃɪst",
+      "breakdown": null
+    },
+    {
+      "id": "wd_moraine",
+      "headword": "moraine",
+      "pos": "noun",
+      "definition": "ridge of rocks left by a glacier",
+      "example": "A long [moraine] marks where the ice once ended.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "mɚˈeɪn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_lithosphere",
+      "headword": "lithosphere",
+      "pos": "noun",
+      "definition": "rigid outer layer of the earth",
+      "example": "The [lithosphere] is broken into tectonic plates.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlɪθəˌsfɪr",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "litho",
+            "meaning": "stone",
+            "elementId": null
+          },
+          {
+            "text": "sphere",
+            "meaning": "ball",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_subduction",
+      "headword": "subduction",
+      "pos": "noun",
+      "definition": "sinking of one plate beneath another",
+      "example": "[Subduction] along the coast causes deep earthquakes.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "səbˈdʌkʃən",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "sub",
+            "meaning": "under",
+            "elementId": "el_sub"
+          },
+          {
+            "text": "duct",
+            "meaning": "lead",
+            "elementId": null
+          },
+          {
+            "text": "ion",
+            "meaning": "act or state",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_alluvial",
+      "headword": "alluvial",
+      "pos": "adj",
+      "definition": "made of soil left by rivers",
+      "example": "The farm sits on rich [alluvial] soil.",
+      "etymology": null,
+      "domain": "geology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌæˈluviəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_galaxy",
+      "headword": "galaxy",
+      "pos": "noun",
+      "definition": "huge system of stars held together by gravity",
+      "example": "Our [galaxy] contains billions of stars.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɡæləksi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_orbit",
+      "headword": "orbit",
+      "pos": "noun",
+      "definition": "curved path of one object around another",
+      "example": "The station completes an [orbit] every ninety minutes.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɔrbət",
+      "breakdown": null
+    },
+    {
+      "id": "wd_comet",
+      "headword": "comet",
+      "pos": "noun",
+      "definition": "icy object with a glowing tail",
+      "example": "The [comet] was visible for several weeks.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɑmət",
+      "breakdown": null
+    },
+    {
+      "id": "wd_satellite",
+      "headword": "satellite",
+      "pos": "noun",
+      "definition": "object that circles a planet",
+      "example": "A weather [satellite] sends images back to Earth.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsætəˌlaɪt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_gravity",
+      "headword": "gravity",
+      "pos": "noun",
+      "definition": "force that pulls objects toward each other",
+      "example": "[Gravity] keeps the Moon in its path around Earth.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɡrævəti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_telescope",
+      "headword": "telescope",
+      "pos": "noun",
+      "definition": "instrument that makes distant objects look closer",
+      "example": "The new [telescope] can see the earliest galaxies.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtɛləˌskoʊp",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "tele",
+            "meaning": "far",
+            "elementId": "el_tele"
+          },
+          {
+            "text": "scope",
+            "meaning": "look at",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_astronaut",
+      "headword": "astronaut",
+      "pos": "noun",
+      "definition": "person trained to travel in space",
+      "example": "The [astronaut] spent six months on the space station.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈæstrəˌnɑt",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "astro",
+            "meaning": "star",
+            "elementId": null
+          },
+          {
+            "text": "naut",
+            "meaning": "sailor",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_equinox",
+      "headword": "equinox",
+      "pos": "noun",
+      "definition": "day when day and night are equal in length",
+      "example": "The spring [equinox] falls around March 20.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈikwəˌnɑks",
+      "breakdown": null
+    },
+    {
+      "id": "wd_solstice",
+      "headword": "solstice",
+      "pos": "noun",
+      "definition": "longest or shortest day of the year",
+      "example": "At the winter [solstice], the sun sets very early.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɔlstɪs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_lunar",
+      "headword": "lunar",
+      "pos": "adj",
+      "definition": "relating to the moon",
+      "example": "The [lunar] surface is covered in dust.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlunɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_celestial",
+      "headword": "celestial",
+      "pos": "adj",
+      "definition": "relating to the sky or outer space",
+      "example": "Ancient sailors navigated by [celestial] bodies.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "səˈlɛstʃəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_cosmos",
+      "headword": "cosmos",
+      "pos": "noun",
+      "definition": "the universe as an ordered whole",
+      "example": "Carl Sagan wrote about our place in the [cosmos].",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɑzmoʊs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_observatory",
+      "headword": "observatory",
+      "pos": "noun",
+      "definition": "building for watching the sky",
+      "example": "The [observatory] sits on a high, dry mountain.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "əbˈzɝvəˌtɔri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_light_year",
+      "headword": "light-year",
+      "pos": "noun",
+      "definition": "distance light travels in one year",
+      "example": "The nearest star is about four [light-year] units away.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "laɪt jɪr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_rover",
+      "headword": "rover",
+      "pos": "noun",
+      "definition": "vehicle that explores another planet's surface",
+      "example": "The [rover] drilled into rocks on Mars.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈroʊvɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_meteor",
+      "headword": "meteor",
+      "pos": "noun",
+      "definition": "streak of light from a space rock burning up",
+      "example": "A bright [meteor] flashed across the night sky.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmitiɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_aphelion",
+      "headword": "aphelion",
+      "pos": "noun",
+      "definition": "point in an orbit farthest from the sun",
+      "example": "Earth reaches [aphelion] in early July.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "æˈfiliən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_parallax",
+      "headword": "parallax",
+      "pos": "noun",
+      "definition": "apparent shift of an object seen from two places",
+      "example": "Astronomers use [parallax] to measure distances to nearby stars.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɛrəˌlæks",
+      "breakdown": null
+    },
+    {
+      "id": "wd_magnetosphere",
+      "headword": "magnetosphere",
+      "pos": "noun",
+      "definition": "region around a planet shaped by its magnetic field",
+      "example": "Earth's [magnetosphere] protects us from the solar wind.",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "mæɡˈnitəˌsfɪr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_apogee",
+      "headword": "apogee",
+      "pos": "noun",
+      "definition": "point in an orbit farthest from the earth",
+      "example": "The satellite is slowest at its [apogee].",
+      "etymology": null,
+      "domain": "space",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈæpəˌdʒi",
+      "breakdown": null
     }
   ]
 }

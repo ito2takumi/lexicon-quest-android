@@ -1,0 +1,107 @@
+# New words for the diagnostic pool, batch 1 (SPEC 5.3). Self-written.
+# Columns: domain <TAB> headword <TAB> pos <TAB> difficulty <TAB> definition <TAB> example <TAB> split (optional, CBX form; "x=meaning" sets the meaning)
+# --- anthropology (needs easy 7, medium 8, hard 5)
+anthropology	ritual	n	1	set of actions performed in a fixed way	The harvest [ritual] has been repeated for centuries.
+anthropology	tribe	n	1	group of families with shared customs and leaders	The [tribe] moved camp with the seasons.
+anthropology	ancestor	n	1	person from whom one is descended	Her [ancestor] arrived in the country three centuries ago.
+anthropology	nomad	n	1	member of a people who move from place to place	Each [nomad] family carried its tent on camels.
+anthropology	folklore	n	1	traditional stories and beliefs of a people	Trolls are common figures in Norwegian [folklore].
+anthropology	heritage	n	1	traditions passed down from earlier generations	The festival celebrates the town's cultural [heritage].
+anthropology	custom	n	1	usual way of behaving in a society	It is the [custom] to remove your shoes indoors.
+anthropology	monogamy	n	2	having only one partner at a time	[Monogamy] is the norm in most modern societies.	mono=one|gamy=marriage
+anthropology	shaman	n	2	person believed to contact the spirit world	The [shaman] was called to heal the sick child.
+anthropology	diaspora	n	2	people living far from their original homeland	The Irish [diaspora] is spread across the world.
+anthropology	indigenous	adj	2	native to a particular place	[Indigenous] groups have lived in the forest for thousands of years.
+anthropology	matrilineal	adj	2	relating to descent through the female line	In a [matrilineal] society, property passes from mother to daughter.
+anthropology	bipedal	adj	2	walking on two legs	Early humans became fully [bipedal] long before they made tools.	bi=two|ped=foot|al=relating to
+anthropology	dowry	n	2	property a bride's family gives at marriage	Her family paid a large [dowry] of cattle and cloth.
+anthropology	acculturation	n	2	taking on parts of another culture	[Acculturation] was fastest among the migrants' children.
+anthropology	exogamy	n	3	marriage outside one's own group	Strict [exogamy] required people to marry outside the clan.	exo=outside|gamy=marriage
+anthropology	potlatch	n	3	feast at which a host gives away goods	The chief held a [potlatch] to display his generosity.
+anthropology	animism	n	3	belief that natural things have spirits	[Animism] treats rivers and mountains as living beings.
+anthropology	moiety	n	3	one of two halves into which a society is divided	Each person belongs to one [moiety] by birth.
+anthropology	ethnocentrism	n	3	judging other cultures by one's own standards	Early travel writing is full of [ethnocentrism].
+# --- archaeology (needs easy 9, medium 8, hard 3)
+archaeology	tomb	n	1	stone room or grave for a dead person	Robbers had emptied the [tomb] long ago.
+archaeology	pottery	n	1	pots and dishes made from baked clay	Fragments of [pottery] were found in every trench.
+archaeology	mummy	n	1	body preserved by drying and wrapping	The [mummy] was wrapped in hundreds of meters of linen.
+archaeology	pyramid	n	1	large monument with a square base and sloping sides	The [pyramid] was built as a tomb for a king.
+archaeology	prehistoric	adj	1	from the time before written records	[Prehistoric] people painted these animals on the rock.	pre=before|histor=history|ic=relating to
+archaeology	antiquity	n	1	the distant past, especially before the Middle Ages	The statue dates from classical [antiquity].
+archaeology	burial	n	1	act of placing a body in a grave	The [burial] included weapons and jewelry.
+archaeology	carving	n	1	shape or design cut into a hard material	A [carving] of a deer decorates the bone handle.
+archaeology	treasure	n	1	collection of valuable objects such as gold and jewels	Divers found [treasure] in the wreck of the old ship.
+archaeology	mosaic	n	2	picture made from small pieces of stone or glass	A Roman [mosaic] covered the floor of the villa.
+archaeology	neolithic	adj	2	relating to the later Stone Age, when farming began	[Neolithic] villagers grew wheat and kept goats.	neo=new|lith=stone|ic=relating to
+archaeology	flint	n	2	hard gray stone used for early tools	The hunters chipped [flint] into sharp arrowheads.
+archaeology	trowel	n	2	small hand tool for scraping soil	She used a [trowel] to clear the soil around the bone.
+archaeology	citadel	n	2	fortress on high ground protecting a city	The [citadel] overlooks the ruined town.
+archaeology	quarry	n	2	place where stone is dug out	The temple stones came from a [quarry] nearby.
+archaeology	rampart	n	2	wide wall of earth or stone for defense	Grass now covers the old [rampart] of the hill fort.
+archaeology	catacomb	n	2	underground passage with graves	Early Christians were buried in the [catacomb] under the city.
+archaeology	dendrochronology	n	3	dating wood by counting tree rings	[Dendrochronology] dated the beam to the year 1102.	dendro=tree|chron=time|ology=study of
+archaeology	petroglyph	n	3	image carved into rock	The [petroglyph] shows a hunter with a bow.
+archaeology	ossuary	n	3	container or room for bones of the dead	The monks stored the bones in an [ossuary].
+# --- chemistry (needs easy 10, medium 5, hard 5)
+chemistry	acid	n	1	sour substance that can burn or dissolve things	Lemon juice contains a weak [acid].
+chemistry	catalyst	n	1	substance that speeds up a reaction without being used up	Platinum acts as a [catalyst] in car exhausts.
+chemistry	element	n	1	substance made of only one kind of atom	Oxygen is the most common [element] in the Earth's crust.
+chemistry	atom	n	1	smallest unit of a chemical element	A water molecule contains one oxygen [atom].
+chemistry	crystal	n	1	solid with a regular repeating structure	Salt forms a cube-shaped [crystal].
+chemistry	mixture	n	1	substances combined but not chemically joined	Air is a [mixture] of several gases.
+chemistry	reaction	n	1	process in which substances change into new ones	The [reaction] gave off a lot of heat.
+chemistry	evaporation	n	1	change of a liquid into a gas	[Evaporation] leaves salt behind in the pans.
+chemistry	solution	n	1	liquid in which something is dissolved	A weak salt [solution] is used to clean the wound.
+chemistry	residue	n	1	what remains after a process	A sticky [residue] was left in the bottom of the flask.
+chemistry	alkali	n	2	substance that neutralizes acids	Soap is made by mixing fat with an [alkali].
+chemistry	electron	n	2	tiny particle with a negative charge	An [electron] moves around the nucleus of an atom.
+chemistry	emulsion	n	2	mixture of liquids that do not normally blend	Mayonnaise is an [emulsion] of oil and egg.
+chemistry	insoluble	adj	2	not able to dissolve	Sand is [insoluble] in water.	in=not|solu=dissolve|ble=able to be
+chemistry	condensation	n	2	change of a gas into a liquid	[Condensation] formed on the cold glass.
+chemistry	valence	n	3	number of bonds an atom can form	Carbon has a [valence] of four.
+chemistry	halogen	n	3	reactive element such as chlorine or fluorine	Chlorine is a [halogen] used to clean pools.
+chemistry	isomer	n	3	compound with the same atoms arranged differently	Each [isomer] of the sugar has a slightly different shape.	iso=equal|mer=part
+chemistry	sublimation	n	3	change of a solid directly into a gas	Dry ice disappears by [sublimation].
+chemistry	stoichiometry	n	3	calculation of amounts in chemical reactions	[Stoichiometry] tells you how much product to expect.
+# --- geology (needs easy 9, medium 6, hard 5)
+geology	volcano	n	1	mountain from which lava and gas erupt	The [volcano] last erupted in 1980.
+geology	earthquake	n	1	sudden shaking of the ground	The [earthquake] damaged hundreds of buildings.
+geology	erosion	n	1	wearing away of land by water or wind	Coastal [erosion] is threatening the village.
+geology	glacier	n	1	slow-moving river of ice	The [glacier] has shrunk by a kilometer since 1950.
+geology	lava	n	1	hot liquid rock that flows from a volcano	Glowing [lava] poured down the mountainside.
+geology	boulder	n	1	very large rock	A [boulder] blocked the mountain road.
+geology	canyon	n	1	deep valley with steep sides	The river carved the [canyon] over millions of years.
+geology	landslide	n	1	mass of earth sliding down a slope	Heavy rain triggered a [landslide].
+geology	pebble	n	1	small smooth stone	He skipped a flat [pebble] across the lake.
+geology	quartz	n	2	hard clear or white mineral	[Quartz] is one of the most common minerals in sand.
+geology	weathering	n	2	breaking down of rock by weather	Frost [weathering] split the rock into pieces.
+geology	bedrock	n	2	solid rock under the soil	The tower's foundations rest on [bedrock].
+geology	stalactite	n	2	stone spike hanging from a cave roof	Water dripped from the tip of the [stalactite].
+geology	geothermal	adj	2	relating to heat from inside the earth	Iceland heats many homes with [geothermal] energy.	geo=earth|therm=heat|al=relating to
+geology	outcrop	n	2	rock that shows above the ground	The climbers rested on a granite [outcrop].
+geology	schist	n	3	rock that splits into thin layers	The cliff is made of shiny gray [schist].
+geology	moraine	n	3	ridge of rocks left by a glacier	A long [moraine] marks where the ice once ended.
+geology	lithosphere	n	3	rigid outer layer of the earth	The [lithosphere] is broken into tectonic plates.	litho=stone|sphere=ball
+geology	subduction	n	3	sinking of one plate beneath another	[Subduction] along the coast causes deep earthquakes.	sub=under|duct=lead|ion=act or state
+geology	alluvial	adj	3	made of soil left by rivers	The farm sits on rich [alluvial] soil.
+# --- space (needs easy 7, medium 9, hard 4)
+space	galaxy	n	1	huge system of stars held together by gravity	Our [galaxy] contains billions of stars.
+space	orbit	n	1	curved path of one object around another	The station completes an [orbit] every ninety minutes.
+space	comet	n	1	icy object with a glowing tail	The [comet] was visible for several weeks.
+space	satellite	n	1	object that circles a planet	A weather [satellite] sends images back to Earth.
+space	gravity	n	1	force that pulls objects toward each other	[Gravity] keeps the Moon in its path around Earth.
+space	telescope	n	1	instrument that makes distant objects look closer	The new [telescope] can see the earliest galaxies.	tele=far|scope=look at
+space	astronaut	n	1	person trained to travel in space	The [astronaut] spent six months on the space station.	astro=star|naut=sailor
+space	equinox	n	2	day when day and night are equal in length	The spring [equinox] falls around March 20.
+space	solstice	n	2	longest or shortest day of the year	At the winter [solstice], the sun sets very early.
+space	lunar	adj	2	relating to the moon	The [lunar] surface is covered in dust.
+space	celestial	adj	2	relating to the sky or outer space	Ancient sailors navigated by [celestial] bodies.
+space	cosmos	n	2	the universe as an ordered whole	Carl Sagan wrote about our place in the [cosmos].
+space	observatory	n	2	building for watching the sky	The [observatory] sits on a high, dry mountain.
+space	light-year	n	2	distance light travels in one year	The nearest star is about four [light-year] units away.
+space	rover	n	2	vehicle that explores another planet's surface	The [rover] drilled into rocks on Mars.
+space	meteor	n	2	streak of light from a space rock burning up	A bright [meteor] flashed across the night sky.
+space	aphelion	n	3	point in an orbit farthest from the sun	Earth reaches [aphelion] in early July.
+space	parallax	n	3	apparent shift of an object seen from two places	Astronomers use [parallax] to measure distances to nearby stars.
+space	magnetosphere	n	3	region around a planet shaped by its magnetic field	Earth's [magnetosphere] protects us from the solar wind.
+space	apogee	n	3	point in an orbit farthest from the earth	The satellite is slowest at its [apogee].
