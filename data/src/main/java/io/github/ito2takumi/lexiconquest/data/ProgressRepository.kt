@@ -11,6 +11,7 @@ import io.github.ito2takumi.lexiconquest.core.srs.ReviewState
 import io.github.ito2takumi.lexiconquest.core.srs.SpacedRepetition
 import io.github.ito2takumi.lexiconquest.data.db.AppDatabase
 import io.github.ito2takumi.lexiconquest.data.db.LevelCheckpointEntity
+import io.github.ito2takumi.lexiconquest.data.db.PackLessonProgressEntity
 import io.github.ito2takumi.lexiconquest.data.db.ReviewItemEntity
 import io.github.ito2takumi.lexiconquest.data.db.UnitProgressEntity
 import io.github.ito2takumi.lexiconquest.data.db.UserStatsEntity
@@ -74,10 +75,16 @@ class ProgressRepository(private val db: AppDatabase, private val today: Today =
     }
 
     /**
-     * Lesson completed: streak, XP, unit progress or checkpoint pass (SPEC 6.2, 6.5).
-     * [unitId] only for UNIT, [level] only for CHECKPOINT.
+     * Lesson completed: streak, XP, plus unit progress / checkpoint pass / pack lesson completion (SPEC 6.2, 6.3, 6.5).
+     * [unitId] for unit lessons, [level] for checkpoints, [packLesson] (pack ID and lesson index) for pack lessons.
      */
-    suspend fun completeLesson(mode: LessonMode, heartsLeft: Int, unitId: String?, level: Int?): LessonReward {
+    suspend fun completeLesson(
+        mode: LessonMode,
+        heartsLeft: Int,
+        unitId: String? = null,
+        level: Int? = null,
+        packLesson: Pair<String, Int>? = null,
+    ): LessonReward {
         val day = today.day()
         return db.withTransaction {
             val stats = dao.getStats() ?: UserStatsEntity()
@@ -85,9 +92,14 @@ class ProgressRepository(private val db: AppDatabase, private val today: Today =
             val gain = if (mode == LessonMode.CHECKPOINT) Xp.CHECKPOINT else Xp.lesson(heartsLeft)
             dao.upsertStats(stats.withStreak(streak).copy(xp = stats.xp + gain))
             when (mode) {
-                LessonMode.LESSON -> if (unitId != null) {
-                    val cur = dao.getUnitProgress(unitId)?.completions ?: 0
-                    dao.upsertUnitProgress(UnitProgressEntity(unitId, Progression.nextCompletions(cur)))
+                LessonMode.LESSON -> {
+                    if (unitId != null) {
+                        val cur = dao.getUnitProgress(unitId)?.completions ?: 0
+                        dao.upsertUnitProgress(UnitProgressEntity(unitId, Progression.nextCompletions(cur)))
+                    }
+                    if (packLesson != null) {
+                        db.vocabDao().upsertPackLesson(PackLessonProgressEntity(packLesson.first, packLesson.second, true))
+                    }
                 }
                 LessonMode.CHECKPOINT -> if (level != null) {
                     dao.upsertCheckpoints(Progression.levelsPassedBy(level).map { LevelCheckpointEntity(it, true) })
