@@ -150,7 +150,7 @@ azure.speech.region=<リージョン。例: japaneast>
 ### 5.1 ID規則
 | 対象 | 形式 | 例 |
 |---|---|---|
-| 要素(接頭辞・語根・接尾辞) | `el_<ascii小文字>` | `el_anti`, `el_ology` |
+| 要素(接頭辞・語根・接尾辞) | `el_<ascii小文字>`(同じ表記で意味が違う要素は `el_<表記>_<意味の短い英語>`) | `el_anti`, `el_ology`, `el_in_not`, `el_in_into` |
 | 単元 | `un_<level>_<kind>_<番号>` | `un_2_root_01` |
 | 語彙 | `wd_<ascii小文字>`(同綴りの別語義は `wd_<語>_2`) | `wd_ductile` |
 | ユーザー追加語(データにない語) | `uw_<ascii小文字>`(空白・記号は `_`。衝突したら `_2`, `_3`…) | `uw_zephyrine` |
@@ -175,7 +175,15 @@ azure.speech.region=<リージョン。例: japaneast>
 ```
 - `origin` はタグとして持ち、単元名にはしない。
 - 同じ要素は全体で1項目にする(例: `anti-`、`trans-`、`sub-`、`fore-`、`-ology` はそれぞれ1つ)。複数の起源や意味は `meaning` に集約するか、`notes` に書く。
-- 増量はしない。現在の要素(約230)の重複整理が目的。例語は現状の2語を維持する。
+- 重複の判定は、ハイフンの位置を含めた表記で行う(接頭辞 `ant-` と接尾辞 `-ant` は別物)。重複の一覧は `python tools/extract_legacy.py duplicates` で出す。
+- まとめ方:
+  - 表記は両方を合わせる(例: `anti-` + `anti-/ant-` → `anti-/ant-`)。
+  - 意味は両方を `; ` で合わせ、同じ語句は1回にする。低いレベル側の意味を先に置く(例: `fore-` → `ahead of time; before`)。
+  - レベルは、先に出てくる低いほうにする。
+  - 起源タグも合わせる(例: `fore-` に `oe` を付ける)。
+  - 例語はすべて残す。
+- 表記が同じでも意味が違うものは、別の要素にする(`in-/im-`「not」と `in-/im-/en-`「in; into」→ `el_in_not` と `el_in_into`)。
+- 増量はしない。現在の要素(226)の重複整理が目的。例語は削らず、現状のもの(2〜3語、まとめた要素ではそれ以上)を維持する。
 - 単元は6レベル(Beginner / Intermediate / Bridge(Upper-Intermediate) / Advanced / Expert / Virtuoso)に再配置する。ラテン語根は I/II/III などの区分をやめ、頻度順にレベル分けする。
 
 ### 5.3 Vocabulary Lab(`vocab_words.json`、`vocab_packs.json`、`diagnostic.json`)
@@ -326,6 +334,11 @@ azure.speech.region=<リージョン。例: japaneast>
 ---
 
 ## 7. 発音モジュール(`:pronunciation`、独立)
+
+### 7.0 目標の水準
+- 音素単位の採点と弱点練習の細かさを、BoldVoice と同程度にする。
+- 抑揚・強勢(プロソディ)の評価は対象外(7.2。追加課金のため)。
+- BoldVoice の教材・文面・画面は写さない(目標とする水準の目安としてだけ使う)。
 
 ### 7.1 独立性
 - 他の機能のデータ・画面・DBを共有しない。XP・連続日数・復習とも連携しない。

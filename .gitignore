@@ -6,3 +6,4 @@ build/
 *.keystore
 captures/
 private/
+__pycache__/

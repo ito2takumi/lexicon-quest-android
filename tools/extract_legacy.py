@@ -3,6 +3,9 @@
 Usage:
     python tools/extract_legacy.py elements            # print elements as JSON
     python tools/extract_legacy.py duplicates          # print the duplicate-element report
+    python tools/extract_legacy.py merged              # print elements merged per SPEC 5.2 (with IDs and legacy keys)
+
+Tests: python -m unittest discover -s tools
 
 Uses only the standard library. legacy/index.html is only read, never modified.
 """
@@ -113,6 +116,74 @@ def classify(group: list[dict]) -> str:
     return "C: 表記が一部だけ重なる"
 
 
+# Elements with the same spelling but different meanings get IDs by meaning (SPEC 5.1, 5.2).
+# Key: (legacy unit number, legacy form string)
+ID_OVERRIDES = {
+    (10, "in-/im-"): "el_in_not",
+    (18, "in-/im-/en-"): "el_in_into",
+}
+ORIGIN_BY_TITLE = (("Latin", "latin"), ("Greek", "greek"), ("Old English", "oe"))
+KIND_LETTER = {"prefix": "p", "root": "r", "suffix": "s"}
+
+
+def _origin(unit_title: str) -> str | None:
+    for word, tag in ORIGIN_BY_TITLE:
+        if word in unit_title:
+            return tag
+    return None  # The unit title does not say (Everyday etc.); decided later
+
+
+def _uniq(seq):
+    seen, out = set(), []
+    for x in seq:
+        if x not in seen:
+            seen.add(x)
+            out.append(x)
+    return out
+
+
+def _base_id(form: str) -> str:
+    s = re.sub(r"[^a-z]", "", form.split("/")[0].lower())
+    if not s:
+        raise ValueError(f"cannot make an ID from: {form!r}")
+    return "el_" + s
+
+
+def merge_elements(rows: list[dict]) -> list[dict]:
+    """Merge duplicates into one element each (SPEC 5.2). Raises if IDs collide."""
+    overridden = {i for i, r in enumerate(rows) if (r["unit"], r["form"]) in ID_OVERRIDES}
+    rest = [r for i, r in enumerate(rows) if i not in overridden]
+    groups = [[r] for i, r in enumerate(rows) if i in overridden]
+    dup = duplicate_groups(rest)
+    in_dup = {id(r) for g in dup for r in g}
+    groups += dup + [[r] for r in rest if id(r) not in in_dup]
+
+    merged = []
+    for g in groups:
+        g = sorted(g, key=lambda r: (r["level"], r["unit"]))
+        forms = _uniq(f for r in g for f in r["forms"])
+        meanings = _uniq(m.strip() for r in g for m in r["meaning"].split(";") if m.strip())
+        el_id = ID_OVERRIDES.get((g[0]["unit"], g[0]["form"])) or _base_id(forms[0])
+        shapes = {shape(f) for f in forms}
+        merged.append({
+            "id": el_id,
+            "forms": forms,
+            "meaning": "; ".join(meanings),
+            "kind": KIND_LETTER[shapes.pop()] if len(shapes) == 1 else "?",
+            "origins": sorted({o for r in g if (o := _origin(r["unitTitle"]))}),
+            "level": g[0]["level"],
+            "examples": [e for r in g for e in r["examples"]],
+            "legacyKeys": [f"e:{r['unit']}:{r['form']}" for r in g],
+        })
+    ids = defaultdict(list)
+    for m in merged:
+        ids[m["id"]].append(m["legacyKeys"])
+    clash = {k: v for k, v in ids.items() if len(v) > 1}
+    if clash:
+        raise ValueError(f"ID collision: {clash}")
+    return sorted(merged, key=lambda m: (m["level"], m["legacyKeys"][0]))
+
+
 def report(rows: list[dict]) -> str:
     groups = duplicate_groups(rows)
     groups.sort(key=lambda g: (classify(g), _norm(g[0]["forms"][0])))
@@ -132,13 +203,15 @@ def report(rows: list[dict]) -> str:
 
 
 def main(argv: list[str]) -> int:
-    if len(argv) != 2 or argv[1] not in ("elements", "duplicates"):
+    if len(argv) != 2 or argv[1] not in ("elements", "duplicates", "merged"):
         print(__doc__)
         return 2
     rows = element_rows(load_units(LEGACY.read_text(encoding="utf-8")))
     sys.stdout.reconfigure(encoding="utf-8")
     if argv[1] == "elements":
         print(json.dumps(rows, ensure_ascii=False, indent=2))
+    elif argv[1] == "merged":
+        print(json.dumps(merge_elements(rows), ensure_ascii=False, indent=2))
     else:
         print(report(rows))
     return 0
