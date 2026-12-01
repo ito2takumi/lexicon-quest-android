@@ -12548,7 +12548,7 @@
       "domain": "space",
       "difficulty": 2,
       "inDiagnosticPool": true,
-      "ipa": "laɪt jɪr",
+      "ipa": "ˈlaɪtˌjɪr",
       "breakdown": null
     },
     {
@@ -15618,6 +15618,1512 @@
       "difficulty": 3,
       "inDiagnosticPool": true,
       "ipa": "tɔrt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_logic",
+      "headword": "logic",
+      "pos": "noun",
+      "definition": "study of correct reasoning",
+      "example": "The puzzle can be solved with simple [logic].",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlɑdʒɪk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_morality",
+      "headword": "morality",
+      "pos": "noun",
+      "definition": "principles of right and wrong behavior",
+      "example": "The novel questions conventional [morality].",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "mɚˈæləti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_reasoning",
+      "headword": "reasoning",
+      "pos": "noun",
+      "definition": "process of thinking to reach a conclusion",
+      "example": "Her [reasoning] was clear and convincing.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈrizənɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_belief",
+      "headword": "belief",
+      "pos": "noun",
+      "definition": "something accepted as true",
+      "example": "It is a common [belief] that the soul survives death.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "bɪˈlif",
+      "breakdown": null
+    },
+    {
+      "id": "wd_argument",
+      "headword": "argument",
+      "pos": "noun",
+      "definition": "reasons given to support a view",
+      "example": "The [argument] depends on a single example.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɑrɡjəmənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_wisdom",
+      "headword": "wisdom",
+      "pos": "noun",
+      "definition": "good judgment based on knowledge and experience",
+      "example": "Socrates claimed that [wisdom] begins in knowing you know nothing.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈwɪzdəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_virtue",
+      "headword": "virtue",
+      "pos": "noun",
+      "definition": "morally good quality",
+      "example": "Honesty is a [virtue] valued in every culture.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈvɝtʃu",
+      "breakdown": null
+    },
+    {
+      "id": "wd_justice",
+      "headword": "justice",
+      "pos": "noun",
+      "definition": "fairness in the way people are treated",
+      "example": "Plato asked what [justice] really means.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈdʒʌstəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_existence",
+      "headword": "existence",
+      "pos": "noun",
+      "definition": "state of being real",
+      "example": "Philosophers have long debated the [existence] of free will.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ɛɡˈzɪstəns",
+      "breakdown": null
+    },
+    {
+      "id": "wd_determinism",
+      "headword": "determinism",
+      "pos": "noun",
+      "definition": "view that all events are caused by earlier events",
+      "example": "[Determinism] seems to leave no room for free choice.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "dɪˈtɝməˌnɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_relativism",
+      "headword": "relativism",
+      "pos": "noun",
+      "definition": "view that truth depends on culture or viewpoint",
+      "example": "Moral [relativism] denies that any values are universal.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈrɛlətɪˌvɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_skepticism",
+      "headword": "skepticism",
+      "pos": "noun",
+      "definition": "attitude of doubting claims to knowledge",
+      "example": "Her [skepticism] made her ask for evidence.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈskɛptɪˌsɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_rationalism",
+      "headword": "rationalism",
+      "pos": "noun",
+      "definition": "view that reason is the main source of knowledge",
+      "example": "[Rationalism] trusts the mind more than the senses.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈræʃənəˌlɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_stoicism",
+      "headword": "stoicism",
+      "pos": "noun",
+      "definition": "philosophy of calmly accepting what cannot be changed",
+      "example": "He faced his illness with quiet [stoicism].",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈstoʊəˌsɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_hypothesis",
+      "headword": "hypothesis",
+      "pos": "noun",
+      "definition": "idea proposed to explain something",
+      "example": "The [hypothesis] was tested in three experiments.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "haɪˈpɑθəsəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_dilemma",
+      "headword": "dilemma",
+      "pos": "noun",
+      "definition": "situation with two difficult choices",
+      "example": "Doctors face a moral [dilemma] when organs are scarce.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "dɪˈlɛmə",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "di",
+            "meaning": "two",
+            "elementId": "el_dif"
+          },
+          {
+            "text": "lemma",
+            "meaning": "premise",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_epistemology",
+      "headword": "epistemology",
+      "pos": "noun",
+      "definition": "study of the nature of knowledge",
+      "example": "[Epistemology] asks how we can know anything at all.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ɛˌpɪstəˈmɑləˌdʒi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_ontology",
+      "headword": "ontology",
+      "pos": "noun",
+      "definition": "study of what exists",
+      "example": "Questions about numbers are part of [ontology].",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ɑnˈtɑlədʒi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "onto",
+            "meaning": "being",
+            "elementId": null
+          },
+          {
+            "text": "logy",
+            "meaning": "study of",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_teleology",
+      "headword": "teleology",
+      "pos": "noun",
+      "definition": "explaining things by their purpose",
+      "example": "Aristotle's [teleology] said acorns exist to become oaks.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtiliˌɔləˌdʒi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "tele",
+            "meaning": "end",
+            "elementId": "el_tele"
+          },
+          {
+            "text": "ology",
+            "meaning": "study of",
+            "elementId": "el_ology"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_solipsism",
+      "headword": "solipsism",
+      "pos": "noun",
+      "definition": "view that only one's own mind is sure to exist",
+      "example": "[Solipsism] is hard to disprove but hard to live by.",
+      "etymology": null,
+      "domain": "philosophy",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɑlɪpˌsɪzəm",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "sol",
+            "meaning": "alone",
+            "elementId": null
+          },
+          {
+            "text": "ips",
+            "meaning": "self",
+            "elementId": null
+          },
+          {
+            "text": "ism",
+            "meaning": "belief",
+            "elementId": "el_ism"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_fraction",
+      "headword": "fraction",
+      "pos": "noun",
+      "definition": "part of a whole number, such as one half",
+      "example": "Three quarters is a [fraction].",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈfrækʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_percentage",
+      "headword": "percentage",
+      "pos": "noun",
+      "definition": "amount expressed as a part of 100",
+      "example": "A large [percentage] of students passed the exam.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "pɚˈsɛntədʒ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_equation",
+      "headword": "equation",
+      "pos": "noun",
+      "definition": "statement that two expressions are equal",
+      "example": "Solve the [equation] to find x.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ɪˈkweɪʒən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_average",
+      "headword": "average",
+      "pos": "noun",
+      "definition": "sum divided by the number of values",
+      "example": "The [average] of 2, 4 and 6 is 4.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈævɚɪdʒ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_probability",
+      "headword": "probability",
+      "pos": "noun",
+      "definition": "how likely something is to happen",
+      "example": "The [probability] of rolling a six is one in six.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌprɑbəˈbɪləˌti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_diameter",
+      "headword": "diameter",
+      "pos": "noun",
+      "definition": "straight line through the center of a circle",
+      "example": "The pipe has a [diameter] of ten centimeters.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "daɪˈæmətɚ",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "dia",
+            "meaning": "across",
+            "elementId": "el_dia"
+          },
+          {
+            "text": "meter",
+            "meaning": "measure",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_perimeter",
+      "headword": "perimeter",
+      "pos": "noun",
+      "definition": "distance around the edge of a shape",
+      "example": "Measure the [perimeter] of the garden to buy fencing.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "pɚˈɪmətɚ",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "peri",
+            "meaning": "around",
+            "elementId": "el_peri"
+          },
+          {
+            "text": "meter",
+            "meaning": "measure",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_symmetry",
+      "headword": "symmetry",
+      "pos": "noun",
+      "definition": "balance of two matching halves",
+      "example": "A butterfly's wings show perfect [symmetry].",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɪmətri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_prime_number",
+      "headword": "prime number",
+      "pos": "noun",
+      "definition": "number divisible only by itself and one",
+      "example": "Seven is a [prime number].",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "praɪm ˈnʌmbɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_exponent",
+      "headword": "exponent",
+      "pos": "noun",
+      "definition": "small number showing how many times to multiply",
+      "example": "In 2³, the [exponent] is 3.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɛkˌspoʊnənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_polygon",
+      "headword": "polygon",
+      "pos": "noun",
+      "definition": "flat shape with straight sides",
+      "example": "A hexagon is a [polygon] with six sides.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɑlɪˌɡɑn",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "poly",
+            "meaning": "many",
+            "elementId": "el_poly"
+          },
+          {
+            "text": "gon",
+            "meaning": "angle",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_parabola",
+      "headword": "parabola",
+      "pos": "noun",
+      "definition": "U-shaped curve",
+      "example": "A thrown ball follows a [parabola].",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "pɚˈæbələ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_quotient",
+      "headword": "quotient",
+      "pos": "noun",
+      "definition": "result of dividing one number by another",
+      "example": "The [quotient] of 20 and 4 is 5.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkwoʊʃənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_standard_deviation",
+      "headword": "standard deviation",
+      "pos": "noun",
+      "definition": "measure of how far values are from the mean",
+      "example": "A small [standard deviation] means the data are close together.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈstændɚd ˌdiviˈeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_integral",
+      "headword": "integral",
+      "pos": "noun",
+      "definition": "value found by adding up infinitely small parts",
+      "example": "The [integral] gives the area under the curve.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɪntəɡrəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_eigenvalue",
+      "headword": "eigenvalue",
+      "pos": "noun",
+      "definition": "number by which a matrix stretches a special vector",
+      "example": "Each [eigenvalue] of the matrix is real.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈaɪɡənˌvælju",
+      "breakdown": null
+    },
+    {
+      "id": "wd_topology",
+      "headword": "topology",
+      "pos": "noun",
+      "definition": "study of shapes that keep properties when stretched",
+      "example": "In [topology], a mug and a donut are the same shape.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "təˈpɔlədʒi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "topo",
+            "meaning": "place",
+            "elementId": null
+          },
+          {
+            "text": "logy",
+            "meaning": "study of",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_factorial",
+      "headword": "factorial",
+      "pos": "noun",
+      "definition": "product of all whole numbers up to a given number",
+      "example": "The [factorial] of 4 is 24.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "fækˈtɔriəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_polynomial",
+      "headword": "polynomial",
+      "pos": "noun",
+      "definition": "expression with several terms and powers",
+      "example": "x² + 3x + 2 is a [polynomial].",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌpɑˌliˈnoʊmiəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_regression",
+      "headword": "regression",
+      "pos": "noun",
+      "definition": "method of fitting a line to data",
+      "example": "A [regression] showed that sales rose with temperature.",
+      "etymology": null,
+      "domain": "mathematics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "rəˈɡrɛʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_software",
+      "headword": "software",
+      "pos": "noun",
+      "definition": "programs that run on a computer",
+      "example": "The [software] needs an update.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɔfˌtwɛr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_hardware",
+      "headword": "hardware",
+      "pos": "noun",
+      "definition": "physical parts of a computer",
+      "example": "The [hardware] is old but still works.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhɑrˌdwɛr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_password",
+      "headword": "password",
+      "pos": "noun",
+      "definition": "secret word used to log in",
+      "example": "Never share your [password] with anyone.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpæˌswɝd",
+      "breakdown": null
+    },
+    {
+      "id": "wd_browser",
+      "headword": "browser",
+      "pos": "noun",
+      "definition": "program for viewing websites",
+      "example": "Open the link in your web [browser].",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbraʊzɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_network",
+      "headword": "network",
+      "pos": "noun",
+      "definition": "connected group of computers",
+      "example": "The office [network] went down this morning.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈnɛˌtwɝk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_algorithm",
+      "headword": "algorithm",
+      "pos": "noun",
+      "definition": "step-by-step set of rules for solving a problem",
+      "example": "A search [algorithm] ranks the results.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈælɡɚˌɪðəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_bandwidth",
+      "headword": "bandwidth",
+      "pos": "noun",
+      "definition": "amount of data that can be sent at once",
+      "example": "Video calls need a lot of [bandwidth].",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbændwɪdθ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_server",
+      "headword": "server",
+      "pos": "noun",
+      "definition": "computer that provides services to others",
+      "example": "The website's [server] crashed under heavy traffic.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɝvɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_cloud_computing",
+      "headword": "cloud computing",
+      "pos": "noun",
+      "definition": "using remote servers over the internet",
+      "example": "[Cloud computing] lets small firms avoid buying servers.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "klaʊd kəmˈpjutɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_interface",
+      "headword": "interface",
+      "pos": "noun",
+      "definition": "way a user interacts with a program",
+      "example": "The app has a simple, clean [interface].",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɪntɚˌfeɪs",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "inter",
+            "meaning": "between",
+            "elementId": "el_inter"
+          },
+          {
+            "text": "face",
+            "meaning": "face",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_debug",
+      "headword": "debug",
+      "pos": "verb",
+      "definition": "find and fix errors in a program",
+      "example": "It took her an hour to [debug] the code.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "diˈbʌɡ",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "de",
+            "meaning": "remove",
+            "elementId": "el_de"
+          },
+          {
+            "text": "bug",
+            "meaning": "bug",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_router",
+      "headword": "router",
+      "pos": "noun",
+      "definition": "device that directs internet traffic",
+      "example": "Restart the [router] if the Wi-Fi stops working.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈrutɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_compiler",
+      "headword": "compiler",
+      "pos": "noun",
+      "definition": "program that turns code into machine instructions",
+      "example": "The [compiler] found three errors in the code.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "kəmˈpaɪlɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_latency",
+      "headword": "latency",
+      "pos": "noun",
+      "definition": "delay before data starts to arrive",
+      "example": "Low [latency] is vital for online games.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈleɪtənsi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_recursion",
+      "headword": "recursion",
+      "pos": "noun",
+      "definition": "function that calls itself",
+      "example": "[Recursion] makes the sorting code short and elegant.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "rɪˈkɝʒən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_checksum",
+      "headword": "checksum",
+      "pos": "noun",
+      "definition": "value used to check that data is unchanged",
+      "example": "The [checksum] showed that the file was damaged.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtʃɛkˌsʌm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_kernel",
+      "headword": "kernel",
+      "pos": "noun",
+      "definition": "core part of an operating system",
+      "example": "The [kernel] manages memory and hardware.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɝnəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_middleware",
+      "headword": "middleware",
+      "pos": "noun",
+      "definition": "software that connects other programs",
+      "example": "The [middleware] passes messages between the two systems.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmɪdəlˌwɛr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_virtualization",
+      "headword": "virtualization",
+      "pos": "noun",
+      "definition": "running several virtual computers on one machine",
+      "example": "[Virtualization] lets one server act like ten.",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌvɝtʃuələˈzeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_hash_function",
+      "headword": "hash function",
+      "pos": "noun",
+      "definition": "function that turns data into a fixed-length code",
+      "example": "Passwords are stored using a [hash function].",
+      "etymology": null,
+      "domain": "computing",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "hæʃ ˈfʌŋkʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_lever",
+      "headword": "lever",
+      "pos": "noun",
+      "definition": "bar that turns on a point to lift weight",
+      "example": "A crowbar is a simple [lever].",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlɛvɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pulley",
+      "headword": "pulley",
+      "pos": "noun",
+      "definition": "wheel with a rope used to lift loads",
+      "example": "The builders raised the beam with a [pulley].",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpʊli",
+      "breakdown": null
+    },
+    {
+      "id": "wd_gear",
+      "headword": "gear",
+      "pos": "noun",
+      "definition": "toothed wheel that turns another",
+      "example": "The bike slipped into a lower [gear].",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ɡɪr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_engine",
+      "headword": "engine",
+      "pos": "noun",
+      "definition": "machine that turns fuel into motion",
+      "example": "The [engine] would not start in the cold.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɛndʒən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_bolt",
+      "headword": "bolt",
+      "pos": "noun",
+      "definition": "metal pin with a thread, used with a nut",
+      "example": "Tighten each [bolt] by hand first.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "boʊlt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_prototype",
+      "headword": "prototype",
+      "pos": "noun",
+      "definition": "first model of a new design",
+      "example": "The [prototype] crashed on its first test flight.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈproʊtəˌtaɪp",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "proto",
+            "meaning": "first",
+            "elementId": null
+          },
+          {
+            "text": "type",
+            "meaning": "model",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_circuit",
+      "headword": "circuit",
+      "pos": "noun",
+      "definition": "path through which electricity flows",
+      "example": "A broken wire stopped the [circuit] from working.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɝkət",
+      "breakdown": null
+    },
+    {
+      "id": "wd_beam",
+      "headword": "beam",
+      "pos": "noun",
+      "definition": "long piece of wood or metal that supports a structure",
+      "example": "A steel [beam] holds up the floor.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "bim",
+      "breakdown": null
+    },
+    {
+      "id": "wd_scaffolding",
+      "headword": "scaffolding",
+      "pos": "noun",
+      "definition": "temporary frame for working on buildings",
+      "example": "Workers stood on [scaffolding] to paint the walls.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈskæfəldɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_insulation",
+      "headword": "insulation",
+      "pos": "noun",
+      "definition": "material that stops heat or electricity escaping",
+      "example": "Thick [insulation] keeps the house warm.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnsəˈleɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_bearing",
+      "headword": "bearing",
+      "pos": "noun",
+      "definition": "part that lets another part turn smoothly",
+      "example": "A worn [bearing] made the wheel squeak.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbɛrɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_piston",
+      "headword": "piston",
+      "pos": "noun",
+      "definition": "part that moves up and down in a cylinder",
+      "example": "Each [piston] is driven by burning fuel.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɪstən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_calibration",
+      "headword": "calibration",
+      "pos": "noun",
+      "definition": "adjusting an instrument to measure correctly",
+      "example": "The scale needs [calibration] every month.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌkæləˈbreɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_actuator",
+      "headword": "actuator",
+      "pos": "noun",
+      "definition": "device that produces movement",
+      "example": "An electric [actuator] opens the valve.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈæktjuˌeɪtɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_thermostat",
+      "headword": "thermostat",
+      "pos": "noun",
+      "definition": "device that controls temperature",
+      "example": "Set the [thermostat] to twenty degrees.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈθɝməˌstæt",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "thermo",
+            "meaning": "heat",
+            "elementId": null
+          },
+          {
+            "text": "stat",
+            "meaning": "standing",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_tribology",
+      "headword": "tribology",
+      "pos": "noun",
+      "definition": "study of friction and wear between surfaces",
+      "example": "[Tribology] helps engineers design longer-lasting engines.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "traɪˈbɑlədʒi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_shear_stress",
+      "headword": "shear stress",
+      "pos": "noun",
+      "definition": "force acting parallel to a surface",
+      "example": "The bolt failed under [shear stress].",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ʃɪr strɛs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_flange",
+      "headword": "flange",
+      "pos": "noun",
+      "definition": "projecting rim used to join or strengthen parts",
+      "example": "The pipes are joined at a bolted [flange].",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "flændʒ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_galvanize",
+      "headword": "galvanize",
+      "pos": "verb",
+      "definition": "coat iron or steel with zinc to stop rust",
+      "example": "They [galvanize] the fence posts before selling them.",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɡælvəˌnaɪz",
+      "breakdown": null
+    },
+    {
+      "id": "wd_sintering",
+      "headword": "sintering",
+      "pos": "noun",
+      "definition": "making a solid by heating powder without melting it",
+      "example": "Ceramic parts are made by [sintering].",
+      "etymology": null,
+      "domain": "engineering",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɪntɚɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_skyscraper",
+      "headword": "skyscraper",
+      "pos": "noun",
+      "definition": "very tall building",
+      "example": "The new [skyscraper] has ninety floors.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈskaɪˌskreɪpɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_arch",
+      "headword": "arch",
+      "pos": "noun",
+      "definition": "curved structure over an opening",
+      "example": "A stone [arch] spans the river.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ɑrtʃ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_column",
+      "headword": "column",
+      "pos": "noun",
+      "definition": "tall pillar that supports a roof",
+      "example": "Each marble [column] is ten meters tall.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɑləm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_foundation",
+      "headword": "foundation",
+      "pos": "noun",
+      "definition": "base that supports a building",
+      "example": "Cracks appeared in the [foundation].",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "faʊnˈdeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_courtyard",
+      "headword": "courtyard",
+      "pos": "noun",
+      "definition": "open space surrounded by walls or buildings",
+      "example": "Children play in the [courtyard] of the apartment block.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɔrtˌjɑrd",
+      "breakdown": null
+    },
+    {
+      "id": "wd_balcony",
+      "headword": "balcony",
+      "pos": "noun",
+      "definition": "platform outside an upper window",
+      "example": "We had breakfast on the [balcony].",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbælkəni",
+      "breakdown": null
+    },
+    {
+      "id": "wd_staircase",
+      "headword": "staircase",
+      "pos": "noun",
+      "definition": "set of stairs inside a building",
+      "example": "A spiral [staircase] leads to the tower.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈstɛrˌkeɪs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_terrace",
+      "headword": "terrace",
+      "pos": "noun",
+      "definition": "flat outdoor area next to a building",
+      "example": "The café has a sunny [terrace].",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtɛrəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_suburb",
+      "headword": "suburb",
+      "pos": "noun",
+      "definition": "residential area at the edge of a city",
+      "example": "They moved to a quiet [suburb].",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsʌbɚb",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "sub",
+            "meaning": "near",
+            "elementId": "el_sub"
+          },
+          {
+            "text": "urb",
+            "meaning": "city",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_landmark",
+      "headword": "landmark",
+      "pos": "noun",
+      "definition": "easily recognized building or feature",
+      "example": "The bridge is the city's best-known [landmark].",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlændˌmɑrk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_renovation",
+      "headword": "renovation",
+      "pos": "noun",
+      "definition": "repair and improvement of an old building",
+      "example": "The [renovation] of the theater took two years.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌrɛnəˈveɪʃən",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "re",
+            "meaning": "again",
+            "elementId": "el_re"
+          },
+          {
+            "text": "nov",
+            "meaning": "new",
+            "elementId": null
+          },
+          {
+            "text": "ation",
+            "meaning": "act or process",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_gable",
+      "headword": "gable",
+      "pos": "noun",
+      "definition": "triangular upper part of a wall under a roof",
+      "example": "A round window sits in the [gable].",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɡeɪbəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_lintel",
+      "headword": "lintel",
+      "pos": "noun",
+      "definition": "beam across the top of a door or window",
+      "example": "The stone [lintel] has cracked.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlɪntəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_rotunda",
+      "headword": "rotunda",
+      "pos": "noun",
+      "definition": "round building or room with a dome",
+      "example": "The library's [rotunda] is lit from above.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "roʊˈtʌndə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_cul_de_sac",
+      "headword": "cul-de-sac",
+      "pos": "noun",
+      "definition": "street closed at one end",
+      "example": "They live at the end of a quiet [cul-de-sac].",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌkʌldəˈsæk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pediment",
+      "headword": "pediment",
+      "pos": "noun",
+      "definition": "triangular section above a classical entrance",
+      "example": "Carved figures fill the temple's [pediment].",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɛdəmənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_architrave",
+      "headword": "architrave",
+      "pos": "noun",
+      "definition": "molded frame around a door or window",
+      "example": "The [architrave] around the door is painted white.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɑrkəˌtreɪv",
+      "breakdown": null
+    },
+    {
+      "id": "wd_corbel",
+      "headword": "corbel",
+      "pos": "noun",
+      "definition": "stone bracket that sticks out from a wall",
+      "example": "A carved [corbel] supports the balcony.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɔrbəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_clerestory",
+      "headword": "clerestory",
+      "pos": "noun",
+      "definition": "row of high windows above a lower roof",
+      "example": "Light pours in through the [clerestory].",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈklɪrˌstɔri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_entablature",
+      "headword": "entablature",
+      "pos": "noun",
+      "definition": "horizontal band resting on columns",
+      "example": "The [entablature] is decorated with a frieze.",
+      "etymology": null,
+      "domain": "architecture",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ɛnˈtæblətʃɚ",
       "breakdown": null
     }
   ]

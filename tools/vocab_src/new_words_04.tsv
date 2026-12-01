@@ -1,0 +1,106 @@
+# New words for the diagnostic pool, batch 4 (SPEC 5.3). Self-written. The columns are the same as new_words_01.tsv.
+# --- philosophy (needs easy 9, medium 7, hard 4)
+philosophy	logic	n	1	study of correct reasoning	The puzzle can be solved with simple [logic].
+philosophy	morality	n	1	principles of right and wrong behavior	The novel questions conventional [morality].
+philosophy	reasoning	n	1	process of thinking to reach a conclusion	Her [reasoning] was clear and convincing.
+philosophy	belief	n	1	something accepted as true	It is a common [belief] that the soul survives death.
+philosophy	argument	n	1	reasons given to support a view	The [argument] depends on a single example.
+philosophy	wisdom	n	1	good judgment based on knowledge and experience	Socrates claimed that [wisdom] begins in knowing you know nothing.
+philosophy	virtue	n	1	morally good quality	Honesty is a [virtue] valued in every culture.
+philosophy	justice	n	1	fairness in the way people are treated	Plato asked what [justice] really means.
+philosophy	existence	n	1	state of being real	Philosophers have long debated the [existence] of free will.
+philosophy	determinism	n	2	view that all events are caused by earlier events	[Determinism] seems to leave no room for free choice.
+philosophy	relativism	n	2	view that truth depends on culture or viewpoint	Moral [relativism] denies that any values are universal.
+philosophy	skepticism	n	2	attitude of doubting claims to knowledge	Her [skepticism] made her ask for evidence.
+philosophy	rationalism	n	2	view that reason is the main source of knowledge	[Rationalism] trusts the mind more than the senses.
+philosophy	stoicism	n	2	philosophy of calmly accepting what cannot be changed	He faced his illness with quiet [stoicism].
+philosophy	hypothesis	n	2	idea proposed to explain something	The [hypothesis] was tested in three experiments.
+philosophy	dilemma	n	2	situation with two difficult choices	Doctors face a moral [dilemma] when organs are scarce.	di=two|lemma=premise
+philosophy	epistemology	n	3	study of the nature of knowledge	[Epistemology] asks how we can know anything at all.
+philosophy	ontology	n	3	study of what exists	Questions about numbers are part of [ontology].	onto=being|logy=study of
+philosophy	teleology	n	3	explaining things by their purpose	Aristotle's [teleology] said acorns exist to become oaks.	tele=end|ology=study of
+philosophy	solipsism	n	3	view that only one's own mind is sure to exist	[Solipsism] is hard to disprove but hard to live by.	sol=alone|ips=self|ism=belief
+# --- mathematics (needs easy 8, medium 6, hard 6)
+mathematics	fraction	n	1	part of a whole number, such as one half	Three quarters is a [fraction].
+mathematics	percentage	n	1	amount expressed as a part of 100	A large [percentage] of students passed the exam.
+mathematics	equation	n	1	statement that two expressions are equal	Solve the [equation] to find x.
+mathematics	average	n	1	sum divided by the number of values	The [average] of 2, 4 and 6 is 4.
+mathematics	probability	n	1	how likely something is to happen	The [probability] of rolling a six is one in six.
+mathematics	diameter	n	1	straight line through the center of a circle	The pipe has a [diameter] of ten centimeters.	dia=across|meter=measure
+mathematics	perimeter	n	1	distance around the edge of a shape	Measure the [perimeter] of the garden to buy fencing.	peri=around|meter=measure
+mathematics	symmetry	n	1	balance of two matching halves	A butterfly's wings show perfect [symmetry].
+mathematics	prime number	n	2	number divisible only by itself and one	Seven is a [prime number].
+mathematics	exponent	n	2	small number showing how many times to multiply	In 2³, the [exponent] is 3.
+mathematics	polygon	n	2	flat shape with straight sides	A hexagon is a [polygon] with six sides.	poly=many|gon=angle
+mathematics	parabola	n	2	U-shaped curve	A thrown ball follows a [parabola].
+mathematics	quotient	n	2	result of dividing one number by another	The [quotient] of 20 and 4 is 5.
+mathematics	standard deviation	n	2	measure of how far values are from the mean	A small [standard deviation] means the data are close together.
+mathematics	integral	n	3	value found by adding up infinitely small parts	The [integral] gives the area under the curve.
+mathematics	eigenvalue	n	3	number by which a matrix stretches a special vector	Each [eigenvalue] of the matrix is real.
+mathematics	topology	n	3	study of shapes that keep properties when stretched	In [topology], a mug and a donut are the same shape.	topo=place|logy=study of
+mathematics	factorial	n	3	product of all whole numbers up to a given number	The [factorial] of 4 is 24.
+mathematics	polynomial	n	3	expression with several terms and powers	x² + 3x + 2 is a [polynomial].
+mathematics	regression	n	3	method of fitting a line to data	A [regression] showed that sales rose with temperature.
+# --- computing (needs easy 5, medium 7, hard 8)
+computing	software	n	1	programs that run on a computer	The [software] needs an update.
+computing	hardware	n	1	physical parts of a computer	The [hardware] is old but still works.
+computing	password	n	1	secret word used to log in	Never share your [password] with anyone.
+computing	browser	n	1	program for viewing websites	Open the link in your web [browser].
+computing	network	n	1	connected group of computers	The office [network] went down this morning.
+computing	algorithm	n	2	step-by-step set of rules for solving a problem	A search [algorithm] ranks the results.
+computing	bandwidth	n	2	amount of data that can be sent at once	Video calls need a lot of [bandwidth].
+computing	server	n	2	computer that provides services to others	The website's [server] crashed under heavy traffic.
+computing	cloud computing	n	2	using remote servers over the internet	[Cloud computing] lets small firms avoid buying servers.
+computing	interface	n	2	way a user interacts with a program	The app has a simple, clean [interface].	inter=between|face=face
+computing	debug	v	2	find and fix errors in a program	It took her an hour to [debug] the code.	de=remove|bug=bug
+computing	router	n	2	device that directs internet traffic	Restart the [router] if the Wi-Fi stops working.
+computing	compiler	n	3	program that turns code into machine instructions	The [compiler] found three errors in the code.
+computing	latency	n	3	delay before data starts to arrive	Low [latency] is vital for online games.
+computing	recursion	n	3	function that calls itself	[Recursion] makes the sorting code short and elegant.
+computing	checksum	n	3	value used to check that data is unchanged	The [checksum] showed that the file was damaged.
+computing	kernel	n	3	core part of an operating system	The [kernel] manages memory and hardware.
+computing	middleware	n	3	software that connects other programs	The [middleware] passes messages between the two systems.
+computing	virtualization	n	3	running several virtual computers on one machine	[Virtualization] lets one server act like ten.
+computing	hash function	n	3	function that turns data into a fixed-length code	Passwords are stored using a [hash function].
+# --- engineering (needs easy 10, medium 5, hard 5)
+engineering	lever	n	1	bar that turns on a point to lift weight	A crowbar is a simple [lever].
+engineering	pulley	n	1	wheel with a rope used to lift loads	The builders raised the beam with a [pulley].
+engineering	gear	n	1	toothed wheel that turns another	The bike slipped into a lower [gear].
+engineering	engine	n	1	machine that turns fuel into motion	The [engine] would not start in the cold.
+engineering	bolt	n	1	metal pin with a thread, used with a nut	Tighten each [bolt] by hand first.
+engineering	prototype	n	1	first model of a new design	The [prototype] crashed on its first test flight.	proto=first|type=model
+engineering	circuit	n	1	path through which electricity flows	A broken wire stopped the [circuit] from working.
+engineering	beam	n	1	long piece of wood or metal that supports a structure	A steel [beam] holds up the floor.
+engineering	scaffolding	n	1	temporary frame for working on buildings	Workers stood on [scaffolding] to paint the walls.
+engineering	insulation	n	1	material that stops heat or electricity escaping	Thick [insulation] keeps the house warm.
+engineering	bearing	n	2	part that lets another part turn smoothly	A worn [bearing] made the wheel squeak.
+engineering	piston	n	2	part that moves up and down in a cylinder	Each [piston] is driven by burning fuel.
+engineering	calibration	n	2	adjusting an instrument to measure correctly	The scale needs [calibration] every month.
+engineering	actuator	n	2	device that produces movement	An electric [actuator] opens the valve.
+engineering	thermostat	n	2	device that controls temperature	Set the [thermostat] to twenty degrees.	thermo=heat|stat=standing
+engineering	tribology	n	3	study of friction and wear between surfaces	[Tribology] helps engineers design longer-lasting engines.
+engineering	shear stress	n	3	force acting parallel to a surface	The bolt failed under [shear stress].
+engineering	flange	n	3	projecting rim used to join or strengthen parts	The pipes are joined at a bolted [flange].
+engineering	galvanize	v	3	coat iron or steel with zinc to stop rust	They [galvanize] the fence posts before selling them.
+engineering	sintering	n	3	making a solid by heating powder without melting it	Ceramic parts are made by [sintering].
+# --- architecture (needs easy 11, medium 4, hard 5)
+architecture	skyscraper	n	1	very tall building	The new [skyscraper] has ninety floors.
+architecture	arch	n	1	curved structure over an opening	A stone [arch] spans the river.
+architecture	column	n	1	tall pillar that supports a roof	Each marble [column] is ten meters tall.
+architecture	foundation	n	1	base that supports a building	Cracks appeared in the [foundation].
+architecture	courtyard	n	1	open space surrounded by walls or buildings	Children play in the [courtyard] of the apartment block.
+architecture	balcony	n	1	platform outside an upper window	We had breakfast on the [balcony].
+architecture	staircase	n	1	set of stairs inside a building	A spiral [staircase] leads to the tower.
+architecture	terrace	n	1	flat outdoor area next to a building	The café has a sunny [terrace].
+architecture	suburb	n	1	residential area at the edge of a city	They moved to a quiet [suburb].	sub=near|urb=city
+architecture	landmark	n	1	easily recognized building or feature	The bridge is the city's best-known [landmark].
+architecture	renovation	n	1	repair and improvement of an old building	The [renovation] of the theater took two years.	re=again|nov=new|ation=act or process
+architecture	gable	n	2	triangular upper part of a wall under a roof	A round window sits in the [gable].
+architecture	lintel	n	2	beam across the top of a door or window	The stone [lintel] has cracked.
+architecture	rotunda	n	2	round building or room with a dome	The library's [rotunda] is lit from above.
+architecture	cul-de-sac	n	2	street closed at one end	They live at the end of a quiet [cul-de-sac].
+architecture	pediment	n	3	triangular section above a classical entrance	Carved figures fill the temple's [pediment].
+architecture	architrave	n	3	molded frame around a door or window	The [architrave] around the door is painted white.
+architecture	corbel	n	3	stone bracket that sticks out from a wall	A carved [corbel] supports the balcony.
+architecture	clerestory	n	3	row of high windows above a lower roof	Light pours in through the [clerestory].
+architecture	entablature	n	3	horizontal band resting on columns	The [entablature] is decorated with a frieze.
