@@ -1,5 +1,10 @@
 package io.github.ito2takumi.lexiconquest.core.components
 
+import io.github.ito2takumi.lexiconquest.core.quiz.Lesson
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonMode
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonState
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonStatus
+import io.github.ito2takumi.lexiconquest.core.quiz.ReviewEffect
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -86,7 +91,7 @@ class ComponentsTest {
         data.elements.take(n).map { g.make(it, QuestionType.ELEMENT_TO_MEANING) }
     }
 
-    private fun answer(s: LessonState, correct: Boolean): Pair<LessonState, ReviewEffect?> {
+    private fun answer(s: LessonState<Question>, correct: Boolean): Pair<LessonState<Question>, ReviewEffect?> {
         val q = s.current.question
         val i = q.options.indexOfFirst { (it == q.correct) == correct }
         return Lesson.check(Lesson.select(s, i))
@@ -94,7 +99,7 @@ class ComponentsTest {
 
     @Test
     fun wrongAnswerLosesHeartAndIsRetriedOnceAtEnd() {
-        var s = Lesson.start(LessonMode.UNIT, questions(2))
+        var s = Lesson.start(LessonMode.LESSON, questions(2))
         val (s1, e1) = answer(s, correct = false)
         assertEquals(4, s1.hearts)
         assertEquals(3, s1.slots.size)
@@ -140,7 +145,7 @@ class ComponentsTest {
 
     @Test
     fun cannotCheckWithoutSelectionOrTwice() {
-        val s = Lesson.start(LessonMode.UNIT, questions(1))
+        val s = Lesson.start(LessonMode.LESSON, questions(1))
         assertEquals(s to null, Lesson.check(s))
         val (s1, _) = answer(s, true)
         assertEquals(s1 to null, Lesson.check(s1))

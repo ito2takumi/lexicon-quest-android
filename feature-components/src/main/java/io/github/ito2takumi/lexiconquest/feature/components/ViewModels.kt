@@ -6,10 +6,11 @@ import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import io.github.ito2takumi.lexiconquest.core.components.ComponentsData
-import io.github.ito2takumi.lexiconquest.core.components.Lesson
-import io.github.ito2takumi.lexiconquest.core.components.LessonMode
-import io.github.ito2takumi.lexiconquest.core.components.LessonState
-import io.github.ito2takumi.lexiconquest.core.components.LessonStatus
+import io.github.ito2takumi.lexiconquest.core.quiz.Lesson
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonMode
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonState
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonStatus
+import io.github.ito2takumi.lexiconquest.core.components.Question
 import io.github.ito2takumi.lexiconquest.core.components.QuestionGenerator
 import io.github.ito2takumi.lexiconquest.core.srs.SpacedRepetition
 import io.github.ito2takumi.lexiconquest.data.ContentRepository
@@ -72,7 +73,7 @@ sealed interface LessonUiState {
     data object Empty : LessonUiState
     data class Active(
         val title: String,
-        val lesson: LessonState,
+        val lesson: LessonState<Question>,
         /** Set once saving at completion is done */
         val reward: LessonReward? = null,
     ) : LessonUiState
@@ -97,7 +98,7 @@ class LessonViewModel(
         val data = content.components()
         val gen = QuestionGenerator(data)
         val (title, questions) = when (request.mode) {
-            LessonMode.UNIT -> {
+            LessonMode.LESSON -> {
                 val unit = data.units.first { it.id == request.unitId }
                 unit.title to gen.unitLesson(unit)
             }
@@ -117,7 +118,7 @@ class LessonViewModel(
         }
     }
 
-    private inline fun updateLesson(f: (LessonState) -> LessonState) {
+    private inline fun updateLesson(f: (LessonState<Question>) -> LessonState<Question>) {
         _state.update { s -> if (s is LessonUiState.Active) s.copy(lesson = f(s.lesson)) else s }
     }
 

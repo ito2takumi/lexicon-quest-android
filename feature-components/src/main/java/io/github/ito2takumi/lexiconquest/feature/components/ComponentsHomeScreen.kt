@@ -30,7 +30,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.ito2takumi.lexiconquest.core.components.ComponentUnit
-import io.github.ito2takumi.lexiconquest.core.components.LessonMode
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonMode
 import io.github.ito2takumi.lexiconquest.core.components.Progression
 import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
 import io.github.ito2takumi.lexiconquest.designsystem.LqTheme
@@ -90,7 +90,7 @@ fun ComponentsHomeScreen(
             }
             items(s.data.unitsOfLevel(lv.level), key = { it.id }) { u ->
                 UnitTile(u, s.progress.unitCompletions[u.id] ?: 0, open) {
-                    onStartLesson(LessonRequest(LessonMode.UNIT, unitId = u.id))
+                    onStartLesson(LessonRequest(LessonMode.LESSON, unitId = u.id))
                 }
             }
             item(key = "cp${lv.level}") {

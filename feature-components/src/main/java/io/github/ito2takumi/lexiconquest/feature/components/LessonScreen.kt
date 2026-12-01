@@ -31,9 +31,9 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import io.github.ito2takumi.lexiconquest.core.components.LessonMode
-import io.github.ito2takumi.lexiconquest.core.components.LessonState
-import io.github.ito2takumi.lexiconquest.core.components.LessonStatus
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonMode
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonState
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonStatus
 import io.github.ito2takumi.lexiconquest.core.components.Question
 import io.github.ito2takumi.lexiconquest.core.components.QuestionType
 import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
@@ -66,7 +66,7 @@ fun LessonScreen(
 }
 
 @Composable
-private fun QuestionView(l: LessonState, vm: LessonViewModel, onClose: () -> Unit, modifier: Modifier) {
+private fun QuestionView(l: LessonState<Question>, vm: LessonViewModel, onClose: () -> Unit, modifier: Modifier) {
     val slot = l.current
     val q = slot.question
     val checked = l.answeredCorrectly
@@ -125,7 +125,7 @@ private fun Prompt(q: Question) {
 }
 
 @Composable
-private fun Footer(l: LessonState, q: Question, vm: LessonViewModel) {
+private fun Footer(l: LessonState<Question>, q: Question, vm: LessonViewModel) {
     val lq = LqTheme.colors
     val checked = l.answeredCorrectly
     val bg = when (checked) {

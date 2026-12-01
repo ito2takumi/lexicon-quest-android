@@ -1,5 +1,6 @@
 package io.github.ito2takumi.lexiconquest.core.components
 
+import io.github.ito2takumi.lexiconquest.core.quiz.QuizQuestion
 import kotlin.random.Random
 
 /** The 6 question types (SPEC 6.2). */
@@ -26,10 +27,10 @@ data class Question(
     val prompt: String,
     /** Supporting text (only the gloss for COMPLETE_WORD) */
     val hint: String?,
-    val options: List<String>,
-    val correct: String,
-) {
-    val reviewKey: String get() = element.reviewKey
+    override val options: List<String>,
+    override val correct: String,
+) : QuizQuestion {
+    override val reviewKey: String get() = element.reviewKey
 }
 
 class QuestionGenerator(private val data: ComponentsData, private val random: Random = Random.Default) {

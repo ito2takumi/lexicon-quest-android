@@ -1,10 +1,19 @@
-package io.github.ito2takumi.lexiconquest.core.components
+package io.github.ito2takumi.lexiconquest.core.quiz
 
-enum class LessonMode { UNIT, CHECKPOINT, REVIEW }
+/** What a lesson needs from a question (shared by Word Components and Vocabulary Lab). */
+interface QuizQuestion {
+    val options: List<String>
+    val correct: String
+    /** Review key ("el:..." / "wd:...") */
+    val reviewKey: String
+}
+
+/** LESSON = normal lesson (unit or pack), CHECKPOINT = checkpoint, REVIEW = review */
+enum class LessonMode { LESSON, CHECKPOINT, REVIEW }
 
 enum class LessonStatus { IN_PROGRESS, COMPLETED, FAILED }
 
-data class LessonSlot(val question: Question, val isRetry: Boolean)
+data class LessonSlot<Q : QuizQuestion>(val question: Q, val isRetry: Boolean)
 
 /** Change to the review state caused by answering. */
 sealed interface ReviewEffect {
@@ -18,9 +27,9 @@ sealed interface ReviewEffect {
 }
 
 /** State of one lesson. Kept immutable; Lesson's functions return a new state. */
-data class LessonState(
+data class LessonState<Q : QuizQuestion>(
     val mode: LessonMode,
-    val slots: List<LessonSlot>,
+    val slots: List<LessonSlot<Q>>,
     val startHearts: Int,
     val hearts: Int,
     val index: Int = 0,
@@ -32,7 +41,7 @@ data class LessonState(
     /** Number of questions at the start (retries not counted) */
     val initialCount: Int = slots.size,
 ) {
-    val current: LessonSlot get() = slots[index]
+    val current: LessonSlot<Q> get() = slots[index]
     val progress: Float get() = if (slots.isEmpty()) 1f else index.toFloat() / slots.size
 
     /** Accuracy on the result screen (same formula as the Web version) */
@@ -40,22 +49,22 @@ data class LessonState(
         get() = Math.round(initialCount * 100f / (initialCount + startHearts - hearts))
 }
 
-/** Lesson progression rules (SPEC 6.2, 6.4). */
+/** Lesson progression rules (SPEC 6.2, 6.3, 6.4). */
 object Lesson {
     const val HEARTS = 5
     const val CHECKPOINT_HEARTS = 4
 
-    fun start(mode: LessonMode, questions: List<Question>): LessonState {
+    fun <Q : QuizQuestion> start(mode: LessonMode, questions: List<Q>): LessonState<Q> {
         require(questions.isNotEmpty()) { "no questions" }
         val h = if (mode == LessonMode.CHECKPOINT) CHECKPOINT_HEARTS else HEARTS
         return LessonState(mode, questions.map { LessonSlot(it, isRetry = false) }, startHearts = h, hearts = h)
     }
 
-    fun select(s: LessonState, option: Int): LessonState =
+    fun <Q : QuizQuestion> select(s: LessonState<Q>, option: Int): LessonState<Q> =
         if (s.answeredCorrectly != null || s.status != LessonStatus.IN_PROGRESS) s else s.copy(selected = option)
 
     /** "Check". Returns the new state and the change to the review state (null if none). */
-    fun check(s: LessonState): Pair<LessonState, ReviewEffect?> {
+    fun <Q : QuizQuestion> check(s: LessonState<Q>): Pair<LessonState<Q>, ReviewEffect?> {
         val sel = s.selected
         if (sel == null || s.answeredCorrectly != null || s.status != LessonStatus.IN_PROGRESS) return s to null
         val slot = s.current
@@ -72,7 +81,7 @@ object Lesson {
     }
 
     /** "Next". Fails if hearts are 0; completes after the last question. */
-    fun next(s: LessonState): LessonState {
+    fun <Q : QuizQuestion> next(s: LessonState<Q>): LessonState<Q> {
         if (s.answeredCorrectly == null || s.status != LessonStatus.IN_PROGRESS) return s
         if (s.hearts <= 0) return s.copy(status = LessonStatus.FAILED)
         val i = s.index + 1
@@ -82,16 +91,4 @@ object Lesson {
             s.copy(index = i, selected = null, answeredCorrectly = null)
         }
     }
-}
-
-/** Level unlocking and checkpoint passing (SPEC 6.2). */
-object Progression {
-    const val MAX_COMPLETIONS = 5
-
-    fun isLevelOpen(level: Int, passedCheckpoints: Set<Int>): Boolean = level == 1 || (level - 1) in passedCheckpoints
-
-    /** Passing level L's checkpoint passes all levels 1..L (skipping ahead) */
-    fun levelsPassedBy(level: Int): Set<Int> = (1..level).toSet()
-
-    fun nextCompletions(current: Int): Int = minOf(MAX_COMPLETIONS, current + 1)
 }

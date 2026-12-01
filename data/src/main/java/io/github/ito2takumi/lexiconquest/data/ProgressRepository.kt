@@ -1,9 +1,9 @@
 package io.github.ito2takumi.lexiconquest.data
 
 import androidx.room.withTransaction
-import io.github.ito2takumi.lexiconquest.core.components.LessonMode
+import io.github.ito2takumi.lexiconquest.core.quiz.LessonMode
 import io.github.ito2takumi.lexiconquest.core.components.Progression
-import io.github.ito2takumi.lexiconquest.core.components.ReviewEffect
+import io.github.ito2takumi.lexiconquest.core.quiz.ReviewEffect
 import io.github.ito2takumi.lexiconquest.core.rewards.StreakState
 import io.github.ito2takumi.lexiconquest.core.rewards.Streak
 import io.github.ito2takumi.lexiconquest.core.rewards.Xp
@@ -85,7 +85,7 @@ class ProgressRepository(private val db: AppDatabase, private val today: Today =
             val gain = if (mode == LessonMode.CHECKPOINT) Xp.CHECKPOINT else Xp.lesson(heartsLeft)
             dao.upsertStats(stats.withStreak(streak).copy(xp = stats.xp + gain))
             when (mode) {
-                LessonMode.UNIT -> if (unitId != null) {
+                LessonMode.LESSON -> if (unitId != null) {
                     val cur = dao.getUnitProgress(unitId)?.completions ?: 0
                     dao.upsertUnitProgress(UnitProgressEntity(unitId, Progression.nextCompletions(cur)))
                 }
