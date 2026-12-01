@@ -1,0 +1,115 @@
+{
+  "s": {
+    "xp": 412,
+    "streak": 3,
+    "last": "Mon Nov 30 2026",
+    "done": {
+      "10": 5,
+      "11": 2,
+      "13": 1,
+      "0": 1
+    },
+    "cp": {
+      "0": 1
+    },
+    "wb": {
+      "kinship": {
+        "d": "relationship by blood, marriage or adoption",
+        "e": "Anthropologists map [kinship] ties in the village.",
+        "box": 0,
+        "due": 0
+      },
+      "taboo": {
+        "d": "social prohibition on a practice or topic",
+        "e": null,
+        "box": 2,
+        "due": 1795000000000
+      },
+      "take issue with": {
+        "d": "disagree with",
+        "e": null,
+        "box": 0,
+        "due": 0
+      },
+      "zephyrine": {
+        "d": "light and breezy (my own note)",
+        "e": "The [zephyrine] afternoon felt endless.",
+        "box": 0,
+        "due": 0
+      }
+    },
+    "pk": {
+      "0-0": 1,
+      "m0-0": 1,
+      "mx-0": 1,
+      "ielts-context-1": 1
+    },
+    "sr": {
+      "e:0:ab-/abs-": {
+        "t": 20770,
+        "n": 2,
+        "due": 20790
+      },
+      "e:0:circum-": {
+        "t": 20771,
+        "n": 4,
+        "due": 20787
+      },
+      "e:10:un-": {
+        "t": 20760,
+        "n": 5,
+        "due": 20772
+      },
+      "e:21:-ance/-ence": {
+        "t": 20780,
+        "n": 0,
+        "due": 20781
+      },
+      "v:kinship": {
+        "t": 20775,
+        "n": 3,
+        "due": 20789
+      },
+      "v:taboo": {
+        "t": 20778,
+        "n": 1,
+        "due": 20780
+      },
+      "v:take issue with": {
+        "t": 20779,
+        "n": 2,
+        "due": 20785
+      },
+      "v:zephyrine": {
+        "t": 20786,
+        "n": 0,
+        "due": 20787
+      }
+    },
+    "fr": 1,
+    "fg": [
+      "st7"
+    ],
+    "best": 9,
+    "theme": "ocean",
+    "av": "🐬",
+    "mig": 1,
+    "nb": {
+      "easy": 7
+    }
+  },
+  "d": {
+    "a": [
+      "c",
+      "c",
+      "u",
+      "marriage to more than one spouse",
+      "c",
+      "u",
+      "c",
+      "c",
+      "social prohibition on a practice or topic",
+      "c"
+    ]
+  }
+}
