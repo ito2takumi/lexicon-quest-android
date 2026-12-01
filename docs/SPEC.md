@@ -35,6 +35,8 @@ Web版 Lexicon Quest(`legacy/index.html`、単一HTML、約1,660行)の次の3�
 | 言語 | Kotlin(最新の安定版) |
 | UI | Jetpack Compose + Material 3。独自のテーマで Duolingo 風の見た目にする |
 | 最低 SDK | 26 を既定とする。Azure Speech SDK の要件を公式ドキュメントで確認し、必要なら引き上げる |
+| compileSdk / targetSdk | 37.2 / 37(Compose 1.13 が compileSdk 37.1 以上を要求するため) |
+| パッケージ名 | `app.lexiconquest`(仮。12章) |
 | 状態・永続化 | Room(進捗・復習・単語帳)、DataStore(設定) |
 | 非同期 | Kotlin Coroutines / Flow |
 | データ形式 | `assets/` の JSON(kotlinx.serialization) |
@@ -482,6 +484,7 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 ---
 
 ## 12. 未確定事項
+- アプリのパッケージ名(applicationId。現在は仮に `app.lexiconquest`。実機に入れた後は変えるとデータが別アプリ扱いになるので、最初のインストール前に確定する)
 - Azure Speech SDK の最低 SDK 要件(2章)
 - Azure が返す IPA の実際の記号(7.3)
 - 弱点の閾値(75)と習得判定の仕様(通算か連続か。現在は通算2回)
