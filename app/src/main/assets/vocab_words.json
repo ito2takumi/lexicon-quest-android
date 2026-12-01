@@ -14135,6 +14135,1490 @@
           }
         ]
       }
+    },
+    {
+      "id": "wd_anxiety",
+      "headword": "anxiety",
+      "pos": "noun",
+      "definition": "feeling of worry or fear",
+      "example": "Exams cause [anxiety] for many students.",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "æŋˈzaɪəti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_motivation",
+      "headword": "motivation",
+      "pos": "noun",
+      "definition": "reason or desire to do something",
+      "example": "Praise can boost a child's [motivation].",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌmoʊtəˈveɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_personality",
+      "headword": "personality",
+      "pos": "noun",
+      "definition": "the qualities that form a person's character",
+      "example": "She has a warm, outgoing [personality].",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌpɝsəˈnælɪti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_cognition",
+      "headword": "cognition",
+      "pos": "noun",
+      "definition": "mental processes of thinking and knowing",
+      "example": "Sleep loss affects memory and [cognition].",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "kɑɡˈnɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_perception",
+      "headword": "perception",
+      "pos": "noun",
+      "definition": "way the mind interprets what the senses detect",
+      "example": "Color [perception] changes in dim light.",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "pɚˈsɛpʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_stimulus",
+      "headword": "stimulus",
+      "pos": "noun",
+      "definition": "something that causes a reaction",
+      "example": "A loud noise is a strong [stimulus] for a baby.",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈstɪmjələs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_bias",
+      "headword": "bias",
+      "pos": "noun",
+      "definition": "unfair preference for or against something",
+      "example": "The survey questions showed a clear [bias].",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbaɪəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_extrovert",
+      "headword": "extrovert",
+      "pos": "noun",
+      "definition": "outgoing person who enjoys being with others",
+      "example": "As an [extrovert], he loves big parties.",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɛkstrəˌvɝt",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "extro",
+            "meaning": "outward",
+            "elementId": null
+          },
+          {
+            "text": "vert",
+            "meaning": "turn",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_reinforcement",
+      "headword": "reinforcement",
+      "pos": "noun",
+      "definition": "reward that makes a behavior more likely",
+      "example": "Positive [reinforcement] helped the dog learn quickly.",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌriɪnˈfɔrsmənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_denial",
+      "headword": "denial",
+      "pos": "noun",
+      "definition": "refusal to accept an unpleasant truth",
+      "example": "He was in [denial] about his drinking problem.",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "dɪˈnaɪəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_insomnia",
+      "headword": "insomnia",
+      "pos": "noun",
+      "definition": "inability to sleep",
+      "example": "Stress at work gave her [insomnia].",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnˈsɑmniə",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "in",
+            "meaning": "not",
+            "elementId": "el_in_not"
+          },
+          {
+            "text": "somn",
+            "meaning": "sleep",
+            "elementId": null
+          },
+          {
+            "text": "ia",
+            "meaning": "condition",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_compulsion",
+      "headword": "compulsion",
+      "pos": "noun",
+      "definition": "strong urge that is hard to resist",
+      "example": "He felt a [compulsion] to check the lock again and again.",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "kəmˈpʌlʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_self_esteem",
+      "headword": "self-esteem",
+      "pos": "noun",
+      "definition": "confidence in one's own worth",
+      "example": "Bullying can damage a child's [self-esteem].",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "sɛlf əˈstim",
+      "breakdown": null
+    },
+    {
+      "id": "wd_cognitive_dissonance",
+      "headword": "cognitive dissonance",
+      "pos": "noun",
+      "definition": "discomfort from holding conflicting beliefs",
+      "example": "Smokers who know the risks may feel [cognitive dissonance].",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɑɡnɪtɪv ˈdɪsənəns",
+      "breakdown": null
+    },
+    {
+      "id": "wd_catharsis",
+      "headword": "catharsis",
+      "pos": "noun",
+      "definition": "release of strong emotions",
+      "example": "Writing the letter was a kind of [catharsis].",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "kəˈθɑrsəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_schema",
+      "headword": "schema",
+      "pos": "noun",
+      "definition": "mental framework for understanding things",
+      "example": "A child's [schema] for \"dog\" may include every four-legged animal.",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈskimə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_psychosomatic",
+      "headword": "psychosomatic",
+      "pos": "adj",
+      "definition": "physical illness caused by the mind",
+      "example": "His headaches were partly [psychosomatic].",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "saɪˌkoʊsəˈmætɪk",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "psycho",
+            "meaning": "mind",
+            "elementId": null
+          },
+          {
+            "text": "soma",
+            "meaning": "body",
+            "elementId": null
+          },
+          {
+            "text": "tic",
+            "meaning": "relating to",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_neurosis",
+      "headword": "neurosis",
+      "pos": "noun",
+      "definition": "mild mental disorder marked by anxiety",
+      "example": "Freud wrote at length about [neurosis].",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "nʊˈroʊsəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_confabulation",
+      "headword": "confabulation",
+      "pos": "noun",
+      "definition": "filling memory gaps with invented details",
+      "example": "[Confabulation] can occur after brain injury.",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "kənˌfæbjəˈleɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_anhedonia",
+      "headword": "anhedonia",
+      "pos": "noun",
+      "definition": "inability to feel pleasure",
+      "example": "[Anhedonia] is a common sign of depression.",
+      "etymology": null,
+      "domain": "psychology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌænhiˈdoʊniə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_vocabulary",
+      "headword": "vocabulary",
+      "pos": "noun",
+      "definition": "all the words a person knows",
+      "example": "Reading widely builds your [vocabulary].",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "voʊˈkæbjəˌlɛri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_grammar",
+      "headword": "grammar",
+      "pos": "noun",
+      "definition": "rules for forming words and sentences",
+      "example": "German [grammar] has four cases.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɡræmɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_accent",
+      "headword": "accent",
+      "pos": "noun",
+      "definition": "way of pronouncing typical of a region",
+      "example": "She speaks with a Scottish [accent].",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "əkˈsɛnt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pronunciation",
+      "headword": "pronunciation",
+      "pos": "noun",
+      "definition": "way a word is spoken",
+      "example": "The [pronunciation] of \"colonel\" surprises learners.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "proʊˌnʌnsiˈeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_translation",
+      "headword": "translation",
+      "pos": "noun",
+      "definition": "putting words into another language",
+      "example": "The novel's English [translation] won a prize.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "trænzˈleɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_bilingual",
+      "headword": "bilingual",
+      "pos": "adj",
+      "definition": "able to speak two languages",
+      "example": "The children grew up [bilingual] in French and English.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "baɪˈlɪŋɡwəl",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "bi",
+            "meaning": "two",
+            "elementId": "el_bi"
+          },
+          {
+            "text": "lingu",
+            "meaning": "tongue",
+            "elementId": null
+          },
+          {
+            "text": "al",
+            "meaning": "relating to",
+            "elementId": "el_al"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_slang",
+      "headword": "slang",
+      "pos": "noun",
+      "definition": "very informal words used by a group",
+      "example": "Teenage [slang] changes every few years.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "slæŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_vowel",
+      "headword": "vowel",
+      "pos": "noun",
+      "definition": "speech sound made with an open mouth",
+      "example": "English has five [vowel] letters but many more vowel sounds.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈvaʊəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_consonant",
+      "headword": "consonant",
+      "pos": "noun",
+      "definition": "speech sound made by blocking the breath",
+      "example": "The word \"strength\" begins with three [consonant] sounds.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɑnsənənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_phonetics",
+      "headword": "phonetics",
+      "pos": "noun",
+      "definition": "study of speech sounds",
+      "example": "[Phonetics] uses special symbols for each sound.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "fəˈnɛtɪks",
+      "breakdown": null
+    },
+    {
+      "id": "wd_intonation",
+      "headword": "intonation",
+      "pos": "noun",
+      "definition": "rise and fall of the voice in speech",
+      "example": "Rising [intonation] often signals a question.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪntəˈneɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_homonym",
+      "headword": "homonym",
+      "pos": "noun",
+      "definition": "word spelled or sounded like another but different in meaning",
+      "example": "\"Bank\" is a [homonym] with two unrelated meanings.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhɔmənɪm",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "homo",
+            "meaning": "same",
+            "elementId": null
+          },
+          {
+            "text": "nym",
+            "meaning": "name",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_connotation",
+      "headword": "connotation",
+      "pos": "noun",
+      "definition": "feeling or idea suggested by a word",
+      "example": "\"Cheap\" has a negative [connotation].",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌkɑnəˈteɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pidgin",
+      "headword": "pidgin",
+      "pos": "noun",
+      "definition": "simple mixed language for trade",
+      "example": "Traders developed a [pidgin] to do business.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɪdʒən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_lingua_franca",
+      "headword": "lingua franca",
+      "pos": "noun",
+      "definition": "shared language between people of different languages",
+      "example": "English is the [lingua franca] of air traffic control.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlɪŋɡwə ˈfræŋkə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_orthography",
+      "headword": "orthography",
+      "pos": "noun",
+      "definition": "spelling system of a language",
+      "example": "English [orthography] is famously irregular.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ɔrˈθɑɡrəfi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "ortho",
+            "meaning": "correct",
+            "elementId": "el_ortho"
+          },
+          {
+            "text": "graph",
+            "meaning": "write",
+            "elementId": "el_graph"
+          },
+          {
+            "text": "y",
+            "meaning": "condition",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_diphthong",
+      "headword": "diphthong",
+      "pos": "noun",
+      "definition": "vowel sound that glides from one to another",
+      "example": "The vowel in \"boy\" is a [diphthong].",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈdɪfˌθɔŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_glottal",
+      "headword": "glottal",
+      "pos": "adj",
+      "definition": "made in the throat at the vocal cords",
+      "example": "Some speakers use a [glottal] stop in \"water.\"",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɡlɑtəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_deixis",
+      "headword": "deixis",
+      "pos": "noun",
+      "definition": "words whose meaning depends on context, like \"here\"",
+      "example": "\"Now\" and \"you\" are examples of [deixis].",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈdaɪksɪs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_allophone",
+      "headword": "allophone",
+      "pos": "noun",
+      "definition": "variant of a speech sound",
+      "example": "The two \"p\" sounds in \"paper\" are each an [allophone] of one phoneme.",
+      "etymology": null,
+      "domain": "linguistics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈæləˌfoʊn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_community",
+      "headword": "community",
+      "pos": "noun",
+      "definition": "group of people living in the same place",
+      "example": "The whole [community] helped rebuild the school.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "kəˈmjunəti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_discrimination",
+      "headword": "discrimination",
+      "pos": "noun",
+      "definition": "unfair treatment of a group",
+      "example": "The law bans [discrimination] in hiring.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "dɪˌskrɪməˈneɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_poverty",
+      "headword": "poverty",
+      "pos": "noun",
+      "definition": "state of being very poor",
+      "example": "Millions still live in [poverty].",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɑvɚti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_curriculum",
+      "headword": "curriculum",
+      "pos": "noun",
+      "definition": "subjects taught in a school",
+      "example": "Coding is now part of the national [curriculum].",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "kɚˈɪkjələm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_literacy",
+      "headword": "literacy",
+      "pos": "noun",
+      "definition": "ability to read and write",
+      "example": "Adult [literacy] has risen sharply.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlɪtɚəsi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_inequality",
+      "headword": "inequality",
+      "pos": "noun",
+      "definition": "unfair difference between groups",
+      "example": "Income [inequality] has grown in many countries.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnɪˈkwɑləti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_urbanization",
+      "headword": "urbanization",
+      "pos": "noun",
+      "definition": "growth of towns and cities",
+      "example": "Rapid [urbanization] has crowded the capital.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɝbənəˈzeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_prejudice",
+      "headword": "prejudice",
+      "pos": "noun",
+      "definition": "unfair opinion formed without knowledge",
+      "example": "She faced [prejudice] because of her accent.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈprɛdʒədɪs",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "pre",
+            "meaning": "before",
+            "elementId": "el_pre"
+          },
+          {
+            "text": "jud",
+            "meaning": "judge",
+            "elementId": null
+          },
+          {
+            "text": "ice",
+            "meaning": "act",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_demographic",
+      "headword": "demographic",
+      "pos": "adj",
+      "definition": "relating to the structure of populations",
+      "example": "[Demographic] change means fewer young workers.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌdɛməˈɡræfɪk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_meritocracy",
+      "headword": "meritocracy",
+      "pos": "noun",
+      "definition": "system in which ability earns success",
+      "example": "The school claims to be a [meritocracy].",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "mɛrɪˈtɔkrəsi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_ideology",
+      "headword": "ideology",
+      "pos": "noun",
+      "definition": "set of political or social beliefs",
+      "example": "The party's [ideology] favors small government.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌaɪdiˈɑlədʒi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_peer",
+      "headword": "peer",
+      "pos": "noun",
+      "definition": "person of the same age or status",
+      "example": "Teenagers care deeply about each [peer] in their group.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "pɪr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_stereotype",
+      "headword": "stereotype",
+      "pos": "noun",
+      "definition": "fixed, oversimplified idea about a group",
+      "example": "The film relies on a tired [stereotype] of scientists.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈstɛriəˌtaɪp",
+      "breakdown": null
+    },
+    {
+      "id": "wd_alienation",
+      "headword": "alienation",
+      "pos": "noun",
+      "definition": "feeling of being cut off from others",
+      "example": "Factory work led to a sense of [alienation].",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌeɪliəˈneɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_social_mobility",
+      "headword": "social mobility",
+      "pos": "noun",
+      "definition": "movement between social classes",
+      "example": "Free education can increase [social mobility].",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsoʊʃəl moʊˈbɪləti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_anomie",
+      "headword": "anomie",
+      "pos": "noun",
+      "definition": "breakdown of social norms and values",
+      "example": "Durkheim linked [anomie] to rapid social change.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈænəmi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_habitus",
+      "headword": "habitus",
+      "pos": "noun",
+      "definition": "habits and tastes shaped by one's background",
+      "example": "Bourdieu argued that [habitus] shapes how we speak and dress.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhæbɪtəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_hegemony",
+      "headword": "hegemony",
+      "pos": "noun",
+      "definition": "dominance of one group's ideas over others",
+      "example": "The empire's cultural [hegemony] lasted for centuries.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "hiˈdʒɛməni",
+      "breakdown": null
+    },
+    {
+      "id": "wd_gerontocracy",
+      "headword": "gerontocracy",
+      "pos": "noun",
+      "definition": "rule by old people",
+      "example": "Critics called the council a [gerontocracy].",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌdʒɛrənˈtɑkrəsi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "geronto",
+            "meaning": "old man",
+            "elementId": null
+          },
+          {
+            "text": "cracy",
+            "meaning": "rule",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_credentialism",
+      "headword": "credentialism",
+      "pos": "noun",
+      "definition": "overemphasis on formal qualifications",
+      "example": "[Credentialism] means many jobs now require a degree.",
+      "etymology": null,
+      "domain": "sociology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "krəˈdɛnʃəˌlɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_inflation",
+      "headword": "inflation",
+      "pos": "noun",
+      "definition": "general rise in prices",
+      "example": "[Inflation] reduced the value of their savings.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnˈfleɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_budget",
+      "headword": "budget",
+      "pos": "noun",
+      "definition": "plan for spending money",
+      "example": "The school's [budget] was cut by ten percent.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbʌdʒɪt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_profit",
+      "headword": "profit",
+      "pos": "noun",
+      "definition": "money gained after costs are paid",
+      "example": "The shop made a small [profit] last year.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈprɑfət",
+      "breakdown": null
+    },
+    {
+      "id": "wd_investment",
+      "headword": "investment",
+      "pos": "noun",
+      "definition": "money put into something to gain more",
+      "example": "Buying the machine was a good [investment].",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnˈvɛstmənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_unemployment",
+      "headword": "unemployment",
+      "pos": "noun",
+      "definition": "state of being without a job",
+      "example": "[Unemployment] rose after the factory closed.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌʌnɪmˈplɔɪmənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_taxation",
+      "headword": "taxation",
+      "pos": "noun",
+      "definition": "system of raising money through taxes",
+      "example": "High [taxation] can discourage investment.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "tækˈseɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_loan",
+      "headword": "loan",
+      "pos": "noun",
+      "definition": "money borrowed that must be paid back",
+      "example": "She took out a [loan] to buy a car.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "loʊn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_debt",
+      "headword": "debt",
+      "pos": "noun",
+      "definition": "money that is owed",
+      "example": "They paid off their [debt] in five years.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "dɛt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_currency",
+      "headword": "currency",
+      "pos": "noun",
+      "definition": "money used in a particular country",
+      "example": "The euro is the [currency] of many European countries.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɝənsi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_asset",
+      "headword": "asset",
+      "pos": "noun",
+      "definition": "something valuable that is owned",
+      "example": "The house is the family's biggest [asset].",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈæˌsɛt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_shareholder",
+      "headword": "shareholder",
+      "pos": "noun",
+      "definition": "person who owns shares in a company",
+      "example": "Each [shareholder] can vote at the annual meeting.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈʃɛrˌhoʊldɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_interest_rate",
+      "headword": "interest rate",
+      "pos": "noun",
+      "definition": "percentage charged for borrowing money",
+      "example": "The bank raised its [interest rate] to slow inflation.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɪntrəst reɪt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_exchange_rate",
+      "headword": "exchange rate",
+      "pos": "noun",
+      "definition": "value of one currency in another",
+      "example": "A weak [exchange rate] makes imports expensive.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ɪksˈtʃeɪndʒ reɪt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_entrepreneur",
+      "headword": "entrepreneur",
+      "pos": "noun",
+      "definition": "person who starts a business",
+      "example": "The young [entrepreneur] opened three cafés.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɑntrəprəˈnɝ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_arbitrage",
+      "headword": "arbitrage",
+      "pos": "noun",
+      "definition": "profiting from price differences between markets",
+      "example": "Traders used [arbitrage] to profit from the gap.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɑrbɪˌtrɑʒ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_amortization",
+      "headword": "amortization",
+      "pos": "noun",
+      "definition": "paying off a debt in regular installments",
+      "example": "The loan's [amortization] runs over twenty years.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌæmɚtɪˈzeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_solvency",
+      "headword": "solvency",
+      "pos": "noun",
+      "definition": "ability to pay all debts",
+      "example": "Regulators checked the bank's [solvency].",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɔlvənsi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_quantitative_easing",
+      "headword": "quantitative easing",
+      "pos": "noun",
+      "definition": "central bank buying assets to increase the money supply",
+      "example": "[Quantitative easing] pushed interest rates even lower.",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkwɑntɪˌteɪtɪv ˈizɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_stagflation",
+      "headword": "stagflation",
+      "pos": "noun",
+      "definition": "high inflation combined with weak growth",
+      "example": "The 1970s brought years of [stagflation].",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "stæɡˈfleɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_externality",
+      "headword": "externality",
+      "pos": "noun",
+      "definition": "cost or benefit that affects people outside a deal",
+      "example": "Pollution is a classic negative [externality].",
+      "etymology": null,
+      "domain": "economics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɛkstɚˈnæləti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_election",
+      "headword": "election",
+      "pos": "noun",
+      "definition": "choosing representatives by voting",
+      "example": "The [election] will be held in May.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ɪˈlɛkʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_democracy",
+      "headword": "democracy",
+      "pos": "noun",
+      "definition": "government by the people through voting",
+      "example": "[Democracy] depends on free and fair voting.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "dɪˈmɑkrəsi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "demo",
+            "meaning": "people",
+            "elementId": null
+          },
+          {
+            "text": "cracy",
+            "meaning": "rule",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_constitution",
+      "headword": "constitution",
+      "pos": "noun",
+      "definition": "basic laws that set how a country is run",
+      "example": "The [constitution] guarantees freedom of speech.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌkɑnstəˈtuʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_parliament",
+      "headword": "parliament",
+      "pos": "noun",
+      "definition": "elected group that makes a country's laws",
+      "example": "[Parliament] passed the bill by a large majority.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɑrləmənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_legislation",
+      "headword": "legislation",
+      "pos": "noun",
+      "definition": "laws passed by a lawmaking body",
+      "example": "New [legislation] protects workers' data.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌlɛdʒəˈsleɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_diplomacy",
+      "headword": "diplomacy",
+      "pos": "noun",
+      "definition": "managing relations between countries",
+      "example": "Careful [diplomacy] prevented a war.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "dɪˈploʊməsi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_sanction",
+      "headword": "sanction",
+      "pos": "noun",
+      "definition": "penalty against a country for breaking rules",
+      "example": "The [sanction] banned trade in oil.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsæŋkʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_regime",
+      "headword": "regime",
+      "pos": "noun",
+      "definition": "government, especially a harsh one",
+      "example": "The [regime] jailed its critics.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "rəˈʒim",
+      "breakdown": null
+    },
+    {
+      "id": "wd_impeachment",
+      "headword": "impeachment",
+      "pos": "noun",
+      "definition": "formal charge against a public official",
+      "example": "The [impeachment] trial lasted three weeks.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪmˈpitʃmənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_embargo",
+      "headword": "embargo",
+      "pos": "noun",
+      "definition": "official ban on trade",
+      "example": "An [embargo] stopped all arms sales to the country.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ɛmˈbɑrɡoʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_jurisdiction",
+      "headword": "jurisdiction",
+      "pos": "noun",
+      "definition": "official power to make legal decisions",
+      "example": "The case is outside this court's [jurisdiction].",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌdʒʊrəsˈdɪkʃən",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "juris",
+            "meaning": "law",
+            "elementId": null
+          },
+          {
+            "text": "dict",
+            "meaning": "say",
+            "elementId": "el_dict"
+          },
+          {
+            "text": "ion",
+            "meaning": "act or state",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_constituency",
+      "headword": "constituency",
+      "pos": "noun",
+      "definition": "area represented by an elected official",
+      "example": "She has represented the [constituency] for twelve years.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "kənˈstɪtʃuənsi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_filibuster",
+      "headword": "filibuster",
+      "pos": "noun",
+      "definition": "very long speech to delay a vote",
+      "example": "The senator's [filibuster] lasted twenty-four hours.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈfɪləˌbʌstɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_gerrymandering",
+      "headword": "gerrymandering",
+      "pos": "noun",
+      "definition": "drawing voting districts to favor one party",
+      "example": "[Gerrymandering] gave the party extra seats.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌdʒɛriˈmændɚɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_habeas_corpus",
+      "headword": "habeas corpus",
+      "pos": "noun",
+      "definition": "right not to be held in prison without trial",
+      "example": "The court upheld the principle of [habeas corpus].",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhæbiəs ˈkɔrpəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_subpoena",
+      "headword": "subpoena",
+      "pos": "noun",
+      "definition": "legal order to appear in court",
+      "example": "The witness received a [subpoena] to testify.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "səˈpinə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_plebiscite",
+      "headword": "plebiscite",
+      "pos": "noun",
+      "definition": "direct vote by all citizens on a question",
+      "example": "The border was decided by a [plebiscite].",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈplɛbəˌsaɪt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_oligarchy",
+      "headword": "oligarchy",
+      "pos": "noun",
+      "definition": "rule by a small powerful group",
+      "example": "Critics said the country had become an [oligarchy].",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɑləˌɡɑrki",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "olig",
+            "meaning": "few",
+            "elementId": null
+          },
+          {
+            "text": "archy",
+            "meaning": "rule",
+            "elementId": "el_archy"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_injunction",
+      "headword": "injunction",
+      "pos": "noun",
+      "definition": "court order to do or stop doing something",
+      "example": "The judge issued an [injunction] against the strike.",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnˈdʒʌŋkʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_tort",
+      "headword": "tort",
+      "pos": "noun",
+      "definition": "wrongful act that can lead to a civil lawsuit",
+      "example": "Negligence is the most common [tort].",
+      "etymology": null,
+      "domain": "politics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "tɔrt",
+      "breakdown": null
     }
   ]
 }

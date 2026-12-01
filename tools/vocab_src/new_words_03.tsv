@@ -1,0 +1,106 @@
+# New words for the diagnostic pool, batch 3 (SPEC 5.3). Self-written. The columns are the same as new_words_01.tsv.
+# --- psychology (needs easy 3, medium 10, hard 7)
+psychology	anxiety	n	1	feeling of worry or fear	Exams cause [anxiety] for many students.
+psychology	motivation	n	1	reason or desire to do something	Praise can boost a child's [motivation].
+psychology	personality	n	1	the qualities that form a person's character	She has a warm, outgoing [personality].
+psychology	cognition	n	2	mental processes of thinking and knowing	Sleep loss affects memory and [cognition].
+psychology	perception	n	2	way the mind interprets what the senses detect	Color [perception] changes in dim light.
+psychology	stimulus	n	2	something that causes a reaction	A loud noise is a strong [stimulus] for a baby.
+psychology	bias	n	2	unfair preference for or against something	The survey questions showed a clear [bias].
+psychology	extrovert	n	2	outgoing person who enjoys being with others	As an [extrovert], he loves big parties.	extro=outward|vert=turn
+psychology	reinforcement	n	2	reward that makes a behavior more likely	Positive [reinforcement] helped the dog learn quickly.
+psychology	denial	n	2	refusal to accept an unpleasant truth	He was in [denial] about his drinking problem.
+psychology	insomnia	n	2	inability to sleep	Stress at work gave her [insomnia].	in=not|somn=sleep|ia=condition
+psychology	compulsion	n	2	strong urge that is hard to resist	He felt a [compulsion] to check the lock again and again.
+psychology	self-esteem	n	2	confidence in one's own worth	Bullying can damage a child's [self-esteem].
+psychology	cognitive dissonance	n	3	discomfort from holding conflicting beliefs	Smokers who know the risks may feel [cognitive dissonance].
+psychology	catharsis	n	3	release of strong emotions	Writing the letter was a kind of [catharsis].
+psychology	schema	n	3	mental framework for understanding things	A child's [schema] for "dog" may include every four-legged animal.
+psychology	psychosomatic	adj	3	physical illness caused by the mind	His headaches were partly [psychosomatic].	psycho=mind|soma=body|tic=relating to
+psychology	neurosis	n	3	mild mental disorder marked by anxiety	Freud wrote at length about [neurosis].
+psychology	confabulation	n	3	filling memory gaps with invented details	[Confabulation] can occur after brain injury.
+psychology	anhedonia	n	3	inability to feel pleasure	[Anhedonia] is a common sign of depression.
+# --- linguistics (needs easy 9, medium 7, hard 4)
+linguistics	vocabulary	n	1	all the words a person knows	Reading widely builds your [vocabulary].
+linguistics	grammar	n	1	rules for forming words and sentences	German [grammar] has four cases.
+linguistics	accent	n	1	way of pronouncing typical of a region	She speaks with a Scottish [accent].
+linguistics	pronunciation	n	1	way a word is spoken	The [pronunciation] of "colonel" surprises learners.
+linguistics	translation	n	1	putting words into another language	The novel's English [translation] won a prize.
+linguistics	bilingual	adj	1	able to speak two languages	The children grew up [bilingual] in French and English.	bi=two|lingu=tongue|al=relating to
+linguistics	slang	n	1	very informal words used by a group	Teenage [slang] changes every few years.
+linguistics	vowel	n	1	speech sound made with an open mouth	English has five [vowel] letters but many more vowel sounds.
+linguistics	consonant	n	1	speech sound made by blocking the breath	The word "strength" begins with three [consonant] sounds.
+linguistics	phonetics	n	2	study of speech sounds	[Phonetics] uses special symbols for each sound.
+linguistics	intonation	n	2	rise and fall of the voice in speech	Rising [intonation] often signals a question.
+linguistics	homonym	n	2	word spelled or sounded like another but different in meaning	"Bank" is a [homonym] with two unrelated meanings.	homo=same|nym=name
+linguistics	connotation	n	2	feeling or idea suggested by a word	"Cheap" has a negative [connotation].
+linguistics	pidgin	n	2	simple mixed language for trade	Traders developed a [pidgin] to do business.
+linguistics	lingua franca	n	2	shared language between people of different languages	English is the [lingua franca] of air traffic control.
+linguistics	orthography	n	2	spelling system of a language	English [orthography] is famously irregular.	ortho=correct|graph=write|y=condition
+linguistics	diphthong	n	3	vowel sound that glides from one to another	The vowel in "boy" is a [diphthong].
+linguistics	glottal	adj	3	made in the throat at the vocal cords	Some speakers use a [glottal] stop in "water."
+linguistics	deixis	n	3	words whose meaning depends on context, like "here"	"Now" and "you" are examples of [deixis].
+linguistics	allophone	n	3	variant of a speech sound	The two "p" sounds in "paper" are each an [allophone] of one phoneme.
+# --- sociology (needs easy 8, medium 7, hard 5)
+sociology	community	n	1	group of people living in the same place	The whole [community] helped rebuild the school.
+sociology	discrimination	n	1	unfair treatment of a group	The law bans [discrimination] in hiring.
+sociology	poverty	n	1	state of being very poor	Millions still live in [poverty].
+sociology	curriculum	n	1	subjects taught in a school	Coding is now part of the national [curriculum].
+sociology	literacy	n	1	ability to read and write	Adult [literacy] has risen sharply.
+sociology	inequality	n	1	unfair difference between groups	Income [inequality] has grown in many countries.
+sociology	urbanization	n	1	growth of towns and cities	Rapid [urbanization] has crowded the capital.
+sociology	prejudice	n	1	unfair opinion formed without knowledge	She faced [prejudice] because of her accent.	pre=before|jud=judge|ice=act
+sociology	demographic	adj	2	relating to the structure of populations	[Demographic] change means fewer young workers.
+sociology	meritocracy	n	2	system in which ability earns success	The school claims to be a [meritocracy].
+sociology	ideology	n	2	set of political or social beliefs	The party's [ideology] favors small government.
+sociology	peer	n	2	person of the same age or status	Teenagers care deeply about each [peer] in their group.
+sociology	stereotype	n	2	fixed, oversimplified idea about a group	The film relies on a tired [stereotype] of scientists.
+sociology	alienation	n	2	feeling of being cut off from others	Factory work led to a sense of [alienation].
+sociology	social mobility	n	2	movement between social classes	Free education can increase [social mobility].
+sociology	anomie	n	3	breakdown of social norms and values	Durkheim linked [anomie] to rapid social change.
+sociology	habitus	n	3	habits and tastes shaped by one's background	Bourdieu argued that [habitus] shapes how we speak and dress.
+sociology	hegemony	n	3	dominance of one group's ideas over others	The empire's cultural [hegemony] lasted for centuries.
+sociology	gerontocracy	n	3	rule by old people	Critics called the council a [gerontocracy].	geronto=old man|cracy=rule
+sociology	credentialism	n	3	overemphasis on formal qualifications	[Credentialism] means many jobs now require a degree.
+# --- economics (needs easy 9, medium 5, hard 6)
+economics	inflation	n	1	general rise in prices	[Inflation] reduced the value of their savings.
+economics	budget	n	1	plan for spending money	The school's [budget] was cut by ten percent.
+economics	profit	n	1	money gained after costs are paid	The shop made a small [profit] last year.
+economics	investment	n	1	money put into something to gain more	Buying the machine was a good [investment].
+economics	unemployment	n	1	state of being without a job	[Unemployment] rose after the factory closed.
+economics	taxation	n	1	system of raising money through taxes	High [taxation] can discourage investment.
+economics	loan	n	1	money borrowed that must be paid back	She took out a [loan] to buy a car.
+economics	debt	n	1	money that is owed	They paid off their [debt] in five years.
+economics	currency	n	1	money used in a particular country	The euro is the [currency] of many European countries.
+economics	asset	n	2	something valuable that is owned	The house is the family's biggest [asset].
+economics	shareholder	n	2	person who owns shares in a company	Each [shareholder] can vote at the annual meeting.
+economics	interest rate	n	2	percentage charged for borrowing money	The bank raised its [interest rate] to slow inflation.
+economics	exchange rate	n	2	value of one currency in another	A weak [exchange rate] makes imports expensive.
+economics	entrepreneur	n	2	person who starts a business	The young [entrepreneur] opened three cafés.
+economics	arbitrage	n	3	profiting from price differences between markets	Traders used [arbitrage] to profit from the gap.
+economics	amortization	n	3	paying off a debt in regular installments	The loan's [amortization] runs over twenty years.
+economics	solvency	n	3	ability to pay all debts	Regulators checked the bank's [solvency].
+economics	quantitative easing	n	3	central bank buying assets to increase the money supply	[Quantitative easing] pushed interest rates even lower.
+economics	stagflation	n	3	high inflation combined with weak growth	The 1970s brought years of [stagflation].
+economics	externality	n	3	cost or benefit that affects people outside a deal	Pollution is a classic negative [externality].
+# --- politics (needs easy 4, medium 8, hard 8)
+politics	election	n	1	choosing representatives by voting	The [election] will be held in May.
+politics	democracy	n	1	government by the people through voting	[Democracy] depends on free and fair voting.	demo=people|cracy=rule
+politics	constitution	n	1	basic laws that set how a country is run	The [constitution] guarantees freedom of speech.
+politics	parliament	n	1	elected group that makes a country's laws	[Parliament] passed the bill by a large majority.
+politics	legislation	n	2	laws passed by a lawmaking body	New [legislation] protects workers' data.
+politics	diplomacy	n	2	managing relations between countries	Careful [diplomacy] prevented a war.
+politics	sanction	n	2	penalty against a country for breaking rules	The [sanction] banned trade in oil.
+politics	regime	n	2	government, especially a harsh one	The [regime] jailed its critics.
+politics	impeachment	n	2	formal charge against a public official	The [impeachment] trial lasted three weeks.
+politics	embargo	n	2	official ban on trade	An [embargo] stopped all arms sales to the country.
+politics	jurisdiction	n	2	official power to make legal decisions	The case is outside this court's [jurisdiction].	juris=law|dict=say|ion=act or state
+politics	constituency	n	2	area represented by an elected official	She has represented the [constituency] for twelve years.
+politics	filibuster	n	3	very long speech to delay a vote	The senator's [filibuster] lasted twenty-four hours.
+politics	gerrymandering	n	3	drawing voting districts to favor one party	[Gerrymandering] gave the party extra seats.
+politics	habeas corpus	n	3	right not to be held in prison without trial	The court upheld the principle of [habeas corpus].
+politics	subpoena	n	3	legal order to appear in court	The witness received a [subpoena] to testify.
+politics	plebiscite	n	3	direct vote by all citizens on a question	The border was decided by a [plebiscite].
+politics	oligarchy	n	3	rule by a small powerful group	Critics said the country had become an [oligarchy].	olig=few|archy=rule
+politics	injunction	n	3	court order to do or stop doing something	The judge issued an [injunction] against the strike.
+politics	tort	n	3	wrongful act that can lead to a civil lawsuit	Negligence is the most common [tort].
