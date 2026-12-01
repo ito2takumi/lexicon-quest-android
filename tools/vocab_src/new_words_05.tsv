@@ -1,0 +1,106 @@
+# New words for the diagnostic pool, batch 5 (SPEC 5.3). Self-written. The columns are the same as new_words_01.tsv.
+# --- meteorology (needs easy 5, medium 7, hard 8)
+meteorology	drought	n	1	long period with little or no rain	The [drought] dried up the village wells.
+meteorology	forecast	n	1	prediction of the weather	The [forecast] says it will rain tomorrow.	fore=before|cast=throw
+meteorology	hurricane	n	1	violent storm with very strong winds	The [hurricane] flooded the coastal towns.
+meteorology	thunderstorm	n	1	storm with thunder and lightning	A sudden [thunderstorm] stopped the match.
+meteorology	climate	n	1	usual weather of a place over many years	The region has a dry, warm [climate].
+meteorology	blizzard	n	2	severe snowstorm with strong winds	The [blizzard] closed every road in the valley.
+meteorology	hail	n	2	small balls of ice falling from clouds	[Hail] dented the cars in the parking lot.
+meteorology	drizzle	n	2	light fine rain	A cold [drizzle] fell all afternoon.
+meteorology	heatwave	n	2	period of unusually hot weather	The [heatwave] pushed temperatures above forty degrees.
+meteorology	jet stream	n	2	fast wind current high in the atmosphere	The [jet stream] steers storms across the Atlantic.
+meteorology	greenhouse effect	n	2	warming caused by gases trapping heat	The [greenhouse effect] keeps the earth warm enough for life.
+meteorology	dew	n	2	water drops that form on cool surfaces overnight	The grass was wet with [dew].
+meteorology	isobar	n	3	line on a map joining places of equal air pressure	Closely spaced lines on the chart, each an [isobar], mean strong winds.	iso=equal|bar=weight
+meteorology	adiabatic	adj	3	changing temperature without heat entering or leaving	Rising air cools by [adiabatic] expansion.
+meteorology	katabatic	adj	3	describing cold wind flowing down a slope	[Katabatic] winds roar down from the ice sheet.
+meteorology	troposphere	n	3	lowest layer of the atmosphere	Almost all weather happens in the [troposphere].
+meteorology	stratosphere	n	3	layer of the atmosphere above the troposphere	The ozone layer lies in the [stratosphere].
+meteorology	albedo	n	3	amount of sunlight a surface reflects	Fresh snow has a very high [albedo].
+meteorology	inversion	n	3	layer where air gets warmer with height	A temperature [inversion] trapped smog over the city.
+meteorology	cumulonimbus	n	3	tall cloud that brings thunderstorms	A towering [cumulonimbus] grew over the hills.
+# --- oceanography (needs easy 8, medium 6, hard 6)
+oceanography	reef	n	1	ridge of rock or coral near the sea surface	Divers explored the coral [reef].
+oceanography	current	n	1	steady flow of water in one direction	A strong [current] pulled the boat out to sea.
+oceanography	continent	n	1	one of the earth's large land masses	Africa is the second-largest [continent].
+oceanography	equator	n	1	imaginary line around the middle of the earth	Countries near the [equator] are hot all year.
+oceanography	lagoon	n	1	shallow lake separated from the sea	Flamingos feed in the salty [lagoon].
+oceanography	coastline	n	1	edge of the land along the sea	The [coastline] is dotted with small fishing villages.
+oceanography	harbor	n	1	sheltered water where ships can stay	Fishing boats crowded the [harbor].
+oceanography	iceberg	n	1	huge floating piece of ice	The ship struck an [iceberg] and sank.
+oceanography	trench	n	2	very deep narrow valley in the ocean floor	The Mariana [Trench] is the deepest place on earth.
+oceanography	upwelling	n	2	rising of cold, nutrient-rich water	[Upwelling] makes the coast rich in fish.
+oceanography	meridian	n	2	imaginary line from pole to pole	The prime [meridian] passes through Greenwich.
+oceanography	topography	n	2	shape and features of the land surface	The island's [topography] is rugged and steep.	topo=place|graph=write|y=condition
+oceanography	cartography	n	2	art of making maps	Satellites have transformed [cartography].
+oceanography	hemisphere	n	2	half of the earth	Australia is in the southern [hemisphere].	hemi=half|sphere=ball
+oceanography	bathymetry	n	3	measurement of ocean depth	Sonar [bathymetry] revealed an underwater volcano.
+oceanography	thermohaline	adj	3	driven by differences in heat and salt	[Thermohaline] circulation moves water around the globe.
+oceanography	littoral	adj	3	relating to the shore	[Littoral] zones are covered and uncovered by the tide.
+oceanography	abyssal	adj	3	relating to the deep ocean floor	Strange fish live on the [abyssal] plain.
+oceanography	gyre	n	3	large circular system of ocean currents	Plastic collects in the center of the [gyre].
+oceanography	benthic	adj	3	living on the sea floor	Crabs and worms are [benthic] animals.
+# --- agriculture (needs easy 6, medium 10, hard 4)
+agriculture	harvest	n	1	gathering of ripe crops	The grape [harvest] begins in September.
+agriculture	irrigation	n	1	supplying land with water through channels	[Irrigation] turned the desert into farmland.
+agriculture	crop	n	1	plant grown for food	Rice is the main [crop] in the region.
+agriculture	orchard	n	1	area of land planted with fruit trees	The apple [orchard] is in full bloom.
+agriculture	pasture	n	1	grassy land for grazing animals	The cows were moved to a fresh [pasture].
+agriculture	dairy	n	1	milk and foods made from milk	The farm produces [dairy] products such as cheese.
+agriculture	crop rotation	n	2	growing different crops in turn on the same land	[Crop rotation] keeps the soil healthy.
+agriculture	yield	n	2	amount of crop produced	New seeds doubled the [yield] of wheat.
+agriculture	silo	n	2	tall tower for storing grain	The [silo] was full after the harvest.
+agriculture	plow	v	2	turn over soil to prepare it for planting	Farmers [plow] the fields in early spring.
+agriculture	herbicide	n	2	chemical that kills weeds	The [herbicide] killed the weeds but not the corn.	herbi=plant|cide=killer
+agriculture	graze	v	2	eat grass in a field	Sheep [graze] on the hillside all summer.
+agriculture	sow	v	2	plant seeds in the ground	They [sow] the wheat in autumn.
+agriculture	agribusiness	n	2	farming run as a large industry	Small farms struggle to compete with [agribusiness].
+agriculture	granary	n	2	building for storing grain	Rats got into the [granary].
+agriculture	terracing	n	2	cutting hillsides into flat steps for farming	[Terracing] lets farmers grow rice on steep slopes.
+agriculture	agronomy	n	3	science of soil and crop production	She studied [agronomy] to improve local farming.	agro=field|nomy=law
+agriculture	husbandry	n	3	care and breeding of farm animals	Good animal [husbandry] reduces disease.
+agriculture	hydroponics	n	3	growing plants in water instead of soil	The lettuce is grown by [hydroponics].	hydro=water|ponics=work
+agriculture	silage	n	3	grass stored and fermented as winter feed	The cows eat [silage] during the winter.
+# --- arts (needs easy 10, medium 4, hard 6)
+arts	sculpture	n	1	art of making figures from stone, metal or wood	The [sculpture] stands in the town square.
+arts	portrait	n	1	painting or photo of a person	A [portrait] of the queen hangs in the hall.
+arts	landscape	n	1	picture of natural scenery	The [landscape] shows mountains at sunset.
+arts	novel	n	1	long written story	Her first [novel] became a bestseller.
+arts	poetry	n	1	writing arranged in lines with rhythm	He reads [poetry] aloud every evening.
+arts	melody	n	1	tune in a piece of music	The [melody] was simple and easy to sing.
+arts	rhythm	n	1	regular pattern of beats	Drums set the [rhythm] of the dance.
+arts	metaphor	n	1	describing something as if it were something else	"Time is a thief" is a [metaphor].
+arts	tragedy	n	1	serious play with a sad ending	Hamlet is Shakespeare's best-known [tragedy].
+arts	canvas	n	1	strong cloth used for painting on	She stretched the [canvas] over a wooden frame.
+arts	genre	n	2	category of art, music or writing	Science fiction is her favorite [genre].
+arts	palette	n	2	range of colors used by an artist	The painter used a soft [palette] of blues and grays.
+arts	sonata	n	2	piece of music for one or two instruments	She played a Mozart [sonata] on the piano.
+arts	still life	n	2	painting of objects such as fruit or flowers	The [still life] shows a bowl of lemons.
+arts	chiaroscuro	n	3	strong contrast of light and dark in art	Caravaggio was a master of [chiaroscuro].
+arts	impasto	n	3	thickly applied paint	Van Gogh's [impasto] gives his skies texture.
+arts	leitmotif	n	3	recurring theme linked to a character or idea	Each hero has a musical [leitmotif].
+arts	denouement	n	3	final part of a story where things are resolved	The novel's [denouement] reveals the killer.
+arts	pentameter	n	3	line of verse with five beats	Shakespeare wrote mostly in iambic [pentameter].	penta=five|meter=measure
+arts	ekphrasis	n	3	vivid description of a work of art in writing	Keats's poem on a Greek urn is a famous [ekphrasis].
+# --- history (needs easy 7, medium 7, hard 6)
+history	revolution	n	1	overthrow of a government by force	The [revolution] ended the rule of the king.
+history	civilization	n	1	advanced society with cities and writing	Ancient Egypt was a great [civilization].
+history	medieval	adj	1	relating to the Middle Ages	The town still has its [medieval] walls.
+history	archive	n	1	collection of historical records	The letters are kept in the national [archive].
+history	chronicle	n	1	written record of events in time order	A monk wrote the [chronicle] of the war.	chron=time|icle=small
+history	independence	n	1	freedom from outside control	The colony won its [independence] in 1960.
+history	conquest	n	1	taking control of land by force	The Norman [conquest] changed the English language.
+history	renaissance	n	2	revival of art and learning in Europe	Florence was the center of the [Renaissance].
+history	aristocracy	n	2	highest social class, usually nobles	The [aristocracy] owned most of the land.	aristo=best|cracy=rule
+history	serf	n	2	farm worker bound to a lord's land	A [serf] could not leave the estate without permission.
+history	guild	n	2	medieval association of craftsmen	The weavers' [guild] set prices and standards.
+history	abolition	n	2	official ending of a system or law	The [abolition] of slavery took decades of campaigning.
+history	treason	n	2	crime of betraying one's country	He was executed for [treason].
+history	reformation	n	2	sixteenth-century split from the Catholic Church	The [Reformation] divided Europe along religious lines.
+history	iconoclasm	n	3	destruction of religious images	A wave of [iconoclasm] stripped the churches bare.
+history	theocracy	n	3	government by religious leaders	The state was a [theocracy] ruled by priests.	theo=god|cracy=rule
+history	suzerainty	n	3	control of one state over another's foreign affairs	The kingdom accepted the emperor's [suzerainty].
+history	apostasy	n	3	abandoning one's religious faith	In some states, [apostasy] was once punished by death.
+history	manorialism	n	3	medieval system of estates worked by peasants	[Manorialism] tied peasants to the lord's estate.
+history	vassal	n	3	person or state that owes loyalty to a lord	The duke was a [vassal] of the king.

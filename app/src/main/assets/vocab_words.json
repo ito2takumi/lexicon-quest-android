@@ -17125,6 +17125,1465 @@
       "inDiagnosticPool": true,
       "ipa": "ɛnˈtæblətʃɚ",
       "breakdown": null
+    },
+    {
+      "id": "wd_drought",
+      "headword": "drought",
+      "pos": "noun",
+      "definition": "long period with little or no rain",
+      "example": "The [drought] dried up the village wells.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "draʊt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_forecast",
+      "headword": "forecast",
+      "pos": "noun",
+      "definition": "prediction of the weather",
+      "example": "The [forecast] says it will rain tomorrow.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈfɔrˌkæst",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "fore",
+            "meaning": "before",
+            "elementId": "el_fore"
+          },
+          {
+            "text": "cast",
+            "meaning": "throw",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_hurricane",
+      "headword": "hurricane",
+      "pos": "noun",
+      "definition": "violent storm with very strong winds",
+      "example": "The [hurricane] flooded the coastal towns.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhɝəˌkeɪn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_thunderstorm",
+      "headword": "thunderstorm",
+      "pos": "noun",
+      "definition": "storm with thunder and lightning",
+      "example": "A sudden [thunderstorm] stopped the match.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈθʌndɚˌstɔrm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_climate",
+      "headword": "climate",
+      "pos": "noun",
+      "definition": "usual weather of a place over many years",
+      "example": "The region has a dry, warm [climate].",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈklaɪmət",
+      "breakdown": null
+    },
+    {
+      "id": "wd_blizzard",
+      "headword": "blizzard",
+      "pos": "noun",
+      "definition": "severe snowstorm with strong winds",
+      "example": "The [blizzard] closed every road in the valley.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈblɪzɚd",
+      "breakdown": null
+    },
+    {
+      "id": "wd_hail",
+      "headword": "hail",
+      "pos": "noun",
+      "definition": "small balls of ice falling from clouds",
+      "example": "[Hail] dented the cars in the parking lot.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "heɪl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_drizzle",
+      "headword": "drizzle",
+      "pos": "noun",
+      "definition": "light fine rain",
+      "example": "A cold [drizzle] fell all afternoon.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈdrɪzəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_heatwave",
+      "headword": "heatwave",
+      "pos": "noun",
+      "definition": "period of unusually hot weather",
+      "example": "The [heatwave] pushed temperatures above forty degrees.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhitˌweɪv",
+      "breakdown": null
+    },
+    {
+      "id": "wd_jet_stream",
+      "headword": "jet stream",
+      "pos": "noun",
+      "definition": "fast wind current high in the atmosphere",
+      "example": "The [jet stream] steers storms across the Atlantic.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "dʒɛt strim",
+      "breakdown": null
+    },
+    {
+      "id": "wd_greenhouse_effect",
+      "headword": "greenhouse effect",
+      "pos": "noun",
+      "definition": "warming caused by gases trapping heat",
+      "example": "The [greenhouse effect] keeps the earth warm enough for life.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɡrinˌhaʊs ɪˈfɛkt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_dew",
+      "headword": "dew",
+      "pos": "noun",
+      "definition": "water drops that form on cool surfaces overnight",
+      "example": "The grass was wet with [dew].",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "du",
+      "breakdown": null
+    },
+    {
+      "id": "wd_isobar",
+      "headword": "isobar",
+      "pos": "noun",
+      "definition": "line on a map joining places of equal air pressure",
+      "example": "Closely spaced lines on the chart, each an [isobar], mean strong winds.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈaɪsəˌbɑr",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "iso",
+            "meaning": "equal",
+            "elementId": null
+          },
+          {
+            "text": "bar",
+            "meaning": "weight",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_adiabatic",
+      "headword": "adiabatic",
+      "pos": "adj",
+      "definition": "changing temperature without heat entering or leaving",
+      "example": "Rising air cools by [adiabatic] expansion.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌeɪdiəˈbætɪk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_katabatic",
+      "headword": "katabatic",
+      "pos": "adj",
+      "definition": "describing cold wind flowing down a slope",
+      "example": "[Katabatic] winds roar down from the ice sheet.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌkætəˈbætɪk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_troposphere",
+      "headword": "troposphere",
+      "pos": "noun",
+      "definition": "lowest layer of the atmosphere",
+      "example": "Almost all weather happens in the [troposphere].",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtroʊpəˌsfɪr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_stratosphere",
+      "headword": "stratosphere",
+      "pos": "noun",
+      "definition": "layer of the atmosphere above the troposphere",
+      "example": "The ozone layer lies in the [stratosphere].",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈstrætəˌsfɪr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_albedo",
+      "headword": "albedo",
+      "pos": "noun",
+      "definition": "amount of sunlight a surface reflects",
+      "example": "Fresh snow has a very high [albedo].",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ælˈbidoʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_inversion",
+      "headword": "inversion",
+      "pos": "noun",
+      "definition": "layer where air gets warmer with height",
+      "example": "A temperature [inversion] trapped smog over the city.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnˈvɝʒən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_cumulonimbus",
+      "headword": "cumulonimbus",
+      "pos": "noun",
+      "definition": "tall cloud that brings thunderstorms",
+      "example": "A towering [cumulonimbus] grew over the hills.",
+      "etymology": null,
+      "domain": "meteorology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌkjumjəloʊˈnɪmbəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_reef",
+      "headword": "reef",
+      "pos": "noun",
+      "definition": "ridge of rock or coral near the sea surface",
+      "example": "Divers explored the coral [reef].",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "rif",
+      "breakdown": null
+    },
+    {
+      "id": "wd_current",
+      "headword": "current",
+      "pos": "noun",
+      "definition": "steady flow of water in one direction",
+      "example": "A strong [current] pulled the boat out to sea.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɝənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_continent",
+      "headword": "continent",
+      "pos": "noun",
+      "definition": "one of the earth's large land masses",
+      "example": "Africa is the second-largest [continent].",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɑntənənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_equator",
+      "headword": "equator",
+      "pos": "noun",
+      "definition": "imaginary line around the middle of the earth",
+      "example": "Countries near the [equator] are hot all year.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ɪˈkweɪtɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_lagoon",
+      "headword": "lagoon",
+      "pos": "noun",
+      "definition": "shallow lake separated from the sea",
+      "example": "Flamingos feed in the salty [lagoon].",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ləˈɡun",
+      "breakdown": null
+    },
+    {
+      "id": "wd_coastline",
+      "headword": "coastline",
+      "pos": "noun",
+      "definition": "edge of the land along the sea",
+      "example": "The [coastline] is dotted with small fishing villages.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkoʊstˌlaɪn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_harbor",
+      "headword": "harbor",
+      "pos": "noun",
+      "definition": "sheltered water where ships can stay",
+      "example": "Fishing boats crowded the [harbor].",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhɑrbɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_iceberg",
+      "headword": "iceberg",
+      "pos": "noun",
+      "definition": "huge floating piece of ice",
+      "example": "The ship struck an [iceberg] and sank.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈaɪsbɚɡ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_trench",
+      "headword": "trench",
+      "pos": "noun",
+      "definition": "very deep narrow valley in the ocean floor",
+      "example": "The Mariana [Trench] is the deepest place on earth.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "trɛntʃ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_upwelling",
+      "headword": "upwelling",
+      "pos": "noun",
+      "definition": "rising of cold, nutrient-rich water",
+      "example": "[Upwelling] makes the coast rich in fish.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈʌpˌwɛlɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_meridian",
+      "headword": "meridian",
+      "pos": "noun",
+      "definition": "imaginary line from pole to pole",
+      "example": "The prime [meridian] passes through Greenwich.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "mɚˈɪdiən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_topography",
+      "headword": "topography",
+      "pos": "noun",
+      "definition": "shape and features of the land surface",
+      "example": "The island's [topography] is rugged and steep.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "təˈpɑɡrəfi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "topo",
+            "meaning": "place",
+            "elementId": null
+          },
+          {
+            "text": "graph",
+            "meaning": "write",
+            "elementId": "el_graph"
+          },
+          {
+            "text": "y",
+            "meaning": "condition",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_cartography",
+      "headword": "cartography",
+      "pos": "noun",
+      "definition": "art of making maps",
+      "example": "Satellites have transformed [cartography].",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "kɑrˈtɑɡrəfi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_hemisphere",
+      "headword": "hemisphere",
+      "pos": "noun",
+      "definition": "half of the earth",
+      "example": "Australia is in the southern [hemisphere].",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhɛmɪˌsfɪr",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "hemi",
+            "meaning": "half",
+            "elementId": null
+          },
+          {
+            "text": "sphere",
+            "meaning": "ball",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_bathymetry",
+      "headword": "bathymetry",
+      "pos": "noun",
+      "definition": "measurement of ocean depth",
+      "example": "Sonar [bathymetry] revealed an underwater volcano.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "bəˈθɪmətri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_thermohaline",
+      "headword": "thermohaline",
+      "pos": "adj",
+      "definition": "driven by differences in heat and salt",
+      "example": "[Thermohaline] circulation moves water around the globe.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌθɝmoʊˈheɪlaɪn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_littoral",
+      "headword": "littoral",
+      "pos": "adj",
+      "definition": "relating to the shore",
+      "example": "[Littoral] zones are covered and uncovered by the tide.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlɪtɚəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_abyssal",
+      "headword": "abyssal",
+      "pos": "adj",
+      "definition": "relating to the deep ocean floor",
+      "example": "Strange fish live on the [abyssal] plain.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "əˈbɪsəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_gyre",
+      "headword": "gyre",
+      "pos": "noun",
+      "definition": "large circular system of ocean currents",
+      "example": "Plastic collects in the center of the [gyre].",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "dʒaɪr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_benthic",
+      "headword": "benthic",
+      "pos": "adj",
+      "definition": "living on the sea floor",
+      "example": "Crabs and worms are [benthic] animals.",
+      "etymology": null,
+      "domain": "oceanography",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbɛnθɪk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_harvest",
+      "headword": "harvest",
+      "pos": "noun",
+      "definition": "gathering of ripe crops",
+      "example": "The grape [harvest] begins in September.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhɑrvəst",
+      "breakdown": null
+    },
+    {
+      "id": "wd_irrigation",
+      "headword": "irrigation",
+      "pos": "noun",
+      "definition": "supplying land with water through channels",
+      "example": "[Irrigation] turned the desert into farmland.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪrəˈɡeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_crop",
+      "headword": "crop",
+      "pos": "noun",
+      "definition": "plant grown for food",
+      "example": "Rice is the main [crop] in the region.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "krɑp",
+      "breakdown": null
+    },
+    {
+      "id": "wd_orchard",
+      "headword": "orchard",
+      "pos": "noun",
+      "definition": "area of land planted with fruit trees",
+      "example": "The apple [orchard] is in full bloom.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɔrtʃɚd",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pasture",
+      "headword": "pasture",
+      "pos": "noun",
+      "definition": "grassy land for grazing animals",
+      "example": "The cows were moved to a fresh [pasture].",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpæstʃɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_dairy",
+      "headword": "dairy",
+      "pos": "noun",
+      "definition": "milk and foods made from milk",
+      "example": "The farm produces [dairy] products such as cheese.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈdɛri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_crop_rotation",
+      "headword": "crop rotation",
+      "pos": "noun",
+      "definition": "growing different crops in turn on the same land",
+      "example": "[Crop rotation] keeps the soil healthy.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "krɑp roʊˈteɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_yield",
+      "headword": "yield",
+      "pos": "noun",
+      "definition": "amount of crop produced",
+      "example": "New seeds doubled the [yield] of wheat.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "jild",
+      "breakdown": null
+    },
+    {
+      "id": "wd_silo",
+      "headword": "silo",
+      "pos": "noun",
+      "definition": "tall tower for storing grain",
+      "example": "The [silo] was full after the harvest.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsaɪloʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_plow",
+      "headword": "plow",
+      "pos": "verb",
+      "definition": "turn over soil to prepare it for planting",
+      "example": "Farmers [plow] the fields in early spring.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "plaʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_herbicide",
+      "headword": "herbicide",
+      "pos": "noun",
+      "definition": "chemical that kills weeds",
+      "example": "The [herbicide] killed the weeds but not the corn.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhɝbɪˌsaɪd",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "herbi",
+            "meaning": "plant",
+            "elementId": null
+          },
+          {
+            "text": "cide",
+            "meaning": "killer",
+            "elementId": "el_cide"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_graze",
+      "headword": "graze",
+      "pos": "verb",
+      "definition": "eat grass in a field",
+      "example": "Sheep [graze] on the hillside all summer.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ɡreɪz",
+      "breakdown": null
+    },
+    {
+      "id": "wd_sow",
+      "headword": "sow",
+      "pos": "verb",
+      "definition": "plant seeds in the ground",
+      "example": "They [sow] the wheat in autumn.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "saʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_agribusiness",
+      "headword": "agribusiness",
+      "pos": "noun",
+      "definition": "farming run as a large industry",
+      "example": "Small farms struggle to compete with [agribusiness].",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈæɡrəˌbɪznəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_granary",
+      "headword": "granary",
+      "pos": "noun",
+      "definition": "building for storing grain",
+      "example": "Rats got into the [granary].",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɡreɪnəri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_terracing",
+      "headword": "terracing",
+      "pos": "noun",
+      "definition": "cutting hillsides into flat steps for farming",
+      "example": "[Terracing] lets farmers grow rice on steep slopes.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtɛrəsɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_agronomy",
+      "headword": "agronomy",
+      "pos": "noun",
+      "definition": "science of soil and crop production",
+      "example": "She studied [agronomy] to improve local farming.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "əˈɡrɑnəˌmɪ",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "agro",
+            "meaning": "field",
+            "elementId": null
+          },
+          {
+            "text": "nomy",
+            "meaning": "law",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_husbandry",
+      "headword": "husbandry",
+      "pos": "noun",
+      "definition": "care and breeding of farm animals",
+      "example": "Good animal [husbandry] reduces disease.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhʌzbəndri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_hydroponics",
+      "headword": "hydroponics",
+      "pos": "noun",
+      "definition": "growing plants in water instead of soil",
+      "example": "The lettuce is grown by [hydroponics].",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌhaɪdrəˈpɑnɪks",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "hydro",
+            "meaning": "water",
+            "elementId": null
+          },
+          {
+            "text": "ponics",
+            "meaning": "work",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_silage",
+      "headword": "silage",
+      "pos": "noun",
+      "definition": "grass stored and fermented as winter feed",
+      "example": "The cows eat [silage] during the winter.",
+      "etymology": null,
+      "domain": "agriculture",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsaɪlɪdʒ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_sculpture",
+      "headword": "sculpture",
+      "pos": "noun",
+      "definition": "art of making figures from stone, metal or wood",
+      "example": "The [sculpture] stands in the town square.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈskʌlptʃɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_portrait",
+      "headword": "portrait",
+      "pos": "noun",
+      "definition": "painting or photo of a person",
+      "example": "A [portrait] of the queen hangs in the hall.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɔrtrət",
+      "breakdown": null
+    },
+    {
+      "id": "wd_landscape",
+      "headword": "landscape",
+      "pos": "noun",
+      "definition": "picture of natural scenery",
+      "example": "The [landscape] shows mountains at sunset.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlændˌskeɪp",
+      "breakdown": null
+    },
+    {
+      "id": "wd_novel",
+      "headword": "novel",
+      "pos": "noun",
+      "definition": "long written story",
+      "example": "Her first [novel] became a bestseller.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈnɑvəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_poetry",
+      "headword": "poetry",
+      "pos": "noun",
+      "definition": "writing arranged in lines with rhythm",
+      "example": "He reads [poetry] aloud every evening.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpoʊətri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_melody",
+      "headword": "melody",
+      "pos": "noun",
+      "definition": "tune in a piece of music",
+      "example": "The [melody] was simple and easy to sing.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmɛlədi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_rhythm",
+      "headword": "rhythm",
+      "pos": "noun",
+      "definition": "regular pattern of beats",
+      "example": "Drums set the [rhythm] of the dance.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈrɪðəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_metaphor",
+      "headword": "metaphor",
+      "pos": "noun",
+      "definition": "describing something as if it were something else",
+      "example": "\"Time is a thief\" is a [metaphor].",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmɛtəfɔr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_tragedy",
+      "headword": "tragedy",
+      "pos": "noun",
+      "definition": "serious play with a sad ending",
+      "example": "Hamlet is Shakespeare's best-known [tragedy].",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtrædʒədi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_canvas",
+      "headword": "canvas",
+      "pos": "noun",
+      "definition": "strong cloth used for painting on",
+      "example": "She stretched the [canvas] over a wooden frame.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkænvəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_genre",
+      "headword": "genre",
+      "pos": "noun",
+      "definition": "category of art, music or writing",
+      "example": "Science fiction is her favorite [genre].",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈʒɑnrə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_palette",
+      "headword": "palette",
+      "pos": "noun",
+      "definition": "range of colors used by an artist",
+      "example": "The painter used a soft [palette] of blues and grays.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpælət",
+      "breakdown": null
+    },
+    {
+      "id": "wd_sonata",
+      "headword": "sonata",
+      "pos": "noun",
+      "definition": "piece of music for one or two instruments",
+      "example": "She played a Mozart [sonata] on the piano.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "səˈnɑtə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_still_life",
+      "headword": "still life",
+      "pos": "noun",
+      "definition": "painting of objects such as fruit or flowers",
+      "example": "The [still life] shows a bowl of lemons.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "stɪl laɪf",
+      "breakdown": null
+    },
+    {
+      "id": "wd_chiaroscuro",
+      "headword": "chiaroscuro",
+      "pos": "noun",
+      "definition": "strong contrast of light and dark in art",
+      "example": "Caravaggio was a master of [chiaroscuro].",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "kiˌɑrəˈskjʊroʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_impasto",
+      "headword": "impasto",
+      "pos": "noun",
+      "definition": "thickly applied paint",
+      "example": "Van Gogh's [impasto] gives his skies texture.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ɪmˈpɑstoʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_leitmotif",
+      "headword": "leitmotif",
+      "pos": "noun",
+      "definition": "recurring theme linked to a character or idea",
+      "example": "Each hero has a musical [leitmotif].",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈlaɪtmoʊˌtif",
+      "breakdown": null
+    },
+    {
+      "id": "wd_denouement",
+      "headword": "denouement",
+      "pos": "noun",
+      "definition": "final part of a story where things are resolved",
+      "example": "The novel's [denouement] reveals the killer.",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌdeɪˌnuˈmɑn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pentameter",
+      "headword": "pentameter",
+      "pos": "noun",
+      "definition": "line of verse with five beats",
+      "example": "Shakespeare wrote mostly in iambic [pentameter].",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "pɛnˈtæmətɚ",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "penta",
+            "meaning": "five",
+            "elementId": null
+          },
+          {
+            "text": "meter",
+            "meaning": "measure",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_ekphrasis",
+      "headword": "ekphrasis",
+      "pos": "noun",
+      "definition": "vivid description of a work of art in writing",
+      "example": "Keats's poem on a Greek urn is a famous [ekphrasis].",
+      "etymology": null,
+      "domain": "arts",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɛkfrəsɪs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_revolution",
+      "headword": "revolution",
+      "pos": "noun",
+      "definition": "overthrow of a government by force",
+      "example": "The [revolution] ended the rule of the king.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌrɛvəˈluʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_civilization",
+      "headword": "civilization",
+      "pos": "noun",
+      "definition": "advanced society with cities and writing",
+      "example": "Ancient Egypt was a great [civilization].",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌsɪvəlɪˈzeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_medieval",
+      "headword": "medieval",
+      "pos": "adj",
+      "definition": "relating to the Middle Ages",
+      "example": "The town still has its [medieval] walls.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "mɪˈdivəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_archive",
+      "headword": "archive",
+      "pos": "noun",
+      "definition": "collection of historical records",
+      "example": "The letters are kept in the national [archive].",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɑrˌkaɪv",
+      "breakdown": null
+    },
+    {
+      "id": "wd_chronicle",
+      "headword": "chronicle",
+      "pos": "noun",
+      "definition": "written record of events in time order",
+      "example": "A monk wrote the [chronicle] of the war.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkrɑnɪkəl",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "chron",
+            "meaning": "time",
+            "elementId": null
+          },
+          {
+            "text": "icle",
+            "meaning": "small",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_independence",
+      "headword": "independence",
+      "pos": "noun",
+      "definition": "freedom from outside control",
+      "example": "The colony won its [independence] in 1960.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪndɪˈpɛndəns",
+      "breakdown": null
+    },
+    {
+      "id": "wd_conquest",
+      "headword": "conquest",
+      "pos": "noun",
+      "definition": "taking control of land by force",
+      "example": "The Norman [conquest] changed the English language.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɑŋkwɛst",
+      "breakdown": null
+    },
+    {
+      "id": "wd_renaissance",
+      "headword": "renaissance",
+      "pos": "noun",
+      "definition": "revival of art and learning in Europe",
+      "example": "Florence was the center of the [Renaissance].",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌrɛnəˈsɑns",
+      "breakdown": null
+    },
+    {
+      "id": "wd_aristocracy",
+      "headword": "aristocracy",
+      "pos": "noun",
+      "definition": "highest social class, usually nobles",
+      "example": "The [aristocracy] owned most of the land.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɛrəˈstɑkrəsi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "aristo",
+            "meaning": "best",
+            "elementId": null
+          },
+          {
+            "text": "cracy",
+            "meaning": "rule",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_serf",
+      "headword": "serf",
+      "pos": "noun",
+      "definition": "farm worker bound to a lord's land",
+      "example": "A [serf] could not leave the estate without permission.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "sɝf",
+      "breakdown": null
+    },
+    {
+      "id": "wd_guild",
+      "headword": "guild",
+      "pos": "noun",
+      "definition": "medieval association of craftsmen",
+      "example": "The weavers' [guild] set prices and standards.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ɡɪld",
+      "breakdown": null
+    },
+    {
+      "id": "wd_abolition",
+      "headword": "abolition",
+      "pos": "noun",
+      "definition": "official ending of a system or law",
+      "example": "The [abolition] of slavery took decades of campaigning.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌæbəˈlɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_treason",
+      "headword": "treason",
+      "pos": "noun",
+      "definition": "crime of betraying one's country",
+      "example": "He was executed for [treason].",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtrizən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_reformation",
+      "headword": "reformation",
+      "pos": "noun",
+      "definition": "sixteenth-century split from the Catholic Church",
+      "example": "The [Reformation] divided Europe along religious lines.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌrɛfɚˈmeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_iconoclasm",
+      "headword": "iconoclasm",
+      "pos": "noun",
+      "definition": "destruction of religious images",
+      "example": "A wave of [iconoclasm] stripped the churches bare.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌaɪˈkɑnəˌklæzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_theocracy",
+      "headword": "theocracy",
+      "pos": "noun",
+      "definition": "government by religious leaders",
+      "example": "The state was a [theocracy] ruled by priests.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "θiˈɑkrəsi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "theo",
+            "meaning": "god",
+            "elementId": null
+          },
+          {
+            "text": "cracy",
+            "meaning": "rule",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_suzerainty",
+      "headword": "suzerainty",
+      "pos": "noun",
+      "definition": "control of one state over another's foreign affairs",
+      "example": "The kingdom accepted the emperor's [suzerainty].",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsuzərənti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_apostasy",
+      "headword": "apostasy",
+      "pos": "noun",
+      "definition": "abandoning one's religious faith",
+      "example": "In some states, [apostasy] was once punished by death.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "əˈpɑstəsi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_manorialism",
+      "headword": "manorialism",
+      "pos": "noun",
+      "definition": "medieval system of estates worked by peasants",
+      "example": "[Manorialism] tied peasants to the lord's estate.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "məˈnɔriəˌlɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_vassal",
+      "headword": "vassal",
+      "pos": "noun",
+      "definition": "person or state that owes loyalty to a lord",
+      "example": "The duke was a [vassal] of the king.",
+      "etymology": null,
+      "domain": "history",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈvæsəl",
+      "breakdown": null
     }
   ]
 }
