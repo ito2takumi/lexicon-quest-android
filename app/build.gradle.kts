@@ -3,6 +3,32 @@ plugins {
   alias(libs.plugins.kotlin.compose)
 }
 
+/** Copy bundled data license texts into assets (SPEC 5.7, 9). The source is only third_party/ */
+abstract class CopyLicenseTexts : DefaultTask() {
+  @get:InputFile
+  abstract val cmudictLicense: RegularFileProperty
+
+  @get:OutputDirectory
+  abstract val outputDir: DirectoryProperty
+
+  @TaskAction
+  fun copy() {
+    val dir = outputDir.get().asFile
+    dir.mkdirs()
+    cmudictLicense.get().asFile.copyTo(File(dir, "license_cmudict.txt"), overwrite = true)
+  }
+}
+
+val copyLicenseTexts = tasks.register<CopyLicenseTexts>("copyLicenseTexts") {
+  cmudictLicense.set(rootProject.layout.projectDirectory.file("third_party/cmudict/LICENSE"))
+}
+
+androidComponents {
+  onVariants { variant ->
+    variant.sources.assets?.addGeneratedSourceDirectory(copyLicenseTexts, CopyLicenseTexts::outputDir)
+  }
+}
+
 android {
   namespace = "io.github.ito2takumi.lexiconquest"
   compileSdk {
@@ -34,6 +60,7 @@ dependencies {
   implementation(project(":data"))
   implementation(project(":designsystem"))
   implementation(project(":feature-components"))
+  implementation(project(":feature-vocab"))
   implementation(libs.androidx.lifecycle.viewmodel.compose)
   implementation(libs.androidx.lifecycle.runtime.compose)
 

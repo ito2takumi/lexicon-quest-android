@@ -12,6 +12,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -23,9 +25,12 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 
 private val Shape = RoundedCornerShape(16.dp)
 
@@ -128,5 +133,60 @@ fun LqProgressBar(fraction: Float, modifier: Modifier = Modifier, color: Color =
             Modifier.fillMaxWidth(fraction.coerceIn(0f, 1f)).height(16.dp)
                 .clip(RoundedCornerShape(8.dp)).background(color),
         )
+    }
+}
+
+/** List tile: icon + title + subtitle (+ progress dots). Used for units and packs */
+@Composable
+fun LqTile(
+    icon: String,
+    title: String,
+    subtitle: String,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    iconColor: Color = LqTheme.colors.accent,
+    iconEdge: Color = LqTheme.colors.accentDark,
+    enabled: Boolean = true,
+    dots: Int? = null,
+    dotsTotal: Int = 5,
+) {
+    val lq = LqTheme.colors
+    RaisedSurface(
+        onClick = onClick, color = lq.surfaceRaised, edgeColor = lq.border, borderColor = lq.border,
+        modifier = modifier, enabled = enabled, contentAlignment = Alignment.CenterStart,
+    ) {
+        androidx.compose.foundation.layout.Row(
+            Modifier.fillMaxWidth().padding(12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            RaisedSurface(
+                onClick = null,
+                color = if (enabled) iconColor else lq.border,
+                edgeColor = if (enabled) iconEdge else lq.border,
+                modifier = Modifier.size(52.dp),
+            ) { Text(icon, fontSize = 26.sp) }
+            androidx.compose.foundation.layout.Spacer(Modifier.width(14.dp))
+            androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
+                Text(title, style = MaterialTheme.typography.titleMedium,
+                    color = if (enabled) MaterialTheme.colorScheme.onSurface else lq.muted)
+                Text(subtitle, style = MaterialTheme.typography.bodySmall, color = lq.muted)
+                if (dots != null && dotsTotal > 0) LqDots(dots, dotsTotal)
+            }
+        }
+    }
+}
+
+/** Progress dots (filled = done) */
+@Composable
+fun LqDots(filled: Int, total: Int, modifier: Modifier = Modifier) {
+    androidx.compose.foundation.layout.Row(
+        modifier.padding(top = 6.dp)
+            .semantics { contentDescription = "$filled of $total" },
+        horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(5.dp),
+    ) {
+        repeat(total) { k ->
+            Box(Modifier.size(10.dp).clip(androidx.compose.foundation.shape.CircleShape)
+                .background(if (k < filled) LqPalette.Yellow else LqTheme.colors.border))
+        }
     }
 }

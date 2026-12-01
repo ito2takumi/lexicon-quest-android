@@ -11,11 +11,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
-import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
+import io.github.ito2takumi.lexiconquest.core.vocab.PackEntry
 import io.github.ito2takumi.lexiconquest.feature.components.ComponentsHomeScreen
 import io.github.ito2takumi.lexiconquest.feature.components.ComponentsHomeViewModel
 import io.github.ito2takumi.lexiconquest.feature.components.GlossaryScreen
@@ -23,6 +24,18 @@ import io.github.ito2takumi.lexiconquest.feature.components.GlossaryViewModel
 import io.github.ito2takumi.lexiconquest.feature.components.LessonRequest
 import io.github.ito2takumi.lexiconquest.feature.components.LessonScreen
 import io.github.ito2takumi.lexiconquest.feature.components.LessonViewModel
+import io.github.ito2takumi.lexiconquest.feature.vocab.DiagnosticImportScreen
+import io.github.ito2takumi.lexiconquest.feature.vocab.DiagnosticImportViewModel
+import io.github.ito2takumi.lexiconquest.feature.vocab.PackScreen
+import io.github.ito2takumi.lexiconquest.feature.vocab.StudyScreen
+import io.github.ito2takumi.lexiconquest.feature.vocab.VocabDataViewModel
+import io.github.ito2takumi.lexiconquest.feature.vocab.VocabHomeScreen
+import io.github.ito2takumi.lexiconquest.feature.vocab.VocabHomeViewModel
+import io.github.ito2takumi.lexiconquest.feature.vocab.VocabLessonRequest
+import io.github.ito2takumi.lexiconquest.feature.vocab.VocabLessonScreen
+import io.github.ito2takumi.lexiconquest.feature.vocab.VocabLessonViewModel
+import io.github.ito2takumi.lexiconquest.feature.vocab.WordBankScreen
+import io.github.ito2takumi.lexiconquest.feature.vocab.WordBankViewModel
 
 /** Screens. A simple back stack (a navigation library will be considered once there are more screens). */
 sealed interface Route {
@@ -32,18 +45,31 @@ sealed interface Route {
 
     /** [id] differs on every start, so each try gets its own ViewModel */
     data class Lesson(val request: LessonRequest, val id: Long) : Route
+
+    data object Vocab : Route
+    data class VocabPack(val pack: PackEntry) : Route
+    data class VocabStudy(val pack: PackEntry, val lessonIndex: Int) : Route
+    data class VocabLesson(val request: VocabLessonRequest, val id: Long) : Route
+    data object WordBank : Route
+    data object Diagnostic : Route
+    data object Licenses : Route
 }
 
 @Composable
 fun AppNavigation(container: AppContainer) {
     val stack = remember { mutableStateListOf<Route>(Route.Hub) }
-    var nextLessonId by rememberSaveable { mutableLongStateOf(0L) }
-    fun lesson(request: LessonRequest) = Route.Lesson(request, nextLessonId++)
+    var nextId by rememberSaveable { mutableLongStateOf(0L) }
+    fun lesson(request: LessonRequest) = Route.Lesson(request, nextId++)
+    fun vocabLesson(request: VocabLessonRequest) = Route.VocabLesson(request, nextId++)
     fun push(r: Route) = stack.add(r)
     fun pop() {
         if (stack.size > 1) stack.removeAt(stack.lastIndex)
     }
     BackHandler(enabled = stack.size > 1) { pop() }
+    val deps = container.vocabDeps
+    // ViewModels shared across several screens (kept for the Activity's lifetime)
+    val vocabHome: VocabHomeViewModel = viewModel(key = "vocabHome", factory = VocabHomeViewModel.factory(deps))
+    val vocabData: VocabDataViewModel = viewModel(key = "vocabData", factory = VocabDataViewModel.factory(deps))
 
     Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
         Box(Modifier.fillMaxSize().safeDrawingPadding()) {
@@ -51,6 +77,8 @@ fun AppNavigation(container: AppContainer) {
                 Route.Hub -> HubScreen(
                     progress = container.progress,
                     onOpenComponents = { push(Route.Components) },
+                    onOpenVocab = { push(Route.Vocab) },
+                    onOpenLicenses = { push(Route.Licenses) },
                 )
                 Route.Components -> Column {
                     HubHeader(container.progress, onTitleClick = { pop() })
@@ -79,6 +107,49 @@ fun AppNavigation(container: AppContainer) {
                     },
                     onOpenGlossary = { push(Route.Glossary) },
                 )
+                Route.Vocab -> Column {
+                    HubHeader(container.progress, onTitleClick = { pop() })
+                    VocabHomeScreen(
+                        viewModel = vocabHome,
+                        onOpenPack = { push(Route.VocabPack(it)) },
+                        onReview = { push(vocabLesson(VocabLessonRequest(null))) },
+                        onWordBank = { push(Route.WordBank) },
+                        onDiagnostic = { push(Route.Diagnostic) },
+                    )
+                }
+                is Route.VocabPack -> PackScreen(
+                    pack = route.pack, homeViewModel = vocabHome, dataViewModel = vocabData,
+                    onStudy = { push(Route.VocabStudy(route.pack, it)) },
+                    onBack = { pop() },
+                )
+                is Route.VocabStudy -> StudyScreen(
+                    pack = route.pack, lessonIndex = route.lessonIndex, dataViewModel = vocabData,
+                    onStartQuiz = {
+                        pop()
+                        push(vocabLesson(VocabLessonRequest(route.pack, route.lessonIndex)))
+                    },
+                    onBack = { pop() },
+                )
+                is Route.VocabLesson -> VocabLessonScreen(
+                    viewModel = viewModel(key = "vocabLesson-${route.id}", factory = VocabLessonViewModel.factory(deps, route.request)),
+                    onClose = { pop() },
+                    onRetry = {
+                        pop()
+                        val pack = route.request.pack
+                        if (pack != null) push(Route.VocabStudy(pack, route.request.lessonIndex))
+                        else push(vocabLesson(route.request))
+                    },
+                )
+                Route.WordBank -> WordBankScreen(
+                    viewModel = viewModel(key = "wordBank", factory = WordBankViewModel.factory(deps)),
+                    onReview = { push(vocabLesson(VocabLessonRequest(null))) },
+                    onBack = { pop() },
+                )
+                Route.Diagnostic -> DiagnosticImportScreen(
+                    viewModel = viewModel(key = "diagnostic", factory = DiagnosticImportViewModel.factory(deps)),
+                    onBack = { pop() },
+                )
+                Route.Licenses -> LicensesScreen(container.content, onBack = { pop() })
             }
         }
     }

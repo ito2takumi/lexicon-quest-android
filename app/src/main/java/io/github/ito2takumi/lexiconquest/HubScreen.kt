@@ -51,7 +51,7 @@ fun HubHeader(progress: ProgressRepository, onTitleClick: () -> Unit) {
 
 /** Home: module cards (SPEC 6.1). Modules other than Word Components are added in later milestones. */
 @Composable
-fun HubScreen(progress: ProgressRepository, onOpenComponents: () -> Unit) {
+fun HubScreen(progress: ProgressRepository, onOpenComponents: () -> Unit, onOpenVocab: () -> Unit, onOpenLicenses: () -> Unit) {
     Column(Modifier.fillMaxSize()) {
         HubHeader(progress, onTitleClick = {})
         Column(
@@ -59,9 +59,12 @@ fun HubScreen(progress: ProgressRepository, onOpenComponents: () -> Unit) {
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
             ModuleCard("🧩", "Word Components", "Prefixes, roots and suffixes in six levels", LqPalette.Green, LqPalette.GreenDark, onOpenComponents)
-            ModuleCard("📚", "Vocabulary Lab", "Coming in milestone 3", LqPalette.Blue, LqPalette.BlueDark, null)
+            ModuleCard("📚", "Vocabulary Lab", "Diagnostic, word packs, word bank and review", LqPalette.Blue, LqPalette.BlueDark, onOpenVocab)
             ModuleCard("🎙️", "Pronunciation", "Coming in milestone 5", LqPalette.Red, LqPalette.RedDark, null)
             ModuleCard("🏆", "Rewards", "Coming in milestone 4", LqPalette.Yellow, LqPalette.YellowDark, null)
+            androidx.compose.material3.TextButton(onClick = onOpenLicenses) {
+                Text("Licenses", color = LqTheme.colors.muted)
+            }
         }
     }
 }
