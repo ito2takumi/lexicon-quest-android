@@ -12628,6 +12628,1513 @@
       "inDiagnosticPool": true,
       "ipa": "ˈæpəˌdʒi",
       "breakdown": null
+    },
+    {
+      "id": "wd_acceleration",
+      "headword": "acceleration",
+      "pos": "noun",
+      "definition": "rate at which speed increases",
+      "example": "The car's [acceleration] pressed us back into our seats.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌækˌsɛlɚˈeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_magnetism",
+      "headword": "magnetism",
+      "pos": "noun",
+      "definition": "force that attracts iron and similar metals",
+      "example": "[Magnetism] holds the note to the fridge door.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmæɡnəˌtɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_voltage",
+      "headword": "voltage",
+      "pos": "noun",
+      "definition": "electrical force that drives a current",
+      "example": "The [voltage] of a car battery is about twelve volts.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈvoʊltədʒ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_radiation",
+      "headword": "radiation",
+      "pos": "noun",
+      "definition": "energy sent out as waves or particles",
+      "example": "The walls block [radiation] from the reactor.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌreɪdiˈeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_vacuum",
+      "headword": "vacuum",
+      "pos": "noun",
+      "definition": "space with no matter in it",
+      "example": "Sound cannot travel through a [vacuum].",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈvækjum",
+      "breakdown": null
+    },
+    {
+      "id": "wd_frequency",
+      "headword": "frequency",
+      "pos": "noun",
+      "definition": "number of waves passing a point each second",
+      "example": "Higher notes have a higher [frequency].",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈfrikwənsi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_density",
+      "headword": "density",
+      "pos": "noun",
+      "definition": "amount of mass in a given volume",
+      "example": "Ice floats because its [density] is lower than water's.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈdɛnsəti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_oscillation",
+      "headword": "oscillation",
+      "pos": "noun",
+      "definition": "regular movement back and forth",
+      "example": "The [oscillation] of the pendulum slowly died away.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɑsəˈleɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_insulator",
+      "headword": "insulator",
+      "pos": "noun",
+      "definition": "material that blocks heat or electricity",
+      "example": "Rubber is a good [insulator], so it covers the wires.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɪnsəˌleɪtɚ",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "in",
+            "meaning": "into",
+            "elementId": "el_in_not"
+          },
+          {
+            "text": "sul",
+            "meaning": "island",
+            "elementId": null
+          },
+          {
+            "text": "ator",
+            "meaning": "thing that does",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_buoyancy",
+      "headword": "buoyancy",
+      "pos": "noun",
+      "definition": "upward push of a liquid on an object",
+      "example": "[Buoyancy] keeps the heavy ship afloat.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbɔɪənsi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_centrifugal",
+      "headword": "centrifugal",
+      "pos": "adj",
+      "definition": "moving away from a center",
+      "example": "[Centrifugal] force throws water out of the spinning drum.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɛntrɪˌfjuɡəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_diffraction",
+      "headword": "diffraction",
+      "pos": "noun",
+      "definition": "spreading of waves around an edge",
+      "example": "[Diffraction] lets you hear sounds around a corner.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "dɪˈfrækʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_photon",
+      "headword": "photon",
+      "pos": "noun",
+      "definition": "single particle of light",
+      "example": "Each [photon] carries a tiny amount of energy.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈfoʊˌtɑn",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "phot",
+            "meaning": "light",
+            "elementId": null
+          },
+          {
+            "text": "on",
+            "meaning": "particle",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_equilibrium",
+      "headword": "equilibrium",
+      "pos": "noun",
+      "definition": "state in which forces are balanced",
+      "example": "The scale came to [equilibrium] with equal weights on each side.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌikwəˈlɪbriəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_quark",
+      "headword": "quark",
+      "pos": "noun",
+      "definition": "tiny particle that makes up protons and neutrons",
+      "example": "A proton contains three of them; each is a [quark].",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "kwɑrk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_isotropic",
+      "headword": "isotropic",
+      "pos": "adj",
+      "definition": "having the same properties in every direction",
+      "example": "The material is [isotropic], so it stretches equally in all directions.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌaɪsəˈtrɑpɪk",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "iso",
+            "meaning": "equal",
+            "elementId": null
+          },
+          {
+            "text": "trop",
+            "meaning": "turn",
+            "elementId": null
+          },
+          {
+            "text": "ic",
+            "meaning": "relating to",
+            "elementId": "el_ic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_impedance",
+      "headword": "impedance",
+      "pos": "noun",
+      "definition": "resistance of a circuit to alternating current",
+      "example": "The speaker has an [impedance] of eight ohms.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪmˈpidəns",
+      "breakdown": null
+    },
+    {
+      "id": "wd_hysteresis",
+      "headword": "hysteresis",
+      "pos": "noun",
+      "definition": "delay of an effect behind its cause",
+      "example": "Magnetic [hysteresis] makes the iron core warm up.",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌhɪstəˈrisɪs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_neutrino",
+      "headword": "neutrino",
+      "pos": "noun",
+      "definition": "tiny neutral particle that rarely interacts with matter",
+      "example": "Trillions of them pass through you every second; each is a [neutrino].",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "nuˈtrinoʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_torsion",
+      "headword": "torsion",
+      "pos": "noun",
+      "definition": "twisting of an object by opposite forces",
+      "example": "The shaft broke under [torsion].",
+      "etymology": null,
+      "domain": "physics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtɔrʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_cell",
+      "headword": "cell",
+      "pos": "noun",
+      "definition": "smallest living unit of an organism",
+      "example": "Every [cell] in your body contains DNA.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "sɛl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_organ",
+      "headword": "organ",
+      "pos": "noun",
+      "definition": "body part with a particular job",
+      "example": "The liver is the largest internal [organ].",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɔrɡən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_digestion",
+      "headword": "digestion",
+      "pos": "noun",
+      "definition": "breaking down food so the body can use it",
+      "example": "[Digestion] begins in the mouth.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "daɪˈdʒɛstʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_skeleton",
+      "headword": "skeleton",
+      "pos": "noun",
+      "definition": "framework of bones in the body",
+      "example": "The adult human [skeleton] has 206 bones.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈskɛlətən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_mammal",
+      "headword": "mammal",
+      "pos": "noun",
+      "definition": "warm-blooded animal that feeds its young milk",
+      "example": "The whale is a [mammal], not a fish.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmæməl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_predator",
+      "headword": "predator",
+      "pos": "noun",
+      "definition": "animal that hunts other animals",
+      "example": "The hawk is a skilled [predator].",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈprɛdətɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_hormone",
+      "headword": "hormone",
+      "pos": "noun",
+      "definition": "chemical messenger in the blood",
+      "example": "Insulin is a [hormone] that controls blood sugar.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhɔrˌmoʊn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_microbe",
+      "headword": "microbe",
+      "pos": "noun",
+      "definition": "living thing too small to see without a microscope",
+      "example": "A single [microbe] can divide many times in an hour.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmaɪˌkroʊb",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "micro",
+            "meaning": "small",
+            "elementId": "el_micro"
+          },
+          {
+            "text": "be",
+            "meaning": "life",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_membrane",
+      "headword": "membrane",
+      "pos": "noun",
+      "definition": "thin layer that surrounds a cell",
+      "example": "The cell [membrane] controls what enters and leaves.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmɛmˌbreɪn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_cytoplasm",
+      "headword": "cytoplasm",
+      "pos": "noun",
+      "definition": "jelly-like fluid inside a cell",
+      "example": "Tiny structures float in the [cytoplasm].",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsaɪtəˌplæzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_respiration",
+      "headword": "respiration",
+      "pos": "noun",
+      "definition": "process that releases energy from food",
+      "example": "Cells use oxygen for [respiration].",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌrɛspɚˈeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_metamorphosis",
+      "headword": "metamorphosis",
+      "pos": "noun",
+      "definition": "complete change of body form",
+      "example": "A tadpole becomes a frog through [metamorphosis].",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌmɛtəˈmɔrfəsəs",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "meta",
+            "meaning": "change",
+            "elementId": "el_meta"
+          },
+          {
+            "text": "morph",
+            "meaning": "form",
+            "elementId": "el_morph"
+          },
+          {
+            "text": "osis",
+            "meaning": "process",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_gland",
+      "headword": "gland",
+      "pos": "noun",
+      "definition": "organ that produces a substance for the body",
+      "example": "The thyroid [gland] is in the neck.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ɡlænd",
+      "breakdown": null
+    },
+    {
+      "id": "wd_spore",
+      "headword": "spore",
+      "pos": "noun",
+      "definition": "tiny cell from which a new fungus or plant grows",
+      "example": "A mushroom can release millions of tiny cells; each is a [spore].",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "spɔr",
+      "breakdown": null
+    },
+    {
+      "id": "wd_ribosome",
+      "headword": "ribosome",
+      "pos": "noun",
+      "definition": "part of a cell that makes proteins",
+      "example": "Each [ribosome] reads instructions from RNA.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈraɪbəˌsoʊm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_chloroplast",
+      "headword": "chloroplast",
+      "pos": "noun",
+      "definition": "part of a plant cell where photosynthesis happens",
+      "example": "The [chloroplast] gives the leaf its green color.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈklɔrəˌplæst",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "chloro",
+            "meaning": "green",
+            "elementId": null
+          },
+          {
+            "text": "plast",
+            "meaning": "formed",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_flagellum",
+      "headword": "flagellum",
+      "pos": "noun",
+      "definition": "whip-like tail that moves a cell",
+      "example": "The bacterium swims by spinning its [flagellum].",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "fləˈdʒɛləm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_homeostasis",
+      "headword": "homeostasis",
+      "pos": "noun",
+      "definition": "keeping internal conditions stable",
+      "example": "Sweating helps maintain [homeostasis] on hot days.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌhoʊmioʊˈsteɪsəs",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "homeo",
+            "meaning": "similar",
+            "elementId": null
+          },
+          {
+            "text": "stasis",
+            "meaning": "standing still",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_meiosis",
+      "headword": "meiosis",
+      "pos": "noun",
+      "definition": "cell division that produces sex cells",
+      "example": "[Meiosis] halves the number of chromosomes.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "maɪˈoʊsəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_phagocyte",
+      "headword": "phagocyte",
+      "pos": "noun",
+      "definition": "cell that swallows bacteria",
+      "example": "A [phagocyte] engulfed the invading germ.",
+      "etymology": null,
+      "domain": "biology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈfæɡəˌsaɪt",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "phago",
+            "meaning": "eat",
+            "elementId": null
+          },
+          {
+            "text": "cyte",
+            "meaning": "cell",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_habitat",
+      "headword": "habitat",
+      "pos": "noun",
+      "definition": "natural home of a plant or animal",
+      "example": "The river is the otter's main [habitat].",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈhæbəˌtæt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_biodiversity",
+      "headword": "biodiversity",
+      "pos": "noun",
+      "definition": "variety of life in an area",
+      "example": "Rainforests have extremely high [biodiversity].",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌbaɪoʊdaɪˈvɝsəti",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "bio",
+            "meaning": "life",
+            "elementId": null
+          },
+          {
+            "text": "divers",
+            "meaning": "different",
+            "elementId": null
+          },
+          {
+            "text": "ity",
+            "meaning": "quality of",
+            "elementId": "el_ity"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_conservation",
+      "headword": "conservation",
+      "pos": "noun",
+      "definition": "protection of nature",
+      "example": "The charity works on the [conservation] of wild tigers.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌkɑnsɚˈveɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_niche",
+      "headword": "niche",
+      "pos": "noun",
+      "definition": "role a species plays in its environment",
+      "example": "Each bird species fills a different [niche] in the forest.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "nɪtʃ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_biome",
+      "headword": "biome",
+      "pos": "noun",
+      "definition": "large area with a typical climate and wildlife",
+      "example": "The desert is a [biome] with very little rain.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbaɪˌoʊm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_deforestation",
+      "headword": "deforestation",
+      "pos": "noun",
+      "definition": "clearing of forests on a large scale",
+      "example": "[Deforestation] destroys the homes of many animals.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "dɪˌfɔrɪˈsteɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_sustainable",
+      "headword": "sustainable",
+      "pos": "adj",
+      "definition": "able to continue without harming the environment",
+      "example": "The town relies on [sustainable] fishing.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "səˈsteɪnəbəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pesticide",
+      "headword": "pesticide",
+      "pos": "noun",
+      "definition": "chemical used to kill pests",
+      "example": "The [pesticide] also killed the bees.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɛstəˌsaɪd",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "pest",
+            "meaning": "pest",
+            "elementId": null
+          },
+          {
+            "text": "cide",
+            "meaning": "killer",
+            "elementId": "el_cide"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_runoff",
+      "headword": "runoff",
+      "pos": "noun",
+      "definition": "water that flows off land into rivers",
+      "example": "Farm [runoff] carries fertilizer into the lake.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈrʌˌnɔf",
+      "breakdown": null
+    },
+    {
+      "id": "wd_reforestation",
+      "headword": "reforestation",
+      "pos": "noun",
+      "definition": "planting trees where forests were lost",
+      "example": "[Reforestation] has brought birds back to the valley.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌrifɔrəˈsteɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_compost",
+      "headword": "compost",
+      "pos": "noun",
+      "definition": "decayed plant matter used to enrich soil",
+      "example": "Kitchen scraps turn into rich [compost].",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkɑmpoʊst",
+      "breakdown": null
+    },
+    {
+      "id": "wd_biodegradable",
+      "headword": "biodegradable",
+      "pos": "adj",
+      "definition": "able to be broken down by living things",
+      "example": "These cups are [biodegradable] and rot within months.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌbaɪoʊdəˈɡreɪdəbəl",
+      "breakdown": null
+    },
+    {
+      "id": "wd_eutrophication",
+      "headword": "eutrophication",
+      "pos": "noun",
+      "definition": "overgrowth of algae caused by excess nutrients",
+      "example": "[Eutrophication] turned the lake green and killed the fish.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "juˌtrɑfəˈkeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_trophic",
+      "headword": "trophic",
+      "pos": "adj",
+      "definition": "relating to feeding levels in a food chain",
+      "example": "Wolves sit at the top [trophic] level.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtroʊfɪk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_riparian",
+      "headword": "riparian",
+      "pos": "adj",
+      "definition": "relating to riverbanks",
+      "example": "[Riparian] trees shade the stream and cool the water.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "rɪˈpɛriən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_detritus",
+      "headword": "detritus",
+      "pos": "noun",
+      "definition": "dead plant and animal material",
+      "example": "Worms feed on [detritus] on the forest floor.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "dɪˈtraɪtəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_mutualism",
+      "headword": "mutualism",
+      "pos": "noun",
+      "definition": "relationship that benefits both species",
+      "example": "Bees and flowers show classic [mutualism].",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈmjutʃuˌʌˌlɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_succession",
+      "headword": "succession",
+      "pos": "noun",
+      "definition": "gradual change of plant and animal communities",
+      "example": "After the fire, [succession] slowly turned grass into forest.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "səkˈsɛʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_keystone_species",
+      "headword": "keystone species",
+      "pos": "noun",
+      "definition": "species that holds an ecosystem together",
+      "example": "The sea otter is a [keystone species] in kelp forests.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkiˌstoʊn ˈspiʃiz",
+      "breakdown": null
+    },
+    {
+      "id": "wd_carrying_capacity",
+      "headword": "carrying capacity",
+      "pos": "noun",
+      "definition": "largest population an area can support",
+      "example": "The island has reached its [carrying capacity] for deer.",
+      "etymology": null,
+      "domain": "ecology",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkæriɪŋ kəˈpæsəti",
+      "breakdown": null
+    },
+    {
+      "id": "wd_symptom",
+      "headword": "symptom",
+      "pos": "noun",
+      "definition": "sign that someone has an illness",
+      "example": "A high fever is a common [symptom] of flu.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɪmptəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_diagnosis",
+      "headword": "diagnosis",
+      "pos": "noun",
+      "definition": "identification of an illness",
+      "example": "The doctor's [diagnosis] was a mild infection.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌdaɪəɡˈnoʊsəs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_surgery",
+      "headword": "surgery",
+      "pos": "noun",
+      "definition": "treatment by cutting into the body",
+      "example": "She needed [surgery] on her broken wrist.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɝdʒɚi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_infection",
+      "headword": "infection",
+      "pos": "noun",
+      "definition": "disease caused by germs entering the body",
+      "example": "Wash the cut to prevent [infection].",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnˈfɛkʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_immune",
+      "headword": "immune",
+      "pos": "adj",
+      "definition": "protected against a disease",
+      "example": "After the illness, he was [immune] to measles.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪˈmjun",
+      "breakdown": null
+    },
+    {
+      "id": "wd_chronic",
+      "headword": "chronic",
+      "pos": "adj",
+      "definition": "lasting for a long time",
+      "example": "She suffers from [chronic] back pain.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkrɑnɪk",
+      "breakdown": null
+    },
+    {
+      "id": "wd_fracture",
+      "headword": "fracture",
+      "pos": "noun",
+      "definition": "break in a bone",
+      "example": "The X-ray showed a small [fracture] in his ankle.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈfræktʃɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_allergy",
+      "headword": "allergy",
+      "pos": "noun",
+      "definition": "bad reaction of the body to a substance",
+      "example": "He has a severe [allergy] to peanuts.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈælɚdʒi",
+      "breakdown": null
+    },
+    {
+      "id": "wd_dosage",
+      "headword": "dosage",
+      "pos": "noun",
+      "definition": "amount of medicine to take",
+      "example": "Check the [dosage] on the label before giving it to a child.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈdoʊsədʒ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_tendon",
+      "headword": "tendon",
+      "pos": "noun",
+      "definition": "tissue that connects muscle to bone",
+      "example": "He injured the [tendon] behind his heel.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtɛndən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_placebo",
+      "headword": "placebo",
+      "pos": "noun",
+      "definition": "harmless pill with no active drug",
+      "example": "Half the patients were given a [placebo].",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "pləˈsiboʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_insulin",
+      "headword": "insulin",
+      "pos": "noun",
+      "definition": "hormone that controls blood sugar",
+      "example": "People with diabetes may need daily [insulin] injections.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɪnsələn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_biopsy",
+      "headword": "biopsy",
+      "pos": "noun",
+      "definition": "removal of a small piece of tissue for testing",
+      "example": "The [biopsy] showed no sign of cancer.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈbaɪɑpsi",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "bio",
+            "meaning": "life",
+            "elementId": null
+          },
+          {
+            "text": "opsy",
+            "meaning": "viewing",
+            "elementId": null
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_outpatient",
+      "headword": "outpatient",
+      "pos": "noun",
+      "definition": "patient treated without staying overnight",
+      "example": "As an [outpatient], she went home the same day.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈaʊtˌpeɪʃənt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_edema",
+      "headword": "edema",
+      "pos": "noun",
+      "definition": "swelling caused by fluid in the tissues",
+      "example": "The medicine reduced the [edema] in her ankles.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ɪˈdimə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_ischemia",
+      "headword": "ischemia",
+      "pos": "noun",
+      "definition": "shortage of blood supply to an organ",
+      "example": "Heart [ischemia] can cause chest pain.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪˈskɛˌmiə",
+      "breakdown": null
+    },
+    {
+      "id": "wd_sepsis",
+      "headword": "sepsis",
+      "pos": "noun",
+      "definition": "dangerous reaction of the body to infection",
+      "example": "[Sepsis] can be fatal if not treated quickly.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsɛpsɪs",
+      "breakdown": null
+    },
+    {
+      "id": "wd_embolism",
+      "headword": "embolism",
+      "pos": "noun",
+      "definition": "blockage of a blood vessel",
+      "example": "A blood clot caused an [embolism] in her lung.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɛmboʊˌlɪzəm",
+      "breakdown": null
+    },
+    {
+      "id": "wd_triage",
+      "headword": "triage",
+      "pos": "noun",
+      "definition": "sorting patients by how urgent their needs are",
+      "example": "Nurses carry out [triage] as soon as patients arrive.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈtraɪɪdʒ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_palliative",
+      "headword": "palliative",
+      "pos": "adj",
+      "definition": "easing pain without curing the disease",
+      "example": "The hospice provides [palliative] care.",
+      "etymology": null,
+      "domain": "medicine",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpæliətɪv",
+      "breakdown": null
+    },
+    {
+      "id": "wd_gene",
+      "headword": "gene",
+      "pos": "noun",
+      "definition": "unit of heredity passed from parent to child",
+      "example": "A single [gene] can affect eye color.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "dʒin",
+      "breakdown": null
+    },
+    {
+      "id": "wd_evolution",
+      "headword": "evolution",
+      "pos": "noun",
+      "definition": "gradual change of living things over generations",
+      "example": "Darwin explained [evolution] by natural selection.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɛvəˈluʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_inherit",
+      "headword": "inherit",
+      "pos": "verb",
+      "definition": "receive a trait from one's parents",
+      "example": "Children [inherit] half of their genes from each parent.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnˈhɛrət",
+      "breakdown": null
+    },
+    {
+      "id": "wd_trait",
+      "headword": "trait",
+      "pos": "noun",
+      "definition": "particular quality or feature",
+      "example": "Curly hair is a [trait] that runs in her family.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "treɪt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_offspring",
+      "headword": "offspring",
+      "pos": "noun",
+      "definition": "young of a person, animal or plant",
+      "example": "The cat had six [offspring].",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɔfˌsprɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_clone",
+      "headword": "clone",
+      "pos": "noun",
+      "definition": "exact genetic copy of an organism",
+      "example": "Dolly the sheep was the first [clone] of an adult mammal.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "kloʊn",
+      "breakdown": null
+    },
+    {
+      "id": "wd_natural_selection",
+      "headword": "natural selection",
+      "pos": "noun",
+      "definition": "survival of the organisms best suited to their environment",
+      "example": "[Natural selection] favors animals that blend into their surroundings.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˈnætʃɚəl səˈlɛkʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_variation",
+      "headword": "variation",
+      "pos": "noun",
+      "definition": "differences between members of a species",
+      "example": "There is great [variation] in the size of dogs.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "ˌvɛriˈeɪʃən",
+      "breakdown": null
+    },
+    {
+      "id": "wd_breed",
+      "headword": "breed",
+      "pos": "verb",
+      "definition": "produce young; raise animals for this",
+      "example": "Farmers [breed] cows that produce more milk.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 1,
+      "inDiagnosticPool": true,
+      "ipa": "brid",
+      "breakdown": null
+    },
+    {
+      "id": "wd_zygote",
+      "headword": "zygote",
+      "pos": "noun",
+      "definition": "cell formed when two sex cells join",
+      "example": "The [zygote] divides to form an embryo.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈzaɪɡoʊt",
+      "breakdown": null
+    },
+    {
+      "id": "wd_embryo",
+      "headword": "embryo",
+      "pos": "noun",
+      "definition": "unborn animal in its earliest stage",
+      "example": "The [embryo] develops inside the egg.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɛmbriˌoʊ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_gamete",
+      "headword": "gamete",
+      "pos": "noun",
+      "definition": "sex cell such as an egg or sperm",
+      "example": "Each [gamete] carries half the usual number of chromosomes.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈɡæmit",
+      "breakdown": null
+    },
+    {
+      "id": "wd_inbreeding",
+      "headword": "inbreeding",
+      "pos": "noun",
+      "definition": "breeding between closely related individuals",
+      "example": "[Inbreeding] increases the risk of genetic disease.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɪnˈbridɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_carrier",
+      "headword": "carrier",
+      "pos": "noun",
+      "definition": "person who has a gene but not its effects",
+      "example": "She is a [carrier] of the gene but has no symptoms.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈkæriɚ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_sequencing",
+      "headword": "sequencing",
+      "pos": "noun",
+      "definition": "finding the order of units in DNA",
+      "example": "Cheap [sequencing] has made genetic tests common.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈsikwənsɪŋ",
+      "breakdown": null
+    },
+    {
+      "id": "wd_genetic_drift",
+      "headword": "genetic drift",
+      "pos": "noun",
+      "definition": "random change in gene frequency in a population",
+      "example": "In small populations, [genetic drift] can remove a gene by chance.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "dʒəˈnɛtɪk drɪft",
+      "breakdown": null
+    },
+    {
+      "id": "wd_pedigree",
+      "headword": "pedigree",
+      "pos": "noun",
+      "definition": "record of an animal's or person's ancestors",
+      "example": "The horse's [pedigree] goes back ten generations.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 2,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɛdəɡri",
+      "breakdown": null
+    },
+    {
+      "id": "wd_heterozygous",
+      "headword": "heterozygous",
+      "pos": "adj",
+      "definition": "having two different forms of a gene",
+      "example": "A [heterozygous] parent can pass on either form.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌhɛtɚəˈzaɪɡəs",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "hetero",
+            "meaning": "different",
+            "elementId": null
+          },
+          {
+            "text": "zyg",
+            "meaning": "yoke",
+            "elementId": null
+          },
+          {
+            "text": "ous",
+            "meaning": "having",
+            "elementId": "el_ous"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wd_epigenetics",
+      "headword": "epigenetics",
+      "pos": "noun",
+      "definition": "study of changes in gene activity not caused by DNA changes",
+      "example": "[Epigenetics] shows how diet can switch genes on or off.",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˌɛpədʒəˈnɛtɪks",
+      "breakdown": null
+    },
+    {
+      "id": "wd_polyploid",
+      "headword": "polyploid",
+      "pos": "adj",
+      "definition": "having more than two sets of chromosomes",
+      "example": "Many crops, such as wheat, are [polyploid].",
+      "etymology": null,
+      "domain": "genetics",
+      "difficulty": 3,
+      "inDiagnosticPool": true,
+      "ipa": "ˈpɑliˌplɔɪd",
+      "breakdown": {
+        "text": null,
+        "parts": [
+          {
+            "text": "poly",
+            "meaning": "many",
+            "elementId": "el_poly"
+          },
+          {
+            "text": "ploid",
+            "meaning": "fold",
+            "elementId": null
+          }
+        ]
+      }
     }
   ]
 }

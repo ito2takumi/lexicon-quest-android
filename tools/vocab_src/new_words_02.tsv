@@ -1,0 +1,106 @@
+# New words for the diagnostic pool, batch 2 (SPEC 5.3). Self-written. The columns are the same as new_words_01.tsv.
+# --- physics (needs easy 7, medium 7, hard 6)
+physics	acceleration	n	1	rate at which speed increases	The car's [acceleration] pressed us back into our seats.
+physics	magnetism	n	1	force that attracts iron and similar metals	[Magnetism] holds the note to the fridge door.
+physics	voltage	n	1	electrical force that drives a current	The [voltage] of a car battery is about twelve volts.
+physics	radiation	n	1	energy sent out as waves or particles	The walls block [radiation] from the reactor.
+physics	vacuum	n	1	space with no matter in it	Sound cannot travel through a [vacuum].
+physics	frequency	n	1	number of waves passing a point each second	Higher notes have a higher [frequency].
+physics	density	n	1	amount of mass in a given volume	Ice floats because its [density] is lower than water's.
+physics	oscillation	n	2	regular movement back and forth	The [oscillation] of the pendulum slowly died away.
+physics	insulator	n	2	material that blocks heat or electricity	Rubber is a good [insulator], so it covers the wires.	in=into|sul=island|ator=thing that does
+physics	buoyancy	n	2	upward push of a liquid on an object	[Buoyancy] keeps the heavy ship afloat.
+physics	centrifugal	adj	2	moving away from a center	[Centrifugal] force throws water out of the spinning drum.
+physics	diffraction	n	2	spreading of waves around an edge	[Diffraction] lets you hear sounds around a corner.
+physics	photon	n	2	single particle of light	Each [photon] carries a tiny amount of energy.	phot=light|on=particle
+physics	equilibrium	n	2	state in which forces are balanced	The scale came to [equilibrium] with equal weights on each side.
+physics	quark	n	3	tiny particle that makes up protons and neutrons	A proton contains three of them; each is a [quark].
+physics	isotropic	adj	3	having the same properties in every direction	The material is [isotropic], so it stretches equally in all directions.	iso=equal|trop=turn|ic=relating to
+physics	impedance	n	3	resistance of a circuit to alternating current	The speaker has an [impedance] of eight ohms.
+physics	hysteresis	n	3	delay of an effect behind its cause	Magnetic [hysteresis] makes the iron core warm up.
+physics	neutrino	n	3	tiny neutral particle that rarely interacts with matter	Trillions of them pass through you every second; each is a [neutrino].
+physics	torsion	n	3	twisting of an object by opposite forces	The shaft broke under [torsion].
+# --- biology (needs easy 8, medium 6, hard 6)
+biology	cell	n	1	smallest living unit of an organism	Every [cell] in your body contains DNA.
+biology	organ	n	1	body part with a particular job	The liver is the largest internal [organ].
+biology	digestion	n	1	breaking down food so the body can use it	[Digestion] begins in the mouth.
+biology	skeleton	n	1	framework of bones in the body	The adult human [skeleton] has 206 bones.
+biology	mammal	n	1	warm-blooded animal that feeds its young milk	The whale is a [mammal], not a fish.
+biology	predator	n	1	animal that hunts other animals	The hawk is a skilled [predator].
+biology	hormone	n	1	chemical messenger in the blood	Insulin is a [hormone] that controls blood sugar.
+biology	microbe	n	1	living thing too small to see without a microscope	A single [microbe] can divide many times in an hour.	micro=small|be=life
+biology	membrane	n	2	thin layer that surrounds a cell	The cell [membrane] controls what enters and leaves.
+biology	cytoplasm	n	2	jelly-like fluid inside a cell	Tiny structures float in the [cytoplasm].
+biology	respiration	n	2	process that releases energy from food	Cells use oxygen for [respiration].
+biology	metamorphosis	n	2	complete change of body form	A tadpole becomes a frog through [metamorphosis].	meta=change|morph=form|osis=process
+biology	gland	n	2	organ that produces a substance for the body	The thyroid [gland] is in the neck.
+biology	spore	n	2	tiny cell from which a new fungus or plant grows	A mushroom can release millions of tiny cells; each is a [spore].
+biology	ribosome	n	3	part of a cell that makes proteins	Each [ribosome] reads instructions from RNA.
+biology	chloroplast	n	3	part of a plant cell where photosynthesis happens	The [chloroplast] gives the leaf its green color.	chloro=green|plast=formed
+biology	flagellum	n	3	whip-like tail that moves a cell	The bacterium swims by spinning its [flagellum].
+biology	homeostasis	n	3	keeping internal conditions stable	Sweating helps maintain [homeostasis] on hot days.	homeo=similar|stasis=standing still
+biology	meiosis	n	3	cell division that produces sex cells	[Meiosis] halves the number of chromosomes.
+biology	phagocyte	n	3	cell that swallows bacteria	A [phagocyte] engulfed the invading germ.	phago=eat|cyte=cell
+# --- ecology (needs easy 3, medium 9, hard 8)
+ecology	habitat	n	1	natural home of a plant or animal	The river is the otter's main [habitat].
+ecology	biodiversity	n	1	variety of life in an area	Rainforests have extremely high [biodiversity].	bio=life|divers=different|ity=quality of
+ecology	conservation	n	1	protection of nature	The charity works on the [conservation] of wild tigers.
+ecology	niche	n	2	role a species plays in its environment	Each bird species fills a different [niche] in the forest.
+ecology	biome	n	2	large area with a typical climate and wildlife	The desert is a [biome] with very little rain.
+ecology	deforestation	n	2	clearing of forests on a large scale	[Deforestation] destroys the homes of many animals.
+ecology	sustainable	adj	2	able to continue without harming the environment	The town relies on [sustainable] fishing.
+ecology	pesticide	n	2	chemical used to kill pests	The [pesticide] also killed the bees.	pest=pest|cide=killer
+ecology	runoff	n	2	water that flows off land into rivers	Farm [runoff] carries fertilizer into the lake.
+ecology	reforestation	n	2	planting trees where forests were lost	[Reforestation] has brought birds back to the valley.
+ecology	compost	n	2	decayed plant matter used to enrich soil	Kitchen scraps turn into rich [compost].
+ecology	biodegradable	adj	2	able to be broken down by living things	These cups are [biodegradable] and rot within months.
+ecology	eutrophication	n	3	overgrowth of algae caused by excess nutrients	[Eutrophication] turned the lake green and killed the fish.
+ecology	trophic	adj	3	relating to feeding levels in a food chain	Wolves sit at the top [trophic] level.
+ecology	riparian	adj	3	relating to riverbanks	[Riparian] trees shade the stream and cool the water.
+ecology	detritus	n	3	dead plant and animal material	Worms feed on [detritus] on the forest floor.
+ecology	mutualism	n	3	relationship that benefits both species	Bees and flowers show classic [mutualism].
+ecology	succession	n	3	gradual change of plant and animal communities	After the fire, [succession] slowly turned grass into forest.
+ecology	keystone species	n	3	species that holds an ecosystem together	The sea otter is a [keystone species] in kelp forests.
+ecology	carrying capacity	n	3	largest population an area can support	The island has reached its [carrying capacity] for deer.
+# --- medicine (needs easy 9, medium 5, hard 6)
+medicine	symptom	n	1	sign that someone has an illness	A high fever is a common [symptom] of flu.
+medicine	diagnosis	n	1	identification of an illness	The doctor's [diagnosis] was a mild infection.
+medicine	surgery	n	1	treatment by cutting into the body	She needed [surgery] on her broken wrist.
+medicine	infection	n	1	disease caused by germs entering the body	Wash the cut to prevent [infection].
+medicine	immune	adj	1	protected against a disease	After the illness, he was [immune] to measles.
+medicine	chronic	adj	1	lasting for a long time	She suffers from [chronic] back pain.
+medicine	fracture	n	1	break in a bone	The X-ray showed a small [fracture] in his ankle.
+medicine	allergy	n	1	bad reaction of the body to a substance	He has a severe [allergy] to peanuts.
+medicine	dosage	n	1	amount of medicine to take	Check the [dosage] on the label before giving it to a child.
+medicine	tendon	n	2	tissue that connects muscle to bone	He injured the [tendon] behind his heel.
+medicine	placebo	n	2	harmless pill with no active drug	Half the patients were given a [placebo].
+medicine	insulin	n	2	hormone that controls blood sugar	People with diabetes may need daily [insulin] injections.
+medicine	biopsy	n	2	removal of a small piece of tissue for testing	The [biopsy] showed no sign of cancer.	bio=life|opsy=viewing
+medicine	outpatient	n	2	patient treated without staying overnight	As an [outpatient], she went home the same day.
+medicine	edema	n	3	swelling caused by fluid in the tissues	The medicine reduced the [edema] in her ankles.
+medicine	ischemia	n	3	shortage of blood supply to an organ	Heart [ischemia] can cause chest pain.
+medicine	sepsis	n	3	dangerous reaction of the body to infection	[Sepsis] can be fatal if not treated quickly.
+medicine	embolism	n	3	blockage of a blood vessel	A blood clot caused an [embolism] in her lung.
+medicine	triage	n	3	sorting patients by how urgent their needs are	Nurses carry out [triage] as soon as patients arrive.
+medicine	palliative	adj	3	easing pain without curing the disease	The hospice provides [palliative] care.
+# --- genetics (needs easy 9, medium 8, hard 3)
+genetics	gene	n	1	unit of heredity passed from parent to child	A single [gene] can affect eye color.
+genetics	evolution	n	1	gradual change of living things over generations	Darwin explained [evolution] by natural selection.
+genetics	inherit	v	1	receive a trait from one's parents	Children [inherit] half of their genes from each parent.
+genetics	trait	n	1	particular quality or feature	Curly hair is a [trait] that runs in her family.
+genetics	offspring	n	1	young of a person, animal or plant	The cat had six [offspring].
+genetics	clone	n	1	exact genetic copy of an organism	Dolly the sheep was the first [clone] of an adult mammal.
+genetics	natural selection	n	1	survival of the organisms best suited to their environment	[Natural selection] favors animals that blend into their surroundings.
+genetics	variation	n	1	differences between members of a species	There is great [variation] in the size of dogs.
+genetics	breed	v	1	produce young; raise animals for this	Farmers [breed] cows that produce more milk.
+genetics	zygote	n	2	cell formed when two sex cells join	The [zygote] divides to form an embryo.
+genetics	embryo	n	2	unborn animal in its earliest stage	The [embryo] develops inside the egg.
+genetics	gamete	n	2	sex cell such as an egg or sperm	Each [gamete] carries half the usual number of chromosomes.
+genetics	inbreeding	n	2	breeding between closely related individuals	[Inbreeding] increases the risk of genetic disease.
+genetics	carrier	n	2	person who has a gene but not its effects	She is a [carrier] of the gene but has no symptoms.
+genetics	sequencing	n	2	finding the order of units in DNA	Cheap [sequencing] has made genetic tests common.
+genetics	genetic drift	n	2	random change in gene frequency in a population	In small populations, [genetic drift] can remove a gene by chance.
+genetics	pedigree	n	2	record of an animal's or person's ancestors	The horse's [pedigree] goes back ten generations.
+genetics	heterozygous	adj	3	having two different forms of a gene	A [heterozygous] parent can pass on either form.	hetero=different|zyg=yoke|ous=having
+genetics	epigenetics	n	3	study of changes in gene activity not caused by DNA changes	[Epigenetics] shows how diet can switch genes on or off.
+genetics	polyploid	adj	3	having more than two sets of chromosomes	Many crops, such as wheat, are [polyploid].	poly=many|ploid=fold
