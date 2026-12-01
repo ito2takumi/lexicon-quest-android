@@ -33,6 +33,14 @@ DOMAIN_IDS = [
     "mathematics", "computing", "engineering", "architecture", "meteorology", "oceanography", "agriculture",
     "arts", "history",
 ]
+DOMAIN_NAMES = [
+    "Anthropology", "Archaeology", "Chemistry", "Geology", "Space Science", "Physics", "Biology",
+    "Ecology & Environment", "Medicine & Anatomy", "Genetics & Evolution", "Psychology", "Linguistics",
+    "Sociology & Education", "Economics & Finance", "Politics & Law", "Philosophy & Logic",
+    "Mathematics & Statistics", "Computing & Technology", "Engineering & Metallurgy",
+    "Architecture & Urban Planning", "Meteorology & Climate", "Oceanography & Geography", "Agriculture & Food",
+    "Arts & Literature", "History & Religion",
+]
 # Web version pack ID -> (new ID, group)
 PACK_IDS = {
     "0": ("pk_steel", "foundation"), "1": ("pk_land", "foundation"), "2": ("pk_history_power", "foundation"),
