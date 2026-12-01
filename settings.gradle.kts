@@ -19,3 +19,5 @@ rootProject.name = "lexicon-quest-android"
 include(":app")
 include(":core")
 include(":data")
+include(":designsystem")
+include(":feature-components")
