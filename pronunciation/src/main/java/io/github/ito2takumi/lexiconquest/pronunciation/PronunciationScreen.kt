@@ -61,6 +61,7 @@ import kotlinx.coroutines.launch
 sealed interface PracticeState {
     data object Idle : PracticeState
     data object Listening : PracticeState
+    data object Scoring : PracticeState
     data class Done(val result: AssessmentResult) : PracticeState
     data class Error(val kind: AssessmentException.Kind, val message: String) : PracticeState
 }
@@ -80,7 +81,7 @@ class PronunciationViewModel(
     }
 
     fun assess(text: String) {
-        if (text.isBlank() || _state.value == PracticeState.Listening) return
+        if (text.isBlank() || _state.value == PracticeState.Listening || _state.value == PracticeState.Scoring) return
         // SPEC 7.2: stop scoring at 100% of the monthly limit
         if (usage.value?.level == Usage.Level.STOP) {
             _state.value = PracticeState.Error(AssessmentException.Kind.QUOTA, "Monthly limit reached")
@@ -90,7 +91,11 @@ class PronunciationViewModel(
         _state.value = PracticeState.Listening
         viewModelScope.launch {
             _state.value = try {
-                val r = assessor.assessOnce(ref)
+                // SPEC 7.2.2: record on the device, keep only the voiced part; nothing is sent if no speech
+                val pcm = SpeechRecorder.recordUntilSilence()
+                    ?: throw AssessmentException(AssessmentException.Kind.NO_SPEECH, "No speech was heard")
+                _state.value = PracticeState.Scoring
+                val r = assessor.assess(ref, pcm)
                 store.saveScored(ref, PronunciationStore.KIND_WORD, r)
                 PracticeState.Done(r)
             } catch (e: AssessmentException) {
@@ -146,8 +151,8 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
             FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 SAMPLES.forEach { w -> FilterChip(selected = text == w, onClick = { text = w }, label = { Text(w) }) }
             }
-            val listening = state == PracticeState.Listening
-            PrimaryButton(if (listening) "Listening…" else "Record and score", enabled = !listening && text.isNotBlank(), onClick = {
+            val busy = state == PracticeState.Listening || state == PracticeState.Scoring
+            PrimaryButton(if (busy) "Listening…" else "Record and score", enabled = !busy && text.isNotBlank(), onClick = {
                 if (micGranted) viewModel.assess(text) else permission.launch(Manifest.permission.RECORD_AUDIO)
             })
             if (micDenied) {
@@ -160,7 +165,11 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
             when (val s = state) {
                 PracticeState.Listening -> Row(verticalAlignment = Alignment.CenterVertically) {
                     CircularProgressIndicator(Modifier.padding(end = 12.dp))
-                    Text("Speak now…")
+                    Text("Speak now… (stops by itself when you finish)")
+                }
+                PracticeState.Scoring -> Row(verticalAlignment = Alignment.CenterVertically) {
+                    CircularProgressIndicator(Modifier.padding(end = 12.dp))
+                    Text("Scoring…")
                 }
                 is PracticeState.Error -> Text(
                     when (s.kind) {
@@ -186,7 +195,7 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
 private fun ResultView(r: AssessmentResult) {
     val lq = LqTheme.colors
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-        Text("Heard: “${r.recognizedText}” (${"%.1f".format(r.durationSec)} s)", color = lq.muted)
+        Text("Heard: “${r.recognizedText}” (sent ${"%.1f".format(r.recordedSec)} s)", color = lq.muted)
         Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
             ScoreLabel("Pronunciation", r.pronunciation)
             ScoreLabel("Accuracy", r.accuracy)

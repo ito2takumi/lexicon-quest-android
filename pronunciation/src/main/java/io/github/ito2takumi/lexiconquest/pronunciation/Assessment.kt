@@ -10,6 +10,7 @@ import com.microsoft.cognitiveservices.speech.ResultReason
 import com.microsoft.cognitiveservices.speech.SpeechConfig
 import com.microsoft.cognitiveservices.speech.SpeechRecognizer
 import com.microsoft.cognitiveservices.speech.audio.AudioConfig
+import com.microsoft.cognitiveservices.speech.audio.AudioInputStream
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
@@ -40,7 +41,7 @@ data class AssessmentResult(
     val words: List<WordScore>,
     /** Length of the recognized speech in seconds */
     val durationSec: Double,
-    /** Time the microphone was open, in seconds: counted toward the monthly limit (SPEC 7.2) */
+    /** Length of the audio sent to Azure, in seconds: counted toward the monthly limit (SPEC 7.2) */
     val recordedSec: Double = durationSec,
 )
 
@@ -54,17 +55,26 @@ class AssessmentException(val kind: Kind, message: String, val recordedSec: Doub
 
 /**
  * Azure Pronunciation Assessment (SPEC 7.2). Phoneme granularity, IPA, NBestPhonemeCount, miscue detection on.
- * No prosody assessment. Audio is streamed from the microphone to Azure and not saved on the device.
+ * No prosody assessment. Only the voiced part, cut on the device (SPEC 7.2.2), is sent. Nothing is saved.
  */
 class PronunciationAssessor(private val config: AzureConfig) {
 
-    /** Score one recording (a word or short phrase). Single-shot recognition; stops at the end of speech */
-    suspend fun assessOnce(referenceText: String): AssessmentResult = withContext(Dispatchers.IO) {
+    /**
+     * Score one trimmed recording (a word or short phrase): 16 kHz, 16-bit, mono PCM.
+     * Single-shot recognition over the pushed audio.
+     */
+    suspend fun assess(referenceText: String, pcm: ShortArray): AssessmentResult = withContext(Dispatchers.IO) {
         if (!config.isSet) throw AssessmentException(AssessmentException.Kind.NOT_CONFIGURED, "Azure key or region is not set")
+        val recorded = pcm.size.toDouble() / SpeechTrimmer.SAMPLE_RATE
         val speechConfig = SpeechConfig.fromSubscription(config.key, config.region).apply {
             speechRecognitionLanguage = "en-US"
+            // Pauses inside a phrase (up to 0.8 s survive trimming) must not split it
+            setProperty(PropertyId.Speech_SegmentationSilenceTimeoutMs, "1500")
         }
-        val audio = AudioConfig.fromDefaultMicrophoneInput()
+        val push = AudioInputStream.createPushStream() // default format: 16 kHz, 16-bit, mono PCM
+        push.write(toLittleEndian(pcm))
+        push.close()
+        val audio = AudioConfig.fromStreamInput(push)
         val recognizer = SpeechRecognizer(speechConfig, audio)
         val pa = PronunciationAssessmentConfig(
             referenceText,
@@ -77,9 +87,7 @@ class PronunciationAssessor(private val config: AzureConfig) {
         }
         try {
             pa.applyTo(recognizer)
-            val startedAt = System.nanoTime()
             val result = recognizer.recognizeOnceAsync().get()
-            val recorded = (System.nanoTime() - startedAt) / 1e9
             when (result.reason) {
                 ResultReason.RecognizedSpeech -> {
                     val json = result.properties.getProperty(PropertyId.SpeechServiceResponse_JsonResult)
@@ -111,6 +119,16 @@ class PronunciationAssessor(private val config: AzureConfig) {
 
     companion object {
         const val NBEST_PHONEMES = 5
+
+        fun toLittleEndian(pcm: ShortArray): ByteArray {
+            val out = ByteArray(pcm.size * 2)
+            for (i in pcm.indices) {
+                val v = pcm[i].toInt()
+                out[2 * i] = (v and 0xff).toByte()
+                out[2 * i + 1] = (v shr 8 and 0xff).toByte()
+            }
+            return out
+        }
 
         /** Read Azure's JSON (NBest[0]) */
         fun parse(json: String, durationSec: Double): AssessmentResult {
