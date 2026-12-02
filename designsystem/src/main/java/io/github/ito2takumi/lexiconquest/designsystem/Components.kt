@@ -50,6 +50,8 @@ fun RaisedSurface(
     enabled: Boolean = true,
     role: Role = Role.Button,
     contentAlignment: Alignment = Alignment.Center,
+    /** true: fill a fixed-size box (e.g. the icon square) with the content. false: as tall as the content (buttons, tiles) */
+    fillSize: Boolean = false,
     content: @Composable BoxScope.() -> Unit,
 ) {
     val interaction = remember { MutableInteractionSource() }
@@ -59,8 +61,10 @@ fun RaisedSurface(
     Box(modifier) {
         // Bottom edge: the same shape as the content, shifted down by edge
         Box(Modifier.matchParentSize().padding(top = edge).clip(Shape).background(edgeColor))
-        // fillMaxSize: fills a fixed-size box (e.g. the icon square). With unbounded height it only spans the content height
-        val base = Modifier.padding(bottom = edge).offset(y = drop).fillMaxSize().clip(Shape).background(color)
+        // Only with fillSize does it fill the box (otherwise a button would take the whole remaining height of the screen)
+        val base = Modifier.padding(bottom = edge).offset(y = drop)
+            .let { if (fillSize) it.fillMaxSize() else it.fillMaxWidth() }
+            .clip(Shape).background(color)
             .let { if (borderColor != null) it.border(2.dp, borderColor, Shape) else it }
             .let {
                 if (onClick != null) {
@@ -171,6 +175,7 @@ fun LqTile(
                 color = if (enabled) iconColor else lq.border,
                 edgeColor = if (enabled) iconEdge else lq.border,
                 modifier = Modifier.size(52.dp),
+                fillSize = true,
             ) { BadgeContent(badge) }
             androidx.compose.foundation.layout.Spacer(Modifier.width(14.dp))
             androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
