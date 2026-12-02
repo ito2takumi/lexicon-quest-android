@@ -1,0 +1,88 @@
+package io.github.ito2takumi.lexiconquest.pronunciation
+
+import io.github.ito2takumi.lexiconquest.pronunciation.db.AttemptEntity
+import io.github.ito2takumi.lexiconquest.pronunciation.db.PhonemeResultEntity
+import io.github.ito2takumi.lexiconquest.pronunciation.db.PronSettingEntity
+import io.github.ito2takumi.lexiconquest.pronunciation.db.PronunciationDao
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.flatMapLatest
+import kotlinx.coroutines.flow.map
+import java.time.LocalDate
+import java.time.ZoneId
+
+/** Recording time in the current billing month (SPEC 7.2) */
+data class UsageSummary(val usedSec: Double, val resetDay: Int, val nextReset: LocalDate) {
+    val ratio: Double get() = usedSec / Usage.LIMIT_SEC
+    val level: Usage.Level get() = Usage.level(usedSec)
+}
+
+/** Saves attempts and phoneme scores, and reads the monthly usage (SPEC 7.2, 7.2.1) */
+class PronunciationStore(
+    private val dao: PronunciationDao,
+    private val zone: () -> ZoneId = { ZoneId.systemDefault() },
+    private val now: () -> Long = { System.currentTimeMillis() },
+) {
+    val resetDay: Flow<Int> = dao.setting(KEY_RESET_DAY).map { v ->
+        Usage.clampResetDay(v?.toIntOrNull() ?: Usage.DEFAULT_RESET_DAY)
+    }
+
+    @OptIn(ExperimentalCoroutinesApi::class)
+    val usage: Flow<UsageSummary> = resetDay.flatMapLatest { day ->
+        val z = zone()
+        val today = java.time.Instant.ofEpochMilli(now()).atZone(z).toLocalDate()
+        val start = Usage.periodStart(today, day)
+        dao.recordedSecSince(start.atStartOfDay(z).toInstant().toEpochMilli()).map { sec ->
+            UsageSummary(sec, day, Usage.nextPeriodStart(today, day))
+        }
+    }
+
+    suspend fun setResetDay(day: Int) {
+        dao.putSetting(PronSettingEntity(KEY_RESET_DAY, Usage.clampResetDay(day).toString()))
+    }
+
+    /** Save a scored attempt and its phonemes */
+    suspend fun saveScored(referenceText: String, kind: String, result: AssessmentResult) {
+        val at = now()
+        dao.insertAttemptWithPhonemes(
+            AttemptEntity(
+                at = at, referenceText = referenceText, kind = kind, recordedSec = result.recordedSec,
+                scored = true, pronScore = result.pronunciation, accuracy = result.accuracy,
+            ),
+        ) { id -> phonemeRows(result, id, at) }
+    }
+
+    /** Save an attempt that was sent to Azure but could not be scored (it still counts toward the limit) */
+    suspend fun saveUnscored(referenceText: String, kind: String, recordedSec: Double) {
+        dao.insertAttempt(
+            AttemptEntity(
+                at = now(), referenceText = referenceText, kind = kind, recordedSec = recordedSec,
+                scored = false, pronScore = null, accuracy = null,
+            ),
+        )
+    }
+
+    companion object {
+        const val KIND_WORD = "word"
+        const val KIND_PASSAGE = "passage"
+        private const val KEY_RESET_DAY = "quotaResetDay"
+
+        /** Phoneme rows of one result. Inserted words (not in the reference text) are skipped */
+        fun phonemeRows(result: AssessmentResult, attemptId: Long, at: Long): List<PhonemeResultEntity> =
+            result.words.filter { it.errorType != "Insertion" }.flatMap { w ->
+                w.phonemes.mapIndexed { i, p ->
+                    val top = p.nBest.firstOrNull()?.first
+                    PhonemeResultEntity(
+                        attemptId = attemptId,
+                        word = w.word.lowercase(),
+                        index = i,
+                        azure = p.phoneme,
+                        arpabet = Phonemes.toArpabet(p.phoneme) ?: "",
+                        accuracy = p.accuracy,
+                        heard = if (top != null && top != p.phoneme) top else "",
+                        at = at,
+                    )
+                }
+            }
+    }
+}

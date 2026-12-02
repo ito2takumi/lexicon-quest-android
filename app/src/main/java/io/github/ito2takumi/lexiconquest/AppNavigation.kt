@@ -163,7 +163,7 @@ fun AppNavigation(container: AppContainer) {
                 )
                 Route.Licenses -> LicensesScreen(container.content, onBack = { pop() })
                 Route.Pronunciation -> PronunciationScreen(
-                    viewModel = viewModel(key = "pronunciation", factory = PronunciationViewModel.factory(container.azure)),
+                    viewModel = viewModel(key = "pronunciation", factory = PronunciationViewModel.factory(container.azure, container.pronunciationDb)),
                     onBack = { pop() },
                 )
                 Route.Rewards -> RewardsScreen(

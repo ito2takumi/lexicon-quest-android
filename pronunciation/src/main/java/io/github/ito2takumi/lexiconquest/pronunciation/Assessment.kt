@@ -38,13 +38,18 @@ data class AssessmentResult(
     val completeness: Double,
     val pronunciation: Double,
     val words: List<WordScore>,
-    /** Recording length in seconds (SPEC 7.2 usage tracking) */
+    /** Length of the recognized speech in seconds */
     val durationSec: Double,
+    /** Time the microphone was open, in seconds: counted toward the monthly limit (SPEC 7.2) */
+    val recordedSec: Double = durationSec,
 )
 
 /** Why scoring did not happen (SPEC 7.7). The UI shows the reason */
-class AssessmentException(val kind: Kind, message: String) : Exception(message) {
+class AssessmentException(val kind: Kind, message: String, val recordedSec: Double = 0.0) : Exception(message) {
     enum class Kind { NO_SPEECH, NETWORK, AUTH, QUOTA, NOT_CONFIGURED, OTHER }
+
+    /** Whether audio probably reached Azure, so the time counts toward the monthly limit (SPEC 7.2) */
+    val countsTowardLimit: Boolean get() = recordedSec > 0 && (kind == Kind.NO_SPEECH || kind == Kind.OTHER)
 }
 
 /**
@@ -72,18 +77,21 @@ class PronunciationAssessor(private val config: AzureConfig) {
         }
         try {
             pa.applyTo(recognizer)
+            val startedAt = System.nanoTime()
             val result = recognizer.recognizeOnceAsync().get()
+            val recorded = (System.nanoTime() - startedAt) / 1e9
             when (result.reason) {
                 ResultReason.RecognizedSpeech -> {
                     val json = result.properties.getProperty(PropertyId.SpeechServiceResponse_JsonResult)
-                    parse(json, result.duration.toDouble() / 10_000_000.0)
+                    parse(json, result.duration.toDouble() / 10_000_000.0).copy(recordedSec = recorded)
                 }
-                ResultReason.NoMatch -> throw AssessmentException(AssessmentException.Kind.NO_SPEECH, "No speech was recognized")
+                ResultReason.NoMatch ->
+                    throw AssessmentException(AssessmentException.Kind.NO_SPEECH, "No speech was recognized", recorded)
                 ResultReason.Canceled -> {
                     val d = CancellationDetails.fromResult(result)
-                    throw AssessmentException(kindOf(d.errorCode), d.errorDetails ?: d.reason.toString())
+                    throw AssessmentException(kindOf(d.errorCode), d.errorDetails ?: d.reason.toString(), recorded)
                 }
-                else -> throw AssessmentException(AssessmentException.Kind.OTHER, result.reason.toString())
+                else -> throw AssessmentException(AssessmentException.Kind.OTHER, result.reason.toString(), recorded)
             }
         } finally {
             recognizer.close()

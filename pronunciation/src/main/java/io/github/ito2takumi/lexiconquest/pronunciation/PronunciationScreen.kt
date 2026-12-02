@@ -22,6 +22,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.FilterChip
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
@@ -48,7 +49,10 @@ import io.github.ito2takumi.lexiconquest.designsystem.BackBar
 import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
 import io.github.ito2takumi.lexiconquest.designsystem.LqTheme
 import io.github.ito2takumi.lexiconquest.designsystem.PrimaryButton
+import io.github.ito2takumi.lexiconquest.pronunciation.db.PronunciationDatabase
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.SharingStarted
+import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
@@ -61,17 +65,36 @@ sealed interface PracticeState {
     data class Error(val kind: AssessmentException.Kind, val message: String) : PracticeState
 }
 
-class PronunciationViewModel(private val assessor: PronunciationAssessor) : ViewModel() {
+class PronunciationViewModel(
+    private val assessor: PronunciationAssessor,
+    private val store: PronunciationStore,
+) : ViewModel() {
     private val _state = MutableStateFlow<PracticeState>(PracticeState.Idle)
     val state: StateFlow<PracticeState> = _state.asStateFlow()
 
+    /** Recording time in the current billing month (SPEC 7.2) */
+    val usage: StateFlow<UsageSummary?> = store.usage.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+    fun setResetDay(day: Int) {
+        viewModelScope.launch { store.setResetDay(day) }
+    }
+
     fun assess(text: String) {
         if (text.isBlank() || _state.value == PracticeState.Listening) return
+        // SPEC 7.2: stop scoring at 100% of the monthly limit
+        if (usage.value?.level == Usage.Level.STOP) {
+            _state.value = PracticeState.Error(AssessmentException.Kind.QUOTA, "Monthly limit reached")
+            return
+        }
+        val ref = text.trim()
         _state.value = PracticeState.Listening
         viewModelScope.launch {
             _state.value = try {
-                PracticeState.Done(assessor.assessOnce(text.trim()))
+                val r = assessor.assessOnce(ref)
+                store.saveScored(ref, PronunciationStore.KIND_WORD, r)
+                PracticeState.Done(r)
             } catch (e: AssessmentException) {
+                if (e.countsTowardLimit) store.saveUnscored(ref, PronunciationStore.KIND_WORD, e.recordedSec)
                 PracticeState.Error(e.kind, e.message ?: "")
             } catch (e: Exception) {
                 PracticeState.Error(AssessmentException.Kind.OTHER, e.message ?: e.toString())
@@ -80,8 +103,8 @@ class PronunciationViewModel(private val assessor: PronunciationAssessor) : View
     }
 
     companion object {
-        fun factory(config: AzureConfig): ViewModelProvider.Factory =
-            viewModelFactory { initializer { PronunciationViewModel(PronunciationAssessor(config)) } }
+        fun factory(config: AzureConfig, db: PronunciationDatabase): ViewModelProvider.Factory =
+            viewModelFactory { initializer { PronunciationViewModel(PronunciationAssessor(config), PronunciationStore(db.dao())) } }
     }
 }
 
@@ -100,6 +123,7 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
     BackHandler(onBack = onBack)
     val context = LocalContext.current
     val state by viewModel.state.collectAsStateWithLifecycle()
+    val usage by viewModel.usage.collectAsStateWithLifecycle()
     var text by remember { mutableStateOf("think") }
     var micGranted by remember {
         mutableStateOf(ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED)
@@ -117,6 +141,7 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
         Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text("Say the word or phrase after pressing the button. Your voice is sent to Azure for scoring and is not saved.",
                 color = lq.muted)
+            usage?.let { UsageView(it, viewModel::setResetDay) }
             OutlinedTextField(text, { text = it }, label = { Text("Word or phrase") }, singleLine = true, modifier = Modifier.fillMaxWidth())
             FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 SAMPLES.forEach { w -> FilterChip(selected = text == w, onClick = { text = w }, label = { Text(w) }) }
@@ -142,7 +167,9 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
                         AssessmentException.Kind.NO_SPEECH -> "No speech was heard. Try again a little closer to the microphone."
                         AssessmentException.Kind.NETWORK -> "Could not reach Azure. Check the network connection."
                         AssessmentException.Kind.AUTH -> "Azure rejected the key or region. Check local.properties."
-                        AssessmentException.Kind.QUOTA -> "The free quota or request limit was reached. Try again later."
+                        AssessmentException.Kind.QUOTA -> if (usage?.level == Usage.Level.STOP)
+                            "This month's 5 hours are used up. Scoring stops until ${usage?.nextReset}."
+                        else "The free quota or request limit was reached. Try again later."
                         AssessmentException.Kind.NOT_CONFIGURED -> "The Azure key or region is not set in local.properties."
                         AssessmentException.Kind.OTHER -> "Scoring failed: ${s.message}"
                     },
@@ -198,5 +225,37 @@ private fun ScoreLabel(label: String, v: Double) {
     Column {
         Text(label, style = MaterialTheme.typography.labelSmall, color = LqTheme.colors.muted)
         Text("${v.toInt()}", style = MaterialTheme.typography.titleLarge, color = scoreColor(v))
+    }
+}
+
+/** Monthly recording time against the 5-hour limit, and the billing reset day (SPEC 7.2) */
+@Composable
+private fun UsageView(u: UsageSummary, onResetDay: (Int) -> Unit) {
+    val lq = LqTheme.colors
+    val color = when (u.level) {
+        Usage.Level.OK -> lq.muted
+        Usage.Level.WARN -> LqPalette.Gold
+        Usage.Level.STOP -> lq.wrongFg
+    }
+    Column(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(lq.surfaceRaised).padding(12.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        Text(
+            "This month: ${"%.1f".format(u.usedSec / 60)} / ${(Usage.LIMIT_SEC / 60).toInt()} min (${(u.ratio * 100).toInt()}%)",
+            color = color,
+        )
+        LinearProgressIndicator(progress = { u.ratio.toFloat().coerceIn(0f, 1f) }, color = color, modifier = Modifier.fillMaxWidth())
+        when (u.level) {
+            Usage.Level.WARN -> Text("Over 80% of the free 5 hours.", color = color, style = MaterialTheme.typography.bodySmall)
+            Usage.Level.STOP -> Text("Limit reached. Scoring is stopped.", color = color, style = MaterialTheme.typography.bodySmall)
+            Usage.Level.OK -> Unit
+        }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text("Resets on day ${u.resetDay} (next: ${u.nextReset})", style = MaterialTheme.typography.bodySmall,
+                color = lq.muted, modifier = Modifier.weight(1f))
+            TextButton(onClick = { onResetDay(u.resetDay - 1) }, enabled = u.resetDay > 1) { Text("−") }
+            TextButton(onClick = { onResetDay(u.resetDay + 1) }, enabled = u.resetDay < 28) { Text("+") }
+        }
     }
 }

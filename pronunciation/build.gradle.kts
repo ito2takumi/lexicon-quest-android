@@ -1,6 +1,8 @@
 plugins {
   alias(libs.plugins.android.library)
   alias(libs.plugins.kotlin.compose)
+  alias(libs.plugins.ksp)
+  alias(libs.plugins.room)
 }
 
 // Pronunciation module (SPEC 7). Independent: depends on no other module except designsystem
@@ -26,6 +28,10 @@ android {
   }
 }
 
+room {
+  schemaDirectory("$projectDir/schemas")
+}
+
 dependencies {
   implementation(project(":designsystem"))
   implementation(libs.azure.speech)
@@ -34,6 +40,9 @@ dependencies {
   implementation(libs.androidx.lifecycle.runtime.compose)
   implementation(libs.kotlinx.coroutines.core)
   implementation(libs.kotlinx.serialization.json)
+  implementation(libs.androidx.room.runtime)
+  implementation(libs.androidx.room.ktx)
+  ksp(libs.androidx.room.compiler)
   debugImplementation(libs.androidx.compose.ui.tooling)
   testImplementation(libs.junit)
 }

@@ -20,4 +20,6 @@ class AppContainer(context: Context) {
     /** Azure settings for the pronunciation module (SPEC 4.5, 7) */
     val azure = io.github.ito2takumi.lexiconquest.pronunciation.AzureConfig(BuildConfig.AZURE_SPEECH_KEY, BuildConfig.AZURE_SPEECH_REGION)
     val backup by lazy { BackupRepository(db, File(context.filesDir, "backups")) }
+    /** The pronunciation module's own database (SPEC 7.1) */
+    val pronunciationDb by lazy { io.github.ito2takumi.lexiconquest.pronunciation.db.PronunciationDatabase.create(context) }
 }

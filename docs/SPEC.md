@@ -441,6 +441,14 @@ azure.speech.region=<リージョン。例: japaneast>
 - 無料枠(F0)のリソースだけを使い、S0への切り替えはしない。
 - 音声は端末に保存しない(Azureへ送信のみ)。必要になれば別途仕様を追加する。
 - 録音時間(秒)を記録し、月の合計を18,000秒(5時間)に対する割合で表示する。80%で警告、100%で採点を停止する。
+  - 録音時間は、マイクを開いてから結果が返るまでの実際の経過時間(話す前の無音を含む。多めに数える側に倒す)。採点できなかった録音(声が聞こえない等)も、Azure へ音声を送っていれば数える。
+  - 「月」は Azure の請求の区切り日で区切る。区切り日(1〜28、既定 1)は発音画面で設定できる。期間は「直近の区切り日(その日を含む)から次の区切り日の前日まで」。日付は端末のローカル日付。
+
+### 7.2.1 保存(発音専用の Room、`pronunciation.db`)
+- `Attempt`: id、at(エポックミリ秒)、referenceText、kind(`word` / `passage`)、recordedSec、scored(採点できたか)、pronScore、accuracy
+- `PhonemeResult`: attemptId、word(参照テキスト中の語、小文字)、index(語の中の位置、0始まり)、azure(Azure の記号)、arpabet(7.3 の対応。表にない記号なら空)、accuracy、heard(N-best の1位が期待の音素と違うときのその記号。同じなら空)、at
+- `PronSetting`: key、value(区切り日など)
+- 他のDBとは共有しない。バックアップ(8.4)の対象外(必要になれば別途仕様を追加する)。
 
 ### 7.3 音素の表記対応
 CMUdict(ARPAbet)と Azure の IPA 出力を対応づける表を `tools/` と `pronunciation/` に持つ。
