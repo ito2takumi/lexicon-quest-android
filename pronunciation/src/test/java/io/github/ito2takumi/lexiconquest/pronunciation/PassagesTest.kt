@@ -26,6 +26,14 @@ class PassagesTest {
     }
 
     @Test
+    fun weakPhonemesComeFirst() {
+        val ps = listOf(p("a"), p("b").copy(phonemeCoverage = mapOf("TH" to 2)), p("c").copy(phonemeCoverage = mapOf("TH" to 5, "R" to 1)))
+        assertEquals("c", Passages.pickNext(ps, mapOf("text of c" to 9), null, setOf("TH"))!!.id)
+        assertEquals("b", Passages.pickNext(ps, emptyMap(), "c", setOf("TH"))!!.id)
+        assertEquals("a", Passages.pickNext(ps, emptyMap(), null, emptySet())!!.id)
+    }
+
+    @Test
     fun neverTheSameTwiceUnlessOnlyOne() {
         val ps = listOf(p("a"), p("b"))
         assertEquals("b", Passages.pickNext(ps, emptyMap(), "a")!!.id)

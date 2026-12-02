@@ -15,6 +15,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -74,8 +75,8 @@ sealed interface PracticeState {
     data class Error(val kind: AssessmentException.Kind, val message: String) : PracticeState
 }
 
-/** Word practice (a word or short phrase) or passage practice (SPEC 7.4-1) */
-enum class PracticeMode { WORD, PASSAGE }
+/** Word practice (a word or short phrase), passage practice (SPEC 7.4-1), or the weak-sound list (SPEC 7.4-2) */
+enum class PracticeMode { WORD, PASSAGE, WEAK }
 
 class PronunciationViewModel(
     private val assessor: PronunciationAssessor,
@@ -92,6 +93,12 @@ class PronunciationViewModel(
     val passage: StateFlow<Passage?> = _passage.asStateFlow()
     private var passages: List<Passage> = emptyList()
 
+    /** Weak-sound figures per phoneme (SPEC 7.4-2); null until first read */
+    private val _stats = MutableStateFlow<List<PhonemeStat>?>(null)
+    val stats: StateFlow<List<PhonemeStat>?> = _stats.asStateFlow()
+
+    private suspend fun refreshStats(): List<PhonemeStat> = store.phonemeStats().also { _stats.value = it }
+
     /** The trimmer of the recording in progress, so that Stop can end it */
     @Volatile private var trimmer: SpeechTrimmer? = null
 
@@ -103,7 +110,8 @@ class PronunciationViewModel(
     init {
         viewModelScope.launch {
             passages = withContext(Dispatchers.IO) { loadPassages() }
-            _passage.value = Passages.pickNext(passages, store.passageAttempts(), null)
+            val weak = WeakPhonemes.weakSet(refreshStats())
+            _passage.value = Passages.pickNext(passages, store.passageAttempts(), null, weak)
         }
     }
 
@@ -115,13 +123,15 @@ class PronunciationViewModel(
         if (busy || m == _mode.value) return
         _mode.value = m
         _state.value = PracticeState.Idle
+        if (m == PracticeMode.WEAK) viewModelScope.launch { refreshStats() }
     }
 
     /** Another passage: fewest attempts first, never the one on screen (SPEC 7.6) */
     fun nextPassage() {
         if (busy) return
         viewModelScope.launch {
-            _passage.value = Passages.pickNext(passages, store.passageAttempts(), _passage.value?.id)
+            val weak = WeakPhonemes.weakSet(_stats.value ?: refreshStats())
+            _passage.value = Passages.pickNext(passages, store.passageAttempts(), _passage.value?.id, weak)
             _state.value = PracticeState.Idle
         }
     }
@@ -160,6 +170,7 @@ class PronunciationViewModel(
                 _state.value = PracticeState.Scoring
                 val r = score(pcm)
                 store.saveScored(ref, kind, r)
+                refreshStats()
                 PracticeState.Done(r)
             } catch (e: AssessmentException) {
                 if (e.countsTowardLimit) store.saveUnscored(ref, kind, e.recordedSec)
@@ -205,6 +216,7 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
     val usage by viewModel.usage.collectAsStateWithLifecycle()
     val mode by viewModel.mode.collectAsStateWithLifecycle()
     val passage by viewModel.passage.collectAsStateWithLifecycle()
+    val stats by viewModel.stats.collectAsStateWithLifecycle()
     var text by remember { mutableStateOf("think") }
     var micGranted by remember {
         mutableStateOf(ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED)
@@ -228,6 +240,8 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
                     enabled = !busy, label = { Text("Word") })
                 FilterChip(selected = mode == PracticeMode.PASSAGE, onClick = { viewModel.setMode(PracticeMode.PASSAGE) },
                     enabled = !busy, label = { Text("Passage") })
+                FilterChip(selected = mode == PracticeMode.WEAK, onClick = { viewModel.setMode(PracticeMode.WEAK) },
+                    enabled = !busy, label = { Text("Weak sounds") })
             }
             when (mode) {
                 PracticeMode.WORD -> {
@@ -252,8 +266,11 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
                     Text("Read it aloud at a natural pace. Press Stop when you finish (it also stops after 3 seconds of silence).",
                         style = MaterialTheme.typography.bodySmall, color = lq.muted)
                 }
+                PracticeMode.WEAK -> WeakSoundsView(stats)
             }
-            if (mode == PracticeMode.PASSAGE && state == PracticeState.Listening) {
+            if (mode == PracticeMode.WEAK) {
+                // The list only; practice of weak sounds comes with the phoneme practice screen (SPEC 7.4-3)
+            } else if (mode == PracticeMode.PASSAGE && state == PracticeState.Listening) {
                 PrimaryButton("Stop", onClick = viewModel::stop)
             } else {
                 PrimaryButton(if (busy) "Listening…" else "Record and score",
@@ -293,7 +310,11 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
                     },
                     color = lq.wrongFg,
                 )
-                is PracticeState.Done -> if (mode == PracticeMode.WORD) ResultView(s.result) else PassageResultView(s.result)
+                is PracticeState.Done -> when (mode) {
+                    PracticeMode.WORD -> ResultView(s.result)
+                    PracticeMode.PASSAGE -> PassageResultView(s.result)
+                    PracticeMode.WEAK -> Unit
+                }
                 PracticeState.Idle -> Unit
             }
         }
@@ -428,6 +449,62 @@ private fun UsageView(u: UsageSummary, onResetDay: (Int) -> Unit) {
                 color = lq.muted, modifier = Modifier.weight(1f))
             TextButton(onClick = { onResetDay(u.resetDay - 1) }, enabled = u.resetDay > 1) { Text("−") }
             TextButton(onClick = { onResetDay(u.resetDay + 1) }, enabled = u.resetDay < 28) { Text("+") }
+        }
+    }
+}
+
+/**
+ * Weak-sound list (SPEC 7.4-2): each phoneme's mean strict score over its latest 10 samples, the change from
+ * the 10 before, what it was heard as, and recent mistakes. Worst first; below 75 is a weak sound (SPEC 7.5).
+ */
+@Composable
+private fun WeakSoundsView(stats: List<PhonemeStat>?) {
+    val lq = LqTheme.colors
+    if (stats == null) {
+        CircularProgressIndicator()
+        return
+    }
+    if (stats.isEmpty()) {
+        Text("No records yet. Practice some words or a passage first.", color = lq.muted)
+        return
+    }
+    val weak = stats.count { it.isWeak }
+    Text(
+        if (weak == 0) "No weak sounds right now (every sound averages ${WeakPhonemes.THRESHOLD.toInt()} or more)."
+        else "Weak sounds: $weak (average below ${WeakPhonemes.THRESHOLD.toInt()} over the last ${WeakPhonemes.WINDOW} times)",
+        color = if (weak == 0) lq.muted else lq.wrongFg,
+    )
+    stats.forEach { st ->
+        Column(
+            Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(lq.surfaceRaised).padding(12.dp),
+            verticalArrangement = Arrangement.spacedBy(4.dp),
+        ) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("/${st.ipa}/", style = MaterialTheme.typography.titleLarge, color = scoreColor(st.recentAvg),
+                    modifier = Modifier.padding(end = 8.dp))
+                // Not only color (SPEC 9): weak sounds carry a label
+                if (st.isWeak) Text("WEAK", style = MaterialTheme.typography.labelSmall, color = lq.wrongFg)
+                Spacer(Modifier.weight(1f))
+                Text("${st.recentAvg.toInt()}", style = MaterialTheme.typography.titleLarge, color = scoreColor(st.recentAvg))
+            }
+            val trend = st.previousAvg?.let { prev ->
+                val d = (st.recentAvg - prev).toInt()
+                when {
+                    d > 0 -> "up $d from ${prev.toInt()}"
+                    d < 0 -> "down ${-d} from ${prev.toInt()}"
+                    else -> "same as before (${prev.toInt()})"
+                }
+            } ?: "not enough records to compare yet"
+            Text("Last ${st.recentCount} times · $trend", style = MaterialTheme.typography.bodySmall, color = lq.muted)
+            if (st.confusions.isNotEmpty()) {
+                Text("Heard as: " + st.confusions.joinToString("  ") { (ph, n) -> "/$ph/ ×$n" },
+                    style = MaterialTheme.typography.bodySmall, color = lq.wrongFg)
+            }
+            if (st.recentErrors.isNotEmpty()) {
+                Text("Recent mistakes: " + st.recentErrors.joinToString(", ") { e ->
+                    e.word + (if (e.heard.isNotEmpty()) " (/${e.heard}/)" else "") + " ${e.strict.toInt()}"
+                }, style = MaterialTheme.typography.bodySmall)
+            }
         }
     }
 }

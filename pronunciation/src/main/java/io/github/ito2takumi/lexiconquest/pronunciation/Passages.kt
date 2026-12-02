@@ -37,11 +37,14 @@ object Passages {
         context.assets.open("passages.json").bufferedReader(Charsets.UTF_8).use { parse(it.readText()) }
 
     /**
-     * The next passage (SPEC 7.6, until weak phonemes exist): fewest scored attempts first, in file order,
-     * never [avoid] (the one just practiced or shown) unless it is the only one.
+     * The next passage (SPEC 7.6): the most occurrences of the weak phonemes first, then the fewest scored
+     * attempts, then file order. Never [avoid] (the one on screen) unless it is the only one.
      */
-    fun pickNext(passages: List<Passage>, attemptsByText: Map<String, Int>, avoid: String?): Passage? {
+    fun pickNext(passages: List<Passage>, attemptsByText: Map<String, Int>, avoid: String?, weak: Set<String> = emptySet()): Passage? {
         val pool = passages.filter { it.id != avoid }.ifEmpty { passages }
-        return pool.minByOrNull { attemptsByText[it.text] ?: 0 }
+        return pool.sortedWith(
+            compareByDescending<Passage> { p -> weak.sumOf { p.phonemeCoverage[it] ?: 0 } }
+                .thenBy { attemptsByText[it.text] ?: 0 },
+        ).firstOrNull()
     }
 }

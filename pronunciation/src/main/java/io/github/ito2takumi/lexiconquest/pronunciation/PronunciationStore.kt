@@ -41,6 +41,15 @@ class PronunciationStore(
     suspend fun passageAttempts(): Map<String, Int> =
         dao.scoredCounts(KIND_PASSAGE).associate { it.referenceText to it.n }
 
+    /** Weak-sound figures of every phoneme with records (SPEC 7.4-2, 7.5). Small reads: 39 x 20 rows at most */
+    suspend fun phonemeStats(): List<PhonemeStat> = WeakPhonemes.stats(
+        Phonemes.ARPABET_TO_AZURE.keys.associateWith { arpa ->
+            dao.latestPhonemes(arpa, WeakPhonemes.WINDOW * 2).map {
+                PhonemeSample(it.arpabet, it.word, it.azure, it.accuracy, it.heard, it.at)
+            }
+        },
+    )
+
     suspend fun setResetDay(day: Int) {
         dao.putSetting(PronSettingEntity(KEY_RESET_DAY, Usage.clampResetDay(day).toString()))
     }

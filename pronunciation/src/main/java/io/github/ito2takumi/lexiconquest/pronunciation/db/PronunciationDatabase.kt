@@ -71,6 +71,10 @@ interface PronunciationDao {
     @Query("SELECT referenceText, COUNT(*) AS n FROM attempt WHERE kind = :kind AND scored = 1 GROUP BY referenceText")
     suspend fun scoredCounts(kind: String): List<TextCount>
 
+    /** Latest phoneme scores of one phoneme, newest first (SPEC 7.4-2) */
+    @Query("SELECT * FROM phoneme_result WHERE arpabet = :arpabet ORDER BY at DESC, id DESC LIMIT :limit")
+    suspend fun latestPhonemes(arpabet: String, limit: Int): List<PhonemeResultEntity>
+
     @Query("SELECT value FROM pron_setting WHERE `key` = :key")
     fun setting(key: String): Flow<String?>
 
