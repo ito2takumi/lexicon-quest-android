@@ -23,7 +23,7 @@ Web版 Lexicon Quest(`legacy/index.html`、単一HTML、約1,660行)の次の3�
 
 ### 1.3 前提
 - 利用者は1人(開発者本人)。1日の利用はアプリを開いて約30分、発話は正味で数分。
-- 発音以外はすべて端末内で完結し、オフラインで動く。
+- 発音以外はすべて端末内で完結し、オフラインで動く。例外として、語の写真だけはネットに接続しているときに表示する(5.8)。ネットがなくても写真が出ないだけで、他の機能は変わらない。
 - 英語の手本は米音(General American, `en-US`)。
 - リポジトリは Public。個人の進捗データ、バックアップの実データ、キー類は絶対にコミットしない(4.1、8.2)。
 - 動作確認は Android の実機だけで行う。エミュレータ(AVD)は作らない。
@@ -211,7 +211,11 @@ azure.speech.region=<リージョン。例: japaneast>
     "text": "duct (lead) + -ile (able to be)" | null,   // 手書きの説明(あれば優先して表示)
     "parts": [ { "text": "duct", "meaning": "lead", "elementId": "el_duct" | null } ] },
   "legacyHeadwords": ["artefact"],              // Web版のつづりが違う場合のみ(8.3 の対応づけに使う)
-  "legacyDiagnosticIndex": 0 }                  // Web版の診断の添字(0〜299。8.1 の lqd2 の対応づけに使う)。Web版の診断の語のみ
+  "legacyDiagnosticIndex": 0,                   // Web版の診断の添字(0〜299。8.1 の lqd2 の対応づけに使う)。Web版の診断の語のみ
+  "context": "A researcher maps how ...",       // 場面を説明する一文(In context)。なければ省略
+  "figure": "parents → child ← extended family",// 流れ図の元の文(→ ← ↔ で区切る)。なければ省略
+  "plot": { "caption": "...", "svg": "<path .../>" }, // 概念図(5.8)。なければ省略
+  "photo": { "topic": "Atoll", "url": "...", "link": "..." } } // 写真(5.8)。url/link は固定の画像がある語のみ
 ```
 - `vocab_words.json` は `{ schemaVersion, domains: [{id, name}], words: [...] }`(分野の表示名も持つ)。
 - `vocab_words.json`・`vocab_packs.json`・`context_items.json` は `python tools/build_vocab.py` で生成する(手で編集しない)。元データは `legacy/index.html` と `tools/vocab_src/`(Web版の語の品詞・難易度・米式つづりは `meta.tsv`、Web版の語の定義の書き直しと例文の追加は `existing_edits.tsv`)。
@@ -287,6 +291,15 @@ azure.speech.region=<リージョン。例: japaneast>
 
 ### 5.6 進捗の再計算ルール
 パックのレッスン完了や単元の「点」は保存値だけに頼らず、必要なときに復習状態から再計算できるようにする(語や単元の組み替えで保存値が合わなくなるのを避ける)。
+
+### 5.8 図と写真(Web版から移す)
+- 種類: ① 写真(約190語。Web版の `MEDIA_ROWS` と `PHOTOS`)、② 概念図(19語。Web版の `plotted`。SVG の図形)、③ 流れ図(約400語。Web版の `CONTEXT_ROWS`・`EXTRA_ROWS` の図の文。箱と矢印)。あわせて「In context」の一文も移す。
+- ②③と一文は `tools/build_vocab.py` が JSON(語の `plot`・`figure`・`context`、Word Components の例語の `plot`・`photo`)に入れ、オフラインで表示する。②は Web版の式の中に JavaScript の繰り返しがあるため、一度だけ展開して `tools/vocab_src/legacy_plots.json` に置き、以後はそれを元データとする。
+- ① 写真は、表示するときにネットから取得する(Web版と同じ)。固定の URL がある語はその画像を、それ以外は Wikipedia の API(`pageimages`、幅480px)で `topic` の記事の画像を取る。
+  - 端末に保存しない(Web版と同じ)。表示中だけメモリに置く。ネットがない・取得できないときは写真の枠を出さない。
+  - 出典: 画像の下に、出典(Wikipedia の記事、または固定の画像の出典ページ)へのリンクを置く。
+- 表示する場所: 語彙の学習カードと正誤表示のカード、Word Components の正誤表示のカード(例語に写真・図があるとき)。
+- 教科書(OpenStax)と Cambridge Dictionary へのリンクは移さない。
 
 ### 5.7 発音記号(IPA)と CMUdict
 - 語彙と Word Components の例語の IPA は、`tools/` が生成して JSON に入れる(オフラインで表示するため)。
@@ -567,11 +580,12 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 ---
 
 ## 9. 非機能要件
-- オフライン: 発音以外はネットワーク不要。IPA と語の分解もアプリ内のデータだけで表示する。
+- オフライン: 発音と語の写真(5.8)以外はネットワーク不要。IPA、語の分解、図もアプリ内のデータだけで表示する。
 - 起動: コールドスタートでホーム表示まで2秒程度(目安)。JSONの読み込みは起動時に非同期で行う。
 - 保存: レッスン完了ごとに保存する。強制終了で進捗を失わない。
 - アクセシビリティ: 文字の拡大に追従する。色だけに頼らず、正誤にアイコンも併記する。
-- プライバシー: Azure へ送るのは発音練習の音声のみ。保存はしない。
+- プライバシー: Azure へ送るのは発音練習の音声のみ。保存はしない。写真の表示では、語の写真の題名(`topic`)が Wikipedia に、固定の画像の URL がその配信元(NASA など)に送られる。進捗などの利用者のデータは送らない。
+- 保存場所: 進捗は端末内の DB、自動バックアップは端末内の `files/backups/`。キャッシュ用のフォルダには何も置かない。Android の自動バックアップは無効(`allowBackup=false`)なので、データを守る手段は Backup & transfer のファイル保存(8.4)。
 - ライセンス表示: アプリ内に、同梱したデータ・素材(CMUdict、Material Symbols)の著作権表示とライセンス文を表示する画面を置く。ライセンス文はビルド時に `third_party/` から assets にコピーする(二重に持たない)。
 
 ---
