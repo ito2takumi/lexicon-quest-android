@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Debug builds install as a separate app (SPEC 4.5), so the name says so -->
+    <string name="app_name">Lexicon Quest (dev)</string>
+</resources>

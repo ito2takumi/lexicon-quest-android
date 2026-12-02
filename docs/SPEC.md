@@ -131,6 +131,7 @@ release.keyPassword=<鍵のパスワード>
 `app/build.gradle.kts` が読み取り、`BuildConfig` に渡す。キーをソース・ログ・コミットに出さない。
 - リリース版の署名(`./gradlew assembleRelease`): `release.*` の4つがそろっているときだけ、その鍵で署名する。鍵ファイルはリポジトリの外に置き、コミットしない(`.gitignore` で `*.jks` を除外)。どのマシンでも同じ鍵ファイルを使う(署名が変わると上書きできず、入れ直しで端末のデータが消えるため)。鍵ファイルとパスワードは別に保管する。
 - リリース版はコードの縮小(R8)をしない(Azure Speech SDK と Room の反射を壊さないため)。
+- 普段使うのはリリース版。更新は `./gradlew assembleRelease` の APK を `adb install -r` で上書きする(データは残る)。開発版(debug)は ID が `io.github.ito2takumi.lexiconquest.debug`、名前が「Lexicon Quest (dev)」の別アプリとして入り、リリース版のデータに触れない。実機での動作確認は開発版で行う。
 
 ### 4.6 Windows での準備
 1. Android Studio(安定版)をインストールする。

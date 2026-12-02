@@ -79,6 +79,11 @@ android {
   }
 
   buildTypes {
+    debug {
+      // A separate app next to the release one, so that trying new builds never touches the real records
+      applicationIdSuffix = ".debug"
+      versionNameSuffix = "-dev"
+    }
     release {
       // No R8 shrinking: keeps the Azure Speech SDK and Room working without keep rules
       isMinifyEnabled = false
