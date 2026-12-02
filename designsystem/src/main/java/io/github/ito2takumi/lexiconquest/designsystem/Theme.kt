@@ -23,6 +23,16 @@ object LqPalette {
     val YellowDark = Color(0xFFC9A000)
     val Red = Color(0xFFFF4B4B)
     val RedDark = Color(0xFFEA2B2B)
+
+    // Theme colors (SPEC 6.5). Used to color sections and kinds
+    val Violet = Color(0xFFCE82FF)
+    val VioletDark = Color(0xFFA568CC)
+    val Teal = Color(0xFF00C2A8)
+    val TealDark = Color(0xFF009C88)
+    val Gold = Color(0xFFE5B800)
+    val GoldDark = Color(0xFFB38F00)
+    val Orange = Color(0xFFFF9600)
+    val OrangeDark = Color(0xFFCC7A00)
 }
 
 /** Colors that are not in Material 3's ColorScheme. */

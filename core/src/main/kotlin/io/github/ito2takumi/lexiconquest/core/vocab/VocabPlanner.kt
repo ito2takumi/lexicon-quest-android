@@ -7,7 +7,6 @@ import io.github.ito2takumi.lexiconquest.core.srs.SpacedRepetition
 data class PackEntry(
     val id: String,
     val title: String,
-    val icon: String,
     /** missed | context | academic | field | foundation */
     val section: String,
     val wordIds: List<String>,
@@ -49,7 +48,7 @@ object VocabPlanner {
                 .mapNotNull { (d, ids) ->
                     if (ids.size >= MISSED_DOMAIN_MIN && d.isNotEmpty()) {
                         PackEntry(
-                            id = "dg_$d", title = data.domainName[d] ?: d, icon = "🎯", section = "missed",
+                            id = "dg_$d", title = data.domainName[d] ?: d, section = "missed",
                             wordIds = ids.sortedBy { data.wordById.getValue(it).difficulty },
                             weak = d in weakDomains, score = "${correct[d] ?: 0}/${asked[d] ?: 0}",
                         )
@@ -60,13 +59,13 @@ object VocabPlanner {
                 }
             out += domainPacks
             if (scattered.isNotEmpty()) {
-                out += PackEntry(SCATTERED_ID, "Scattered misses", "🎯", "missed",
+                out += PackEntry(SCATTERED_ID, "Scattered misses", "missed",
                     scattered.sortedBy { data.wordById.getValue(it).difficulty })
             }
         }
         fun add(groups: Set<String>, section: String) {
             data.packs.filter { it.group in groups }.forEach { p ->
-                out += PackEntry(p.id, p.title, p.icon, section, p.wordIds, weak = p.domain in weakDomains)
+                out += PackEntry(p.id, p.title, section, p.wordIds, weak = p.domain in weakDomains)
             }
         }
         add(setOf("context"), "context")

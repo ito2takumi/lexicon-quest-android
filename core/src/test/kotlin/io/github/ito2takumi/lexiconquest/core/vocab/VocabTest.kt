@@ -89,7 +89,7 @@ class VocabTest {
 
     @Test
     fun lessonsAreChunksOfSix() {
-        val p = PackEntry("x", "x", "x", "field", (1..13).map { "w$it" })
+        val p = PackEntry("x", "x", "field", (1..13).map { "w$it" })
         assertEquals(3, p.lessonCount)
         assertEquals(listOf("w13"), p.lessonWords(2))
     }

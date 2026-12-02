@@ -41,7 +41,12 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.ito2takumi.lexiconquest.core.vocab.PackEntry
 import io.github.ito2takumi.lexiconquest.core.vocab.VocabWord
+import androidx.compose.ui.graphics.Color
+import io.github.ito2takumi.lexiconquest.designsystem.BackBar
 import io.github.ito2takumi.lexiconquest.designsystem.LqDots
+import io.github.ito2takumi.lexiconquest.designsystem.LqIcon
+import io.github.ito2takumi.lexiconquest.designsystem.TileBadge
+import io.github.ito2takumi.lexiconquest.designsystem.monogram
 import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
 import io.github.ito2takumi.lexiconquest.designsystem.LqTheme
 import io.github.ito2takumi.lexiconquest.designsystem.LqTile
@@ -60,12 +65,13 @@ private fun Loading(modifier: Modifier = Modifier) {
     Box(modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
 }
 
-@Composable
-private fun BackBar(title: String, onBack: () -> Unit) {
-    Row(Modifier.fillMaxWidth().padding(8.dp), verticalAlignment = Alignment.CenterVertically) {
-        TextButton(onClick = onBack) { Text("← Back", color = LqPalette.Blue) }
-        Text(title, style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
-    }
+/** Pack mark and color by section (SPEC 6.1): missed red (target), context violet, academic blue, field teal, foundation green */
+fun packBadge(p: PackEntry): Triple<TileBadge, Color, Color> = when (p.section) {
+    "missed" -> Triple(TileBadge.Symbol(LqIcon.Target), LqPalette.Red, LqPalette.RedDark)
+    "context" -> Triple(TileBadge.Label(monogram(p.title)), LqPalette.Violet, LqPalette.VioletDark)
+    "academic" -> Triple(TileBadge.Label(monogram(p.title)), LqPalette.Blue, LqPalette.BlueDark)
+    "field" -> Triple(TileBadge.Label(monogram(p.title)), LqPalette.Teal, LqPalette.TealDark)
+    else -> Triple(TileBadge.Label(monogram(p.title)), LqPalette.Green, LqPalette.GreenDark)
 }
 
 // ---------- Home ----------
@@ -85,7 +91,7 @@ fun VocabHomeScreen(
         item {
             val d = s.diagnostic
             LqTile(
-                icon = "📝", iconColor = LqPalette.Yellow, iconEdge = LqPalette.YellowDark,
+                badge = TileBadge.Symbol(LqIcon.Diagnostic), iconColor = LqPalette.Gold, iconEdge = LqPalette.GoldDark,
                 title = "Diagnostic",
                 subtitle = if (d == null) "Take the test in the browser, then import your result here"
                 else "${d.answers.count { it.correct }}/${d.answers.size} correct" +
@@ -94,11 +100,11 @@ fun VocabHomeScreen(
             )
         }
         if (s.dueReviewCount > 0) item {
-            LqTile("⏰", "Vocabulary Review", "${s.dueReviewCount} due", onReview,
-                iconColor = LqPalette.Blue, iconEdge = LqPalette.BlueDark)
+            LqTile(TileBadge.Symbol(LqIcon.Review), "Vocabulary Review", "${s.dueReviewCount} due", onReview,
+                iconColor = LqPalette.Orange, iconEdge = LqPalette.OrangeDark)
         }
         item {
-            LqTile("🧠", "My Word Bank", "${s.wordBankCount} words · add your own", onWordBank,
+            LqTile(TileBadge.Symbol(LqIcon.WordBank), "My Word Bank", "${s.wordBankCount} words · add your own", onWordBank,
                 iconColor = LqPalette.Blue, iconEdge = LqPalette.BlueDark)
         }
         var lastSection: String? = null
@@ -112,11 +118,15 @@ fun VocabHomeScreen(
             }
             item(key = p.id) {
                 val done = (0 until p.lessonCount).count { "${p.id}#$it" in s.donePackLessons }
+                val allDone = done == p.lessonCount && p.lessonCount > 0
+                val (badge, c, e) = packBadge(p)
                 LqTile(
-                    icon = if (done == p.lessonCount && p.lessonCount > 0) "👑" else p.icon,
+                    badge = if (allDone) TileBadge.Symbol(LqIcon.Crown) else badge,
+                    iconColor = if (allDone) LqPalette.Gold else c,
+                    iconEdge = if (allDone) LqPalette.GoldDark else e,
                     title = p.title,
                     subtitle = buildString {
-                        if (p.weak) append("⚡ ")
+                        if (p.weak) append("Weak field · ")
                         append("${p.wordIds.size} words")
                         p.score?.let { append(" · diagnostic $it") }
                     },
@@ -144,12 +154,14 @@ fun PackScreen(
     val words by dataViewModel.words.collectAsStateWithLifecycle()
     val w = words ?: return Loading(modifier)
     Column(modifier.fillMaxSize()) {
-        BackBar("${pack.icon} ${pack.title}", onBack)
+        BackBar(pack.title, onBack)
         LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             items((0 until pack.lessonCount).toList()) { k ->
                 val done = home?.donePackLessons?.contains("${pack.id}#$k") == true
+                val (_, c, e) = packBadge(pack)
                 LqTile(
-                    icon = if (done) "✓" else "${k + 1}",
+                    badge = if (done) TileBadge.Symbol(LqIcon.Check) else TileBadge.Label("${k + 1}"),
+                    iconColor = c, iconEdge = e,
                     title = "Lesson ${k + 1}",
                     subtitle = pack.lessonWords(k).mapNotNull { w[it]?.headword }.joinToString(", "),
                     onClick = { onStudy(k) },
@@ -226,7 +238,7 @@ fun WordBankScreen(viewModel: WordBankViewModel, onReview: () -> Unit, onBack: (
     var meaning by rememberSaveable { mutableStateOf("") }
     var example by rememberSaveable { mutableStateOf("") }
     Column(modifier.fillMaxSize()) {
-        BackBar("🧠 My Word Bank", onBack)
+        BackBar("My Word Bank", onBack)
         LazyColumn(contentPadding = PaddingValues(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             item {
                 Text("${s.total} words · ${s.due} due · ${s.learned} well learned", color = LqTheme.colors.muted)
@@ -260,19 +272,19 @@ fun DiagnosticImportScreen(viewModel: DiagnosticImportViewModel, onBack: () -> U
     val latest by viewModel.latest.collectAsStateWithLifecycle()
     var text by remember { mutableStateOf("") }
     Column(modifier.fillMaxSize()) {
-        BackBar("📝 Diagnostic", onBack)
+        BackBar("Diagnostic", onBack)
         Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Text("Paste the result text from the diagnostic page (it starts with LQD2.).", color = LqTheme.colors.muted)
             OutlinedTextField(text, { text = it }, label = { Text("Result text") }, modifier = Modifier.fillMaxWidth().height(120.dp))
             PrimaryButton("Import diagnostic result", enabled = text.isNotBlank(), onClick = { viewModel.import(text) })
             when (val st = state) {
-                is ImportState.Error -> Text("✗ ${st.message}", color = LqTheme.colors.wrongFg)
+                is ImportState.Error -> Text("Could not import: ${st.message}", color = LqTheme.colors.wrongFg)
                 is ImportState.Done -> {
                     val o = st.outcome
                     Text(
                         when (o.status) {
-                            io.github.ito2takumi.lexiconquest.data.DiagnosticImport.Status.NEW -> "✓ Imported."
-                            io.github.ito2takumi.lexiconquest.data.DiagnosticImport.Status.REPLACED -> "✓ Updated the same session with more answers."
+                            io.github.ito2takumi.lexiconquest.data.DiagnosticImport.Status.NEW -> "Imported."
+                            io.github.ito2takumi.lexiconquest.data.DiagnosticImport.Status.REPLACED -> "Updated the same session with more answers."
                             io.github.ito2takumi.lexiconquest.data.DiagnosticImport.Status.KEPT -> "This session is already saved with as many answers or more. Nothing changed."
                         } + " ${o.addedToWordBank} words added to your Word Bank.",
                         color = LqTheme.colors.correctFg,

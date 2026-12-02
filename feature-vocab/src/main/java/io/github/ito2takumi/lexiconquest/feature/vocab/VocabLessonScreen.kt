@@ -30,7 +30,13 @@ import io.github.ito2takumi.lexiconquest.core.quiz.LessonState
 import io.github.ito2takumi.lexiconquest.core.quiz.LessonStatus
 import io.github.ito2takumi.lexiconquest.core.vocab.VocabQuestion
 import io.github.ito2takumi.lexiconquest.core.vocab.VocabQuestionType
+import io.github.ito2takumi.lexiconquest.designsystem.FeedbackTitle
+import io.github.ito2takumi.lexiconquest.designsystem.LessonTopBar
+import io.github.ito2takumi.lexiconquest.designsystem.LqIcon
 import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
+import io.github.ito2takumi.lexiconquest.designsystem.MessageScreen
+import io.github.ito2takumi.lexiconquest.designsystem.ResultStat
+import io.github.ito2takumi.lexiconquest.designsystem.RetryLabel
 import io.github.ito2takumi.lexiconquest.designsystem.LqProgressBar
 import io.github.ito2takumi.lexiconquest.designsystem.LqTheme
 import io.github.ito2takumi.lexiconquest.designsystem.OptionButton
@@ -44,15 +50,24 @@ fun VocabLessonScreen(viewModel: VocabLessonViewModel, onClose: () -> Unit, onRe
     BackHandler(onBack = onClose)
     when (val s = state) {
         VocabLessonUiState.Loading -> Box(modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
-        VocabLessonUiState.Empty -> Result(modifier, "🎉", "Nothing to review", "No words are due today.", "Back", onClose)
+        VocabLessonUiState.Empty ->
+            MessageScreen(LqIcon.Celebrate, LqPalette.Green, "Nothing to review", "No words are due today.", "Back", onClose, modifier)
         is VocabLessonUiState.Active -> when (s.lesson.status) {
             LessonStatus.IN_PROGRESS -> QuestionView(s.lesson, viewModel, onClose, modifier)
-            LessonStatus.COMPLETED -> Result(
-                modifier, "🏆", "Lesson complete!",
-                s.title + "\n" + (s.reward?.let { "⚡${it.xpGained} XP · 🔥${it.streak} · accuracy ${s.lesson.accuracyPercent}%" } ?: "…"),
-                "Continue", onClose, enabled = s.reward != null,
+            LessonStatus.COMPLETED -> MessageScreen(
+                LqIcon.Trophy, LqPalette.Green, "Lesson complete!", s.title, "Continue", onClose, modifier,
+                enabled = s.reward != null,
+                stats = {
+                    Row(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+                        ResultStat("XP", LqIcon.Xp, s.reward?.xpGained?.toString() ?: "…", LqPalette.YellowDark)
+                        ResultStat("Accuracy", null, "${s.lesson.accuracyPercent}%", LqPalette.Green)
+                        ResultStat("Streak", LqIcon.Streak, s.reward?.streak?.toString() ?: "…", LqPalette.Orange)
+                    }
+                },
             )
-            LessonStatus.FAILED -> Result(modifier, "💔", "Out of hearts", "Study the cards again, then retry.", "Try again", onRetry)
+            LessonStatus.FAILED -> MessageScreen(
+                LqIcon.HeartBroken, LqPalette.Red, "Out of hearts", "Study the cards again, then retry.", "Try again", onRetry, modifier,
+            )
         }
     }
 }
@@ -63,18 +78,12 @@ private fun QuestionView(l: LessonState<VocabQuestion>, vm: VocabLessonViewModel
     val q = slot.question
     val checked = l.answeredCorrectly
     Column(modifier.fillMaxSize()) {
-        Row(Modifier.fillMaxWidth().padding(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            TextButton(onClick = onClose) { Text("✕", fontSize = 22.sp, color = LqTheme.colors.muted) }
-            LqProgressBar(l.progress, Modifier.weight(1f))
-            Spacer(Modifier.width(12.dp))
-            Text("❤️ ${l.hearts}", style = MaterialTheme.typography.titleMedium, color = LqPalette.Red)
-            Spacer(Modifier.width(8.dp))
-        }
+        LessonTopBar(l.progress, l.hearts, onClose)
         Column(
             Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            if (slot.isRetry) Text("↻ Previous mistake", color = LqPalette.YellowDark, style = MaterialTheme.typography.labelMedium)
+            if (slot.isRetry) RetryLabel()
             Prompt(q)
             Spacer(Modifier.height(4.dp))
             q.options.forEachIndexed { i, opt ->
@@ -102,7 +111,7 @@ private fun QuestionView(l: LessonState<VocabQuestion>, vm: VocabLessonViewModel
                 PrimaryButton("Check", onClick = vm::check, enabled = l.selected != null)
             } else {
                 val fg = if (checked) lq.correctFg else lq.wrongFg
-                Text(if (checked) "✓ Correct!" else "✗ Not quite", color = fg, style = MaterialTheme.typography.titleLarge)
+                FeedbackTitle(checked, fg)
                 if (!checked) Text("Answer: ${q.correct}", color = fg)
                 WordCard(q.word)
                 q.context?.let { Text("Note: ${it.note}", style = MaterialTheme.typography.bodySmall) }
@@ -133,22 +142,5 @@ private fun Prompt(q: VocabQuestion) {
         VocabQuestionType.DEFINITION_TO_WORD -> Text("“${q.prompt}”", style = MaterialTheme.typography.headlineSmall)
         VocabQuestionType.CLOZE -> Text(q.prompt, style = MaterialTheme.typography.titleLarge)
         VocabQuestionType.PARAPHRASE -> Text(bracketBold(q.prompt), style = MaterialTheme.typography.titleLarge)
-    }
-}
-
-@Composable
-private fun Result(
-    modifier: Modifier, emoji: String, title: String, body: String, button: String, onClick: () -> Unit, enabled: Boolean = true,
-) {
-    Column(
-        modifier.fillMaxSize().padding(24.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Center,
-    ) {
-        Text(emoji, fontSize = 72.sp)
-        Text(title, style = MaterialTheme.typography.headlineMedium)
-        Text(body, color = LqTheme.colors.muted, textAlign = TextAlign.Center)
-        Spacer(Modifier.height(32.dp))
-        PrimaryButton(button, onClick = onClick, enabled = enabled)
     }
 }

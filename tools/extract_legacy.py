@@ -258,7 +258,7 @@ def build_components(src: str) -> dict:
             els = sorted(by_unit[ui], key=lambda m: order[m["legacyKeys"][0].split(":", 2)[2]])
             out_units.append({
                 "id": f"un_{lv['level']}_{u['kind']}_{counter[(lv['level'], u['kind'])]:02d}",
-                "level": lv["level"], "kind": u["kind"], "title": u["title"], "icon": u["icon"],
+                "level": lv["level"], "kind": u["kind"], "title": u["title"],
                 "elementIds": [m["id"] for m in els],
             })
     import ipa  # tools/ipa.py (SPEC 5.7)

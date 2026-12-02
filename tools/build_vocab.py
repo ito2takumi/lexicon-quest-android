@@ -274,7 +274,7 @@ def build(src: str) -> tuple[dict, dict, dict]:
     for p in inv["packs"]:
         pid, group = PACK_IDS[p["id"]]
         packs.append({
-            "id": pid, "title": p["t"], "icon": p["ic"], "group": group,
+            "id": pid, "title": p["t"], "group": group,
             "domain": DOMAIN_IDS[p["dm"]] if p["dm"] is not None else None,
             "wordIds": [id_of[x["w"]] for x in p["words"]],
             "legacyIds": [p["id"]],

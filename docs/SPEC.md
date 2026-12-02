@@ -63,6 +63,7 @@ lexicon-quest-android/
 │  └─ index.html              # Web版(参照専用、編集しない)
 ├─ tools/                     # データ変換・検証スクリプト(Python)、診断HTMLの生成
 ├─ third_party/cmudict/       # CMUdict のデータとライセンス(5.7)
+├─ third_party/material-symbols/ # アイコンのライセンスと取得元(6.1)
 ├─ app/                       # アプリ本体(ナビゲーション、AppContainer)
 ├─ core/                      # 純Kotlin(Android非依存): 間隔反復、連続日数、報酬、出題生成
 ├─ data/                      # Room、JSONローダ、バックアップのインポート/エクスポート
@@ -169,7 +170,7 @@ azure.speech.region=<リージョン。例: japaneast>
   "schemaVersion": 1,
   "levels": [ { "level": 1, "name": "Beginner", "goal": "..." }, ... ],   // 6段階
   "units":  [ { "id": "un_1_pre_01", "level": 1, "kind": "p|r|s|o",
-                "title": "...", "icon": "🌱", "elementIds": ["el_un", ...] } ],
+                "title": "...", "elementIds": ["el_un", ...] } ],
   "elements": [ { "id": "el_anti", "forms": ["anti-", "ant-"], "meaning": "against; opposite",
                   "kind": "p|r|s", "origins": ["latin|greek|oe|other", ...],
                   "examples": [ { "word": "antibiotic", "bracket": "[anti]biotic",
@@ -236,7 +237,7 @@ azure.speech.region=<リージョン。例: japaneast>
 
 **パック**
 ```
-{ "id": "pk_steel", "title": "Steel & Metalworking", "icon": "🏭",
+{ "id": "pk_steel", "title": "Steel & Metalworking",
   "group": "foundation|field|gap|phrase|context",
   "domain": "engineering" | null, "wordIds": ["wd_ore", ...], "legacyIds": ["0"] }
 ```
@@ -301,6 +302,14 @@ azure.speech.region=<リージョン。例: japaneast>
 ### 6.1 共通
 - ホーム: モジュールのカード(Word Components / Vocabulary Lab / 発音練習 / Rewards)。ヘッダーに連続日数とXP、タップでRewardsへ。
 - 見た目: Web版の配色を踏襲する(緑 `#58cc02`、青 `#1cb0f6`、黄 `#ffc800`、赤 `#ff4b4b`)。ライト/ダーク両対応。
+- アイコン(Web版の絵文字はすべてやめる。端末ごとに見た目が違い、色や線の太さもそろわないため):
+  - 機能・状態のアイコンは **Material Symbols(Rounded)** にそろえる。`python tools/fetch_icons.py` が取得元の commit を固定して取得し、`designsystem` のベクター画像(`res/drawable/ic_*.xml`)に変換する。コードからは `LqIcon` で使う。ライセンスは Apache 2.0(`third_party/material-symbols/`、ライセンス表示の画面にも載せる)。
+  - 対応: Word Components = extension、Vocabulary Lab = menu_book、発音 = mic、Rewards = emoji_events、連続日数 = local_fire_department、XP = bolt、ハート = favorite、失敗 = heart_broken、鍵 = lock、王冠(5回達成・パック完了) = workspace_premium、チェックポイント = flag / 合格 = military_tech、復習 = history、用語集 = library_books、診断 = quiz、単語帳 = bookmarks、診断で間違えた語 = target、正解/誤答 = task_alt・check / close、再出題 = replay、完了 = emoji_events、なし = celebration。
+  - 単元とパックは絵柄を持たない。タイルの目印は文字(バッジ)にする。単元: 最初の要素の表記(例 `un-`)を種類の色の上に表示(接頭辞 = 青、語根 = 緑、接尾辞 = 紫、古英語 = 金)。パック: 題名の頭文字2字(例 Steel & Metalworking → `SM`)を区分の色の上に表示(診断で間違えた語 = 赤で target アイコン、文脈 = 紫、学術語彙 = 青、分野 = 青緑、基礎 = 緑)。色は 6.5 のテーマ色から取る。
+  - 正誤は色だけでなくアイコンと文字でも示す(9章)。
+  - データ(`components.json`、`vocab_packs.json`)は `icon` を持たない。
+  - アプリのアイコン: 緑(`#58cc02`)の地に白い本(menu_book)。アダプティブアイコンとテーマアイコン(モノクロ)に対応する。ヘッダーにも同じ図柄の小さな目印を置く。
+  - アバター(Whale など。6.5)の見せ方は、マイルストーン4で決める(12章)。
 - レッスン画面: 上に進捗バーとハート、中央に問題、下に「確認」→正誤表示→「次へ」。
 
 ### 6.2 Word Components
@@ -541,7 +550,7 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 - 保存: レッスン完了ごとに保存する。強制終了で進捗を失わない。
 - アクセシビリティ: 文字の拡大に追従する。色だけに頼らず、正誤にアイコンも併記する。
 - プライバシー: Azure へ送るのは発音練習の音声のみ。保存はしない。
-- ライセンス表示: アプリ内に、同梱したデータ(CMUdict など)の著作権表示とライセンス文を表示する画面を置く。
+- ライセンス表示: アプリ内に、同梱したデータ・素材(CMUdict、Material Symbols)の著作権表示とライセンス文を表示する画面を置く。ライセンス文はビルド時に `third_party/` から assets にコピーする(二重に持たない)。
 
 ---
 
@@ -565,6 +574,7 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 
 ## 12. 未確定事項
 - ラテン語根の頻度順のレベル再配置と、単元名の I/II/III の廃止(5.2)
+- アバターの見せ方(Web版は絵文字。絵文字をやめたので、図柄を決める。6.1、6.5)
 - Azure Speech SDK の最低 SDK 要件(2章)
 - Azure が返す IPA の実際の記号(7.3)
 - 弱点の閾値(75)と習得判定の仕様(通算か連続か。現在は通算2回)

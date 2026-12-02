@@ -66,7 +66,6 @@ data class BreakdownPart(val text: String, val meaning: String? = null, val elem
 data class VocabPack(
     val id: String,
     val title: String,
-    val icon: String,
     /** foundation | field | gap | phrase | context */
     val group: String,
     val domain: String? = null,

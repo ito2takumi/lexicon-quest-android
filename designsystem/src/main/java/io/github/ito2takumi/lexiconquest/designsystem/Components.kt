@@ -106,22 +106,26 @@ fun OptionButton(text: String, state: OptionState, onClick: () -> Unit, modifier
         OptionState.Wrong -> Triple(lq.wrongBg, LqPalette.Red, lq.wrongFg)
         OptionState.Dimmed -> Triple(lq.surfaceRaised, lq.border, lq.muted)
     }
-    val prefix = when (state) {
-        OptionState.Correct -> "✓ "
-        OptionState.Wrong -> "✗ "
-        else -> ""
+    val mark = when (state) {
+        OptionState.Correct -> LqIcon.Check to "Correct"
+        OptionState.Wrong -> LqIcon.Close to "Wrong"
+        else -> null
     }
     RaisedSurface(
         onClick = onClick, color = bg, edgeColor = border, borderColor = border,
         modifier = modifier.fillMaxWidth().heightIn(min = 56.dp), edge = 3.dp, role = Role.RadioButton,
     ) {
-        Text(
-            prefix + text,
-            color = fg,
-            style = MaterialTheme.typography.bodyLarge,
-            textAlign = TextAlign.Center,
-            modifier = Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
-        )
+        androidx.compose.foundation.layout.Row(
+            Modifier.padding(horizontal = 14.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            // Show correct/wrong with an icon as well, not only by color (SPEC 9)
+            if (mark != null) {
+                LqIconImage(mark.first, mark.second, tint = fg, size = 20.dp)
+                androidx.compose.foundation.layout.Spacer(Modifier.width(8.dp))
+            }
+            Text(text, color = fg, style = MaterialTheme.typography.bodyLarge, textAlign = TextAlign.Center)
+        }
     }
 }
 
@@ -139,7 +143,7 @@ fun LqProgressBar(fraction: Float, modifier: Modifier = Modifier, color: Color =
 /** List tile: icon + title + subtitle (+ progress dots). Used for units and packs */
 @Composable
 fun LqTile(
-    icon: String,
+    badge: TileBadge,
     title: String,
     subtitle: String,
     onClick: () -> Unit,
@@ -164,7 +168,7 @@ fun LqTile(
                 color = if (enabled) iconColor else lq.border,
                 edgeColor = if (enabled) iconEdge else lq.border,
                 modifier = Modifier.size(52.dp),
-            ) { Text(icon, fontSize = 26.sp) }
+            ) { BadgeContent(badge) }
             androidx.compose.foundation.layout.Spacer(Modifier.width(14.dp))
             androidx.compose.foundation.layout.Column(Modifier.weight(1f)) {
                 Text(title, style = MaterialTheme.typography.titleMedium,
@@ -188,5 +192,48 @@ fun LqDots(filled: Int, total: Int, modifier: Modifier = Modifier) {
             Box(Modifier.size(10.dp).clip(androidx.compose.foundation.shape.CircleShape)
                 .background(if (k < filled) LqPalette.Yellow else LqTheme.colors.border))
         }
+    }
+}
+
+/** Contents of a tile mark: a white icon, or a short white label (size follows the length) */
+@Composable
+fun BadgeContent(badge: TileBadge, iconSize: androidx.compose.ui.unit.Dp = 28.dp) {
+    when (badge) {
+        is TileBadge.Symbol -> LqIconImage(badge.icon, null, tint = Color.White, size = iconSize)
+        is TileBadge.Label -> Text(
+            badge.text,
+            color = Color.White,
+            fontWeight = androidx.compose.ui.text.font.FontWeight.ExtraBold,
+            fontSize = when {
+                badge.text.length <= 2 -> 20.sp
+                badge.text.length <= 4 -> 16.sp
+                badge.text.length <= 6 -> 13.sp
+                else -> 11.sp
+            },
+            maxLines = 1,
+            softWrap = false,
+        )
+    }
+}
+
+/** Large round mark for result screens (instead of emoji) */
+@Composable
+fun ResultMark(icon: LqIcon, color: Color, modifier: Modifier = Modifier) {
+    Box(
+        modifier.size(112.dp).clip(androidx.compose.foundation.shape.CircleShape).background(color.copy(alpha = 0.15f)),
+        contentAlignment = Alignment.Center,
+    ) { LqIconImage(icon, null, tint = color, size = 64.dp) }
+}
+
+/** Value with an icon (streak, XP, hearts). Includes text for screen readers */
+@Composable
+fun IconValue(icon: LqIcon, value: String, color: Color, description: String, modifier: Modifier = Modifier) {
+    androidx.compose.foundation.layout.Row(
+        modifier.semantics(mergeDescendants = true) { contentDescription = "$description $value" },
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        LqIconImage(icon, null, tint = color, size = 20.dp)
+        androidx.compose.foundation.layout.Spacer(Modifier.width(3.dp))
+        Text(value, color = color, style = MaterialTheme.typography.titleMedium)
     }
 }

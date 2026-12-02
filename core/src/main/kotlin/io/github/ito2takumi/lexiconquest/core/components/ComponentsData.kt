@@ -41,7 +41,6 @@ data class ComponentUnit(
     /** p | r | s | o */
     val kind: String,
     val title: String,
-    val icon: String,
     val elementIds: List<String>,
 )
 

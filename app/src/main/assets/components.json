@@ -38,7 +38,6 @@
       "level": 1,
       "kind": "p",
       "title": "Everyday Prefixes",
-      "icon": "🌱",
       "elementIds": [
         "el_un",
         "el_re",
@@ -57,7 +56,6 @@
       "level": 1,
       "kind": "p",
       "title": "Number & Size Prefixes",
-      "icon": "🔢",
       "elementIds": [
         "el_uni",
         "el_bi",
@@ -76,7 +74,6 @@
       "level": 1,
       "kind": "s",
       "title": "Everyday Suffixes",
-      "icon": "🏷️",
       "elementIds": [
         "el_er",
         "el_ist",
@@ -95,7 +92,6 @@
       "level": 1,
       "kind": "r",
       "title": "Common Roots",
-      "icon": "🌍",
       "elementIds": [
         "el_port",
         "el_dict",
@@ -114,7 +110,6 @@
       "level": 2,
       "kind": "p",
       "title": "Direction & Relation Prefixes",
-      "icon": "🧭",
       "elementIds": [
         "el_anti",
         "el_auto",
@@ -134,7 +129,6 @@
       "level": 2,
       "kind": "s",
       "title": "Noun, Adjective & Verb Suffixes",
-      "icon": "⚙️",
       "elementIds": [
         "el_ship",
         "el_hood",
@@ -153,7 +147,6 @@
       "level": 2,
       "kind": "r",
       "title": "Latin Roots",
-      "icon": "🏛️",
       "elementIds": [
         "el_press",
         "el_mit",
@@ -172,7 +165,6 @@
       "level": 2,
       "kind": "r",
       "title": "Greek & Science Roots",
-      "icon": "🔬",
       "elementIds": [
         "el_therm",
         "el_hydro",
@@ -191,7 +183,6 @@
       "level": 3,
       "kind": "p",
       "title": "Assimilated Prefixes",
-      "icon": "🔗",
       "elementIds": [
         "el_ad",
         "el_in_into",
@@ -210,7 +201,6 @@
       "level": 3,
       "kind": "r",
       "title": "Frequent Latin Roots",
-      "icon": "🧱",
       "elementIds": [
         "el_ject",
         "el_rupt",
@@ -229,7 +219,6 @@
       "level": 3,
       "kind": "s",
       "title": "Workhorse Suffixes",
-      "icon": "🔧",
       "elementIds": [
         "el_ance",
         "el_ant",
@@ -249,7 +238,6 @@
       "level": 3,
       "kind": "r",
       "title": "Science & Medical Roots",
-      "icon": "🧬",
       "elementIds": [
         "el_gram",
         "el_neo",
@@ -268,7 +256,6 @@
       "level": 4,
       "kind": "p",
       "title": "Latin Prefixes",
-      "icon": "🏛️",
       "elementIds": [
         "el_ab",
         "el_ambi",
@@ -286,7 +273,6 @@
       "level": 4,
       "kind": "p",
       "title": "Greek Prefixes",
-      "icon": "🏺",
       "elementIds": [
         "el_a",
         "el_cata",
@@ -305,7 +291,6 @@
       "level": 4,
       "kind": "r",
       "title": "Latin Roots I",
-      "icon": "📜",
       "elementIds": [
         "el_ambul",
         "el_anim",
@@ -324,7 +309,6 @@
       "level": 4,
       "kind": "r",
       "title": "Greek Roots I",
-      "icon": "🦉",
       "elementIds": [
         "el_anthrop",
         "el_arch",
@@ -344,7 +328,6 @@
       "level": 5,
       "kind": "r",
       "title": "Latin Roots II",
-      "icon": "🗿",
       "elementIds": [
         "el_fid",
         "el_flu",
@@ -363,7 +346,6 @@
       "level": 5,
       "kind": "r",
       "title": "Latin Roots III",
-      "icon": "🔱",
       "elementIds": [
         "el_sanct",
         "el_solv",
@@ -382,7 +364,6 @@
       "level": 5,
       "kind": "r",
       "title": "Greek Roots II",
-      "icon": "🔭",
       "elementIds": [
         "el_path",
         "el_phil",
@@ -402,7 +383,6 @@
       "level": 5,
       "kind": "o",
       "title": "Old English Elements",
-      "icon": "⚔️",
       "elementIds": [
         "el_be",
         "el_for",
@@ -420,7 +400,6 @@
       "level": 6,
       "kind": "s",
       "title": "Adjective Suffixes",
-      "icon": "🗡️",
       "elementIds": [
         "el_acious",
         "el_ose",
@@ -439,7 +418,6 @@
       "level": 6,
       "kind": "s",
       "title": "Noun Suffixes",
-      "icon": "👑",
       "elementIds": [
         "el_cide",
         "el_archy",

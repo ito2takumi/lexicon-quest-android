@@ -1,7 +1,9 @@
 package io.github.ito2takumi.lexiconquest
 
+import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -11,24 +13,39 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.unit.sp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.ito2takumi.lexiconquest.core.rewards.Streak
 import io.github.ito2takumi.lexiconquest.data.ProgressRepository
+import io.github.ito2takumi.lexiconquest.designsystem.IconValue
+import io.github.ito2takumi.lexiconquest.designsystem.LqIcon
+import io.github.ito2takumi.lexiconquest.designsystem.LqIconImage
 import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
 import io.github.ito2takumi.lexiconquest.designsystem.LqTheme
-import io.github.ito2takumi.lexiconquest.designsystem.RaisedSurface
+import io.github.ito2takumi.lexiconquest.designsystem.LqTile
+import io.github.ito2takumi.lexiconquest.designsystem.TileBadge
 
-/** Header: app name + streak + XP (SPEC 6.1). Rewards screen comes in milestone 4. */
+/** App mark: a white book on a green rounded square (same design as the launcher icon) */
+@Composable
+fun AppMark(size: androidx.compose.ui.unit.Dp = 32.dp) {
+    Box(
+        Modifier.size(size).clip(RoundedCornerShape(size / 4)).background(LqPalette.Green),
+        contentAlignment = Alignment.Center,
+    ) { LqIconImage(LqIcon.Vocabulary, null, tint = Color.White, size = size * 0.66f) }
+}
+
+/** Header: app mark and name + streak + XP (SPEC 6.1). The Rewards screen comes in milestone 4 */
 @Composable
 fun HubHeader(progress: ProgressRepository, onTitleClick: () -> Unit) {
     val snap by progress.progress.collectAsStateWithLifecycle(initialValue = null)
@@ -37,19 +54,18 @@ fun HubHeader(progress: ProgressRepository, onTitleClick: () -> Unit) {
         Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text(
-            "🐋 Lexicon Quest",
-            style = MaterialTheme.typography.titleLarge,
-            color = LqPalette.Green,
-            modifier = Modifier.weight(1f).clickable(onClick = onTitleClick),
-        )
-        Text("🔥$streak", style = MaterialTheme.typography.titleMedium, color = Color(0xFFFF9600))
+        Row(Modifier.weight(1f).clickable(onClick = onTitleClick), verticalAlignment = Alignment.CenterVertically) {
+            AppMark()
+            Spacer(Modifier.width(10.dp))
+            Text("Lexicon Quest", style = MaterialTheme.typography.titleLarge, color = LqPalette.GreenDark)
+        }
+        IconValue(LqIcon.Streak, "$streak", LqPalette.Orange, "Streak")
         Spacer(Modifier.width(14.dp))
-        Text("⚡${snap?.xp ?: 0}", style = MaterialTheme.typography.titleMedium, color = LqPalette.YellowDark)
+        IconValue(LqIcon.Xp, "${snap?.xp ?: 0}", LqPalette.YellowDark, "XP")
     }
 }
 
-/** Home: module cards (SPEC 6.1). Modules other than Word Components are added in later milestones. */
+/** Home: module cards (SPEC 6.1). Modules other than Word Components and Vocabulary Lab come in later milestones. */
 @Composable
 fun HubScreen(progress: ProgressRepository, onOpenComponents: () -> Unit, onOpenVocab: () -> Unit, onOpenLicenses: () -> Unit) {
     Column(Modifier.fillMaxSize()) {
@@ -58,37 +74,15 @@ fun HubScreen(progress: ProgressRepository, onOpenComponents: () -> Unit, onOpen
             Modifier.verticalScroll(rememberScrollState()).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            ModuleCard("🧩", "Word Components", "Prefixes, roots and suffixes in six levels", LqPalette.Green, LqPalette.GreenDark, onOpenComponents)
-            ModuleCard("📚", "Vocabulary Lab", "Diagnostic, word packs, word bank and review", LqPalette.Blue, LqPalette.BlueDark, onOpenVocab)
-            ModuleCard("🎙️", "Pronunciation", "Coming in milestone 5", LqPalette.Red, LqPalette.RedDark, null)
-            ModuleCard("🏆", "Rewards", "Coming in milestone 4", LqPalette.Yellow, LqPalette.YellowDark, null)
-            androidx.compose.material3.TextButton(onClick = onOpenLicenses) {
-                Text("Licenses", color = LqTheme.colors.muted)
-            }
-        }
-    }
-}
-
-@Composable
-private fun ModuleCard(icon: String, title: String, subtitle: String, color: Color, edge: Color, onClick: (() -> Unit)?) {
-    val lq = LqTheme.colors
-    val enabled = onClick != null
-    RaisedSurface(
-        onClick = onClick ?: {}, color = lq.surfaceRaised, edgeColor = lq.border, borderColor = lq.border,
-        enabled = enabled, contentAlignment = Alignment.CenterStart,
-    ) {
-        Row(Modifier.fillMaxWidth().padding(14.dp), verticalAlignment = Alignment.CenterVertically) {
-            RaisedSurface(
-                onClick = null,
-                color = if (enabled) color else lq.border,
-                edgeColor = if (enabled) edge else lq.border,
-                modifier = Modifier.size(60.dp),
-            ) { Text(icon, fontSize = 30.sp) }
-            Spacer(Modifier.width(16.dp))
-            Column {
-                Text(title, style = MaterialTheme.typography.titleLarge, color = if (enabled) MaterialTheme.colorScheme.onSurface else lq.muted)
-                Text(subtitle, style = MaterialTheme.typography.bodyMedium, color = lq.muted)
-            }
+            LqTile(TileBadge.Symbol(LqIcon.Components), "Word Components", "Prefixes, roots and suffixes in six levels",
+                onOpenComponents, iconColor = LqPalette.Green, iconEdge = LqPalette.GreenDark)
+            LqTile(TileBadge.Symbol(LqIcon.Vocabulary), "Vocabulary Lab", "Diagnostic, word packs, word bank and review",
+                onOpenVocab, iconColor = LqPalette.Blue, iconEdge = LqPalette.BlueDark)
+            LqTile(TileBadge.Symbol(LqIcon.Pronunciation), "Pronunciation", "Coming in milestone 5", {},
+                iconColor = LqPalette.Red, iconEdge = LqPalette.RedDark, enabled = false)
+            LqTile(TileBadge.Symbol(LqIcon.Rewards), "Rewards", "Coming in milestone 4", {},
+                iconColor = LqPalette.Gold, iconEdge = LqPalette.GoldDark, enabled = false)
+            TextButton(onClick = onOpenLicenses) { Text("Licenses", color = LqTheme.colors.muted) }
         }
     }
 }

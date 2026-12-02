@@ -30,6 +30,9 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import io.github.ito2takumi.lexiconquest.designsystem.BackBar
+import io.github.ito2takumi.lexiconquest.designsystem.IconTextButton
+import io.github.ito2takumi.lexiconquest.designsystem.LqIcon
 import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
 import io.github.ito2takumi.lexiconquest.designsystem.LqTheme
 import kotlinx.coroutines.launch
@@ -55,10 +58,8 @@ fun GlossaryScreen(viewModel: GlossaryViewModel, onBack: () -> Unit, modifier: M
     }
 
     Column(modifier.fillMaxSize()) {
-        Row(Modifier.fillMaxWidth().padding(8.dp), verticalAlignment = Alignment.CenterVertically) {
-            TextButton(onClick = onBack) { Text("← Back", color = LqPalette.Blue) }
-            Text("Glossary", style = MaterialTheme.typography.titleLarge, modifier = Modifier.weight(1f))
-            TextButton(onClick = { indexOpen = !indexOpen }) { Text(if (indexOpen) "Close index" else "Index") }
+        BackBar("Glossary", onBack) {
+            IconTextButton(LqIcon.List, if (indexOpen) "Close index" else "Index", { indexOpen = !indexOpen })
         }
         LazyColumn(
             state = listState,
@@ -73,7 +74,7 @@ fun GlossaryScreen(viewModel: GlossaryViewModel, onBack: () -> Unit, modifier: M
                     ) {
                         d.units.forEachIndexed { n, u ->
                             Text(
-                                "${n + 1}. ${u.icon} ${u.title} (Level ${u.level})",
+                                "${n + 1}. ${u.title} (Level ${u.level})",
                                 modifier = Modifier.fillMaxWidth().clickable {
                                     indexOpen = false
                                     scope.launch { listState.scrollToItem(headerIndex.getValue(u.id)) }
@@ -86,7 +87,7 @@ fun GlossaryScreen(viewModel: GlossaryViewModel, onBack: () -> Unit, modifier: M
             for (u in d.units) {
                 item(key = u.id) {
                     Text(
-                        "${u.icon} ${u.title} · Level ${u.level}",
+                        "${unitBadgeText(d, u)}  ${u.title} · Level ${u.level}",
                         style = MaterialTheme.typography.titleMedium,
                         modifier = Modifier.padding(top = 16.dp),
                     )

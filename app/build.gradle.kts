@@ -8,6 +8,9 @@ abstract class CopyLicenseTexts : DefaultTask() {
   @get:InputFile
   abstract val cmudictLicense: RegularFileProperty
 
+  @get:InputFile
+  abstract val materialSymbolsLicense: RegularFileProperty
+
   @get:OutputDirectory
   abstract val outputDir: DirectoryProperty
 
@@ -16,11 +19,13 @@ abstract class CopyLicenseTexts : DefaultTask() {
     val dir = outputDir.get().asFile
     dir.mkdirs()
     cmudictLicense.get().asFile.copyTo(File(dir, "license_cmudict.txt"), overwrite = true)
+    materialSymbolsLicense.get().asFile.copyTo(File(dir, "license_material_symbols.txt"), overwrite = true)
   }
 }
 
 val copyLicenseTexts = tasks.register<CopyLicenseTexts>("copyLicenseTexts") {
   cmudictLicense.set(rootProject.layout.projectDirectory.file("third_party/cmudict/LICENSE"))
+  materialSymbolsLicense.set(rootProject.layout.projectDirectory.file("third_party/material-symbols/LICENSE"))
 }
 
 androidComponents {

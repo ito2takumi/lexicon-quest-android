@@ -36,6 +36,13 @@ import io.github.ito2takumi.lexiconquest.core.quiz.LessonState
 import io.github.ito2takumi.lexiconquest.core.quiz.LessonStatus
 import io.github.ito2takumi.lexiconquest.core.components.Question
 import io.github.ito2takumi.lexiconquest.core.components.QuestionType
+import io.github.ito2takumi.lexiconquest.designsystem.FeedbackTitle
+import io.github.ito2takumi.lexiconquest.designsystem.IconTextButton
+import io.github.ito2takumi.lexiconquest.designsystem.LessonTopBar
+import io.github.ito2takumi.lexiconquest.designsystem.LqIcon
+import io.github.ito2takumi.lexiconquest.designsystem.MessageScreen
+import io.github.ito2takumi.lexiconquest.designsystem.ResultStat
+import io.github.ito2takumi.lexiconquest.designsystem.RetryLabel
 import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
 import io.github.ito2takumi.lexiconquest.designsystem.LqProgressBar
 import io.github.ito2takumi.lexiconquest.designsystem.LqTheme
@@ -56,7 +63,8 @@ fun LessonScreen(
     when (val s = state) {
         LessonUiState.Loading ->
             Box(modifier.fillMaxSize(), contentAlignment = Alignment.Center) { CircularProgressIndicator() }
-        LessonUiState.Empty -> Message(modifier, "🎉", "Nothing to review", "No elements are due today.", "Back", onClose)
+        LessonUiState.Empty ->
+            MessageScreen(LqIcon.Celebrate, LqPalette.Green, "Nothing to review", "No elements are due today.", "Back", onClose, modifier)
         is LessonUiState.Active -> when (s.lesson.status) {
             LessonStatus.IN_PROGRESS -> QuestionView(s.lesson, viewModel, onClose, modifier)
             LessonStatus.COMPLETED -> Completed(s, onClose, modifier)
@@ -71,20 +79,12 @@ private fun QuestionView(l: LessonState<Question>, vm: LessonViewModel, onClose:
     val q = slot.question
     val checked = l.answeredCorrectly
     Column(modifier.fillMaxSize()) {
-        Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp, vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
-            TextButton(onClick = onClose) { Text("✕", fontSize = 22.sp, color = LqTheme.colors.muted) }
-            LqProgressBar(l.progress, Modifier.weight(1f))
-            Spacer(Modifier.width(12.dp))
-            Text("❤️ ${l.hearts}", style = MaterialTheme.typography.titleMedium, color = LqPalette.Red)
-            Spacer(Modifier.width(8.dp))
-        }
+        LessonTopBar(l.progress, l.hearts, onClose)
         Column(
             Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            if (slot.isRetry) {
-                Text("↻ Previous mistake", color = LqPalette.YellowDark, style = MaterialTheme.typography.labelMedium)
-            }
+            if (slot.isRetry) RetryLabel()
             Prompt(q)
             Spacer(Modifier.height(4.dp))
             q.options.forEachIndexed { i, opt ->
@@ -138,10 +138,7 @@ private fun Footer(l: LessonState<Question>, q: Question, vm: LessonViewModel) {
             PrimaryButton("Check", onClick = vm::check, enabled = l.selected != null)
         } else {
             val fg = if (checked) lq.correctFg else lq.wrongFg
-            Text(
-                if (checked) "✓ Correct!" else "✗ Not quite",
-                color = fg, style = MaterialTheme.typography.titleLarge,
-            )
+            FeedbackTitle(checked, fg)
             if (!checked) Text("Answer: ${q.correct}", color = fg, style = MaterialTheme.typography.bodyLarge)
             Text(infoText(q), style = MaterialTheme.typography.bodyMedium)
             PrimaryButton(
@@ -177,64 +174,30 @@ private fun AnnotatedString.Builder.appendBracketed(bracket: String) {
 private fun Completed(s: LessonUiState.Active, onClose: () -> Unit, modifier: Modifier) {
     val l = s.lesson
     val cp = l.mode == LessonMode.CHECKPOINT
-    Column(
-        modifier.fillMaxSize().padding(24.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Center,
-    ) {
-        Text(if (cp) "🏅" else "🏆", fontSize = 72.sp)
-        Text(
-            if (cp) "Checkpoint passed!" else "Lesson complete!",
-            style = MaterialTheme.typography.headlineMedium,
-            color = LqPalette.Green,
-        )
-        Text(s.title, color = LqTheme.colors.muted)
-        Spacer(Modifier.height(24.dp))
-        Row(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
-            Stat("XP", s.reward?.let { "⚡${it.xpGained}" } ?: "…")
-            Stat("Accuracy", "${l.accuracyPercent}%")
-            Stat("Streak", s.reward?.let { "🔥${it.streak}" } ?: "…")
-        }
-        Spacer(Modifier.height(32.dp))
-        PrimaryButton("Continue", onClick = onClose, enabled = s.reward != null)
-    }
-}
-
-@Composable
-private fun Stat(label: String, value: String) {
-    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-        Text(label, color = LqTheme.colors.muted, style = MaterialTheme.typography.labelMedium)
-        Text(value, style = MaterialTheme.typography.titleLarge)
-    }
+    MessageScreen(
+        icon = if (cp) LqIcon.Medal else LqIcon.Trophy,
+        color = if (cp) LqPalette.GoldDark else LqPalette.Green,
+        title = if (cp) "Checkpoint passed!" else "Lesson complete!",
+        body = s.title,
+        button = "Continue",
+        onClick = onClose,
+        modifier = modifier,
+        enabled = s.reward != null,
+        stats = {
+            Row(horizontalArrangement = Arrangement.spacedBy(24.dp)) {
+                ResultStat("XP", LqIcon.Xp, s.reward?.xpGained?.toString() ?: "…", LqPalette.YellowDark)
+                ResultStat("Accuracy", null, "${l.accuracyPercent}%", LqPalette.Green)
+                ResultStat("Streak", LqIcon.Streak, s.reward?.streak?.toString() ?: "…", LqPalette.Orange)
+            }
+        },
+    )
 }
 
 @Composable
 private fun Failed(onRetry: () -> Unit, onOpenGlossary: () -> Unit, modifier: Modifier) {
-    Message(modifier, "💔", "Out of hearts", "Review the glossary, then try again.", "Try again", onRetry) {
-        TextButton(onClick = onOpenGlossary) { Text("📖 Review glossary", color = LqPalette.Blue) }
-    }
-}
-
-@Composable
-private fun Message(
-    modifier: Modifier,
-    emoji: String,
-    title: String,
-    body: String,
-    button: String,
-    onClick: () -> Unit,
-    extra: @Composable () -> Unit = {},
-) {
-    Column(
-        modifier.fillMaxSize().padding(24.dp),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.Center,
-    ) {
-        Text(emoji, fontSize = 72.sp)
-        Text(title, style = MaterialTheme.typography.headlineMedium)
-        Text(body, color = LqTheme.colors.muted, textAlign = TextAlign.Center)
-        Spacer(Modifier.height(32.dp))
-        PrimaryButton(button, onClick = onClick)
-        extra()
-    }
+    MessageScreen(
+        LqIcon.HeartBroken, LqPalette.Red, "Out of hearts", "Review the glossary, then try again.", "Try again", onRetry,
+        modifier,
+        extra = { IconTextButton(LqIcon.Glossary, "Review glossary", onOpenGlossary) },
+    )
 }
