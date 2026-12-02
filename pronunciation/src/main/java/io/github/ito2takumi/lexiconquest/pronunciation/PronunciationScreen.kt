@@ -1,0 +1,202 @@
+package io.github.ito2takumi.lexiconquest.pronunciation
+
+import android.Manifest
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.net.Uri
+import android.provider.Settings
+import androidx.activity.compose.BackHandler
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.FilterChip
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import androidx.core.content.ContextCompat
+import androidx.lifecycle.ViewModel
+import androidx.lifecycle.ViewModelProvider
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.viewModelScope
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import io.github.ito2takumi.lexiconquest.designsystem.BackBar
+import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
+import io.github.ito2takumi.lexiconquest.designsystem.LqTheme
+import io.github.ito2takumi.lexiconquest.designsystem.PrimaryButton
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.launch
+
+/** Step 1 of SPEC 7: say one word or short phrase and see its scores (on-device check) */
+sealed interface PracticeState {
+    data object Idle : PracticeState
+    data object Listening : PracticeState
+    data class Done(val result: AssessmentResult) : PracticeState
+    data class Error(val kind: AssessmentException.Kind, val message: String) : PracticeState
+}
+
+class PronunciationViewModel(private val assessor: PronunciationAssessor) : ViewModel() {
+    private val _state = MutableStateFlow<PracticeState>(PracticeState.Idle)
+    val state: StateFlow<PracticeState> = _state.asStateFlow()
+
+    fun assess(text: String) {
+        if (text.isBlank() || _state.value == PracticeState.Listening) return
+        _state.value = PracticeState.Listening
+        viewModelScope.launch {
+            _state.value = try {
+                PracticeState.Done(assessor.assessOnce(text.trim()))
+            } catch (e: AssessmentException) {
+                PracticeState.Error(e.kind, e.message ?: "")
+            } catch (e: Exception) {
+                PracticeState.Error(AssessmentException.Kind.OTHER, e.message ?: e.toString())
+            }
+        }
+    }
+
+    companion object {
+        fun factory(config: AzureConfig): ViewModelProvider.Factory =
+            viewModelFactory { initializer { PronunciationViewModel(PronunciationAssessor(config)) } }
+    }
+}
+
+/** Score color: 90+ green, 75+ yellow (SPEC 7.5 threshold), below that red */
+private fun scoreColor(s: Double): Color = when {
+    s >= 90 -> LqPalette.Green
+    s >= 75 -> LqPalette.Gold
+    else -> LqPalette.Red
+}
+
+private val SAMPLES = listOf("think", "this", "world", "rarely", "measure", "thirty-three", "very", "light and right")
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, modifier: Modifier = Modifier) {
+    BackHandler(onBack = onBack)
+    val context = LocalContext.current
+    val state by viewModel.state.collectAsStateWithLifecycle()
+    var text by remember { mutableStateOf("think") }
+    var micGranted by remember {
+        mutableStateOf(ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED)
+    }
+    var micDenied by remember { mutableStateOf(false) }
+    val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->
+        micGranted = ok
+        micDenied = !ok
+        if (ok) viewModel.assess(text)
+    }
+    val lq = LqTheme.colors
+
+    Column(modifier.fillMaxSize()) {
+        BackBar("Pronunciation", onBack)
+        Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Text("Say the word or phrase after pressing the button. Your voice is sent to Azure for scoring and is not saved.",
+                color = lq.muted)
+            OutlinedTextField(text, { text = it }, label = { Text("Word or phrase") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                SAMPLES.forEach { w -> FilterChip(selected = text == w, onClick = { text = w }, label = { Text(w) }) }
+            }
+            val listening = state == PracticeState.Listening
+            PrimaryButton(if (listening) "Listening…" else "Record and score", enabled = !listening && text.isNotBlank(), onClick = {
+                if (micGranted) viewModel.assess(text) else permission.launch(Manifest.permission.RECORD_AUDIO)
+            })
+            if (micDenied) {
+                // SPEC 7.7: when the microphone permission is denied, point to the settings screen
+                Text("Microphone permission is needed. Turn it on in the app settings.", color = lq.wrongFg)
+                TextButton(onClick = {
+                    context.startActivity(Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", context.packageName, null)))
+                }) { Text("Open app settings", color = LqPalette.Blue) }
+            }
+            when (val s = state) {
+                PracticeState.Listening -> Row(verticalAlignment = Alignment.CenterVertically) {
+                    CircularProgressIndicator(Modifier.padding(end = 12.dp))
+                    Text("Speak now…")
+                }
+                is PracticeState.Error -> Text(
+                    when (s.kind) {
+                        AssessmentException.Kind.NO_SPEECH -> "No speech was heard. Try again a little closer to the microphone."
+                        AssessmentException.Kind.NETWORK -> "Could not reach Azure. Check the network connection."
+                        AssessmentException.Kind.AUTH -> "Azure rejected the key or region. Check local.properties."
+                        AssessmentException.Kind.QUOTA -> "The free quota or request limit was reached. Try again later."
+                        AssessmentException.Kind.NOT_CONFIGURED -> "The Azure key or region is not set in local.properties."
+                        AssessmentException.Kind.OTHER -> "Scoring failed: ${s.message}"
+                    },
+                    color = lq.wrongFg,
+                )
+                is PracticeState.Done -> ResultView(s.result)
+                PracticeState.Idle -> Unit
+            }
+        }
+    }
+}
+
+@Composable
+private fun ResultView(r: AssessmentResult) {
+    val lq = LqTheme.colors
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text("Heard: “${r.recognizedText}” (${"%.1f".format(r.durationSec)} s)", color = lq.muted)
+        Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+            ScoreLabel("Pronunciation", r.pronunciation)
+            ScoreLabel("Accuracy", r.accuracy)
+            ScoreLabel("Fluency", r.fluency)
+            ScoreLabel("Completeness", r.completeness)
+        }
+        r.words.forEach { w ->
+            Column(
+                Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(lq.surfaceRaised).padding(12.dp),
+                verticalArrangement = Arrangement.spacedBy(4.dp),
+            ) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(w.word, style = MaterialTheme.typography.titleLarge, color = scoreColor(w.accuracy), modifier = Modifier.weight(1f))
+                    Text("${w.accuracy.toInt()}", style = MaterialTheme.typography.titleLarge, color = scoreColor(w.accuracy))
+                }
+                if (w.errorType != "None") Text("Issue: ${w.errorType}", color = lq.wrongFg, style = MaterialTheme.typography.bodySmall)
+                w.phonemes.forEach { p ->
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text("/${p.phoneme}/", color = scoreColor(p.accuracy), style = MaterialTheme.typography.titleMedium,
+                            modifier = Modifier.padding(end = 8.dp))
+                        Text("${p.accuracy.toInt()}", color = scoreColor(p.accuracy), modifier = Modifier.padding(end = 12.dp))
+                        // Phonemes the recognizer heard (top candidates). Shown when the expected one is not first
+                        val heard = p.nBest.take(3).joinToString("  ") { (ph, sc) -> "/$ph/ ${sc.toInt()}" }
+                        if (p.nBest.isNotEmpty() && p.nBest.first().first != p.phoneme) {
+                            Text("heard: $heard", style = MaterialTheme.typography.bodySmall, color = lq.muted)
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun ScoreLabel(label: String, v: Double) {
+    Column {
+        Text(label, style = MaterialTheme.typography.labelSmall, color = LqTheme.colors.muted)
+        Text("${v.toInt()}", style = MaterialTheme.typography.titleLarge, color = scoreColor(v))
+    }
+}

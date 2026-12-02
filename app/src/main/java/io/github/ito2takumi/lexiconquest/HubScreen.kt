@@ -78,6 +78,7 @@ fun HubScreen(
     onOpenComponents: () -> Unit,
     onOpenVocab: () -> Unit,
     onOpenRewards: () -> Unit,
+    onOpenPronunciation: () -> Unit,
     onOpenBackup: () -> Unit,
     onOpenLicenses: () -> Unit,
 ) {
@@ -91,8 +92,8 @@ fun HubScreen(
                 onOpenComponents, iconColor = LqPalette.Green, iconEdge = LqPalette.GreenDark)
             LqTile(TileBadge.Symbol(LqIcon.Vocabulary), "Vocabulary Lab", "Diagnostic, word packs, word bank and review",
                 onOpenVocab, iconColor = LqPalette.Blue, iconEdge = LqPalette.BlueDark)
-            LqTile(TileBadge.Symbol(LqIcon.Pronunciation), "Pronunciation", "Coming in milestone 5", {},
-                iconColor = LqPalette.Red, iconEdge = LqPalette.RedDark, enabled = false)
+            LqTile(TileBadge.Symbol(LqIcon.Pronunciation), "Pronunciation", "Score your pronunciation by phoneme (needs network)",
+                onOpenPronunciation, iconColor = LqPalette.Red, iconEdge = LqPalette.RedDark)
             LqTile(TileBadge.Symbol(LqIcon.Rewards), "Rewards", "Rank, themes, avatars and streak", onOpenRewards,
                 iconColor = LqPalette.Gold, iconEdge = LqPalette.GoldDark)
             LqTile(TileBadge.Symbol(LqIcon.Backup), "Backup & transfer", "Save a backup, restore, or carry over from the Web version",

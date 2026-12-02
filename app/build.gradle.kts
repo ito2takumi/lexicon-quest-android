@@ -1,3 +1,6 @@
+import java.io.StringReader
+import java.util.Properties
+
 plugins {
   alias(libs.plugins.android.application)
   alias(libs.plugins.kotlin.compose)
@@ -28,6 +31,13 @@ val copyLicenseTexts = tasks.register<CopyLicenseTexts>("copyLicenseTexts") {
   materialSymbolsLicense.set(rootProject.layout.projectDirectory.file("third_party/material-symbols/LICENSE"))
 }
 
+/** Azure key and region (SPEC 4.5). Read from local.properties only. Not committed or shown in logs */
+val localProperties = Properties().apply {
+  providers.fileContents(rootProject.layout.projectDirectory.file("local.properties")).asText.orNull
+    ?.let { load(StringReader(it)) }
+}
+fun localProperty(name: String): String = (localProperties.getProperty(name) ?: "").trim()
+
 androidComponents {
   onVariants { variant ->
     variant.sources.assets?.addGeneratedSourceDirectory(copyLicenseTexts, CopyLicenseTexts::outputDir)
@@ -48,6 +58,8 @@ android {
     targetSdk = 37
     versionCode = 1
     versionName = "0.1.0"
+    buildConfigField("String", "AZURE_SPEECH_KEY", "\"${localProperty("azure.speech.key")}\"")
+    buildConfigField("String", "AZURE_SPEECH_REGION", "\"${localProperty("azure.speech.region")}\"")
   }
 
   compileOptions {
@@ -57,6 +69,7 @@ android {
 
   buildFeatures {
     compose = true
+    buildConfig = true
   }
 }
 
@@ -67,6 +80,7 @@ dependencies {
   implementation(project(":feature-components"))
   implementation(project(":feature-vocab"))
   implementation(project(":feature-rewards"))
+  implementation(project(":pronunciation"))
   implementation(libs.androidx.lifecycle.viewmodel.compose)
   implementation(libs.androidx.lifecycle.runtime.compose)
 

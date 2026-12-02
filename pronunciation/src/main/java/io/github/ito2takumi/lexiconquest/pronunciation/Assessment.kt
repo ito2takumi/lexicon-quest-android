@@ -1,0 +1,146 @@
+package io.github.ito2takumi.lexiconquest.pronunciation
+
+import com.microsoft.cognitiveservices.speech.CancellationDetails
+import com.microsoft.cognitiveservices.speech.CancellationErrorCode
+import com.microsoft.cognitiveservices.speech.PronunciationAssessmentConfig
+import com.microsoft.cognitiveservices.speech.PronunciationAssessmentGradingSystem
+import com.microsoft.cognitiveservices.speech.PronunciationAssessmentGranularity
+import com.microsoft.cognitiveservices.speech.PropertyId
+import com.microsoft.cognitiveservices.speech.ResultReason
+import com.microsoft.cognitiveservices.speech.SpeechConfig
+import com.microsoft.cognitiveservices.speech.SpeechRecognizer
+import com.microsoft.cognitiveservices.speech.audio.AudioConfig
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.contentOrNull
+import kotlinx.serialization.json.doubleOrNull
+import kotlinx.serialization.json.jsonArray
+import kotlinx.serialization.json.jsonObject
+import kotlinx.serialization.json.jsonPrimitive
+
+/** Azure connection settings. Given by the app from local.properties (SPEC 4.5). Never logged */
+class AzureConfig(val key: String, val region: String) {
+    val isSet: Boolean get() = key.isNotBlank() && region.isNotBlank()
+}
+
+/** Scores of one phoneme. nBest = the phonemes the recognizer heard and their scores (confusion candidates) */
+data class PhonemeScore(val phoneme: String, val accuracy: Double, val nBest: List<Pair<String, Double>>)
+
+/** Scores of one word. errorType = None / Omission / Insertion / Mispronunciation (miscue detection) */
+data class WordScore(val word: String, val accuracy: Double, val errorType: String, val phonemes: List<PhonemeScore>)
+
+data class AssessmentResult(
+    val recognizedText: String,
+    val accuracy: Double,
+    val fluency: Double,
+    val completeness: Double,
+    val pronunciation: Double,
+    val words: List<WordScore>,
+    /** Recording length in seconds (SPEC 7.2 usage tracking) */
+    val durationSec: Double,
+)
+
+/** Why scoring did not happen (SPEC 7.7). The UI shows the reason */
+class AssessmentException(val kind: Kind, message: String) : Exception(message) {
+    enum class Kind { NO_SPEECH, NETWORK, AUTH, QUOTA, NOT_CONFIGURED, OTHER }
+}
+
+/**
+ * Azure Pronunciation Assessment (SPEC 7.2). Phoneme granularity, IPA, NBestPhonemeCount, miscue detection on.
+ * No prosody assessment. Audio is streamed from the microphone to Azure and not saved on the device.
+ */
+class PronunciationAssessor(private val config: AzureConfig) {
+
+    /** Score one recording (a word or short phrase). Single-shot recognition; stops at the end of speech */
+    suspend fun assessOnce(referenceText: String): AssessmentResult = withContext(Dispatchers.IO) {
+        if (!config.isSet) throw AssessmentException(AssessmentException.Kind.NOT_CONFIGURED, "Azure key or region is not set")
+        val speechConfig = SpeechConfig.fromSubscription(config.key, config.region).apply {
+            speechRecognitionLanguage = "en-US"
+        }
+        val audio = AudioConfig.fromDefaultMicrophoneInput()
+        val recognizer = SpeechRecognizer(speechConfig, audio)
+        val pa = PronunciationAssessmentConfig(
+            referenceText,
+            PronunciationAssessmentGradingSystem.HundredMark,
+            PronunciationAssessmentGranularity.Phoneme,
+            true, // miscue detection
+        ).apply {
+            setPhonemeAlphabet("IPA")
+            setNBestPhonemeCount(NBEST_PHONEMES)
+        }
+        try {
+            pa.applyTo(recognizer)
+            val result = recognizer.recognizeOnceAsync().get()
+            when (result.reason) {
+                ResultReason.RecognizedSpeech -> {
+                    val json = result.properties.getProperty(PropertyId.SpeechServiceResponse_JsonResult)
+                    parse(json, result.duration.toDouble() / 10_000_000.0)
+                }
+                ResultReason.NoMatch -> throw AssessmentException(AssessmentException.Kind.NO_SPEECH, "No speech was recognized")
+                ResultReason.Canceled -> {
+                    val d = CancellationDetails.fromResult(result)
+                    throw AssessmentException(kindOf(d.errorCode), d.errorDetails ?: d.reason.toString())
+                }
+                else -> throw AssessmentException(AssessmentException.Kind.OTHER, result.reason.toString())
+            }
+        } finally {
+            recognizer.close()
+            pa.close()
+            audio.close()
+            speechConfig.close()
+        }
+    }
+
+    private fun kindOf(code: CancellationErrorCode?): AssessmentException.Kind = when (code) {
+        CancellationErrorCode.AuthenticationFailure, CancellationErrorCode.Forbidden -> AssessmentException.Kind.AUTH
+        CancellationErrorCode.TooManyRequests -> AssessmentException.Kind.QUOTA
+        CancellationErrorCode.ConnectionFailure, CancellationErrorCode.ServiceTimeout, CancellationErrorCode.ServiceUnavailable ->
+            AssessmentException.Kind.NETWORK
+        else -> AssessmentException.Kind.OTHER
+    }
+
+    companion object {
+        const val NBEST_PHONEMES = 5
+
+        /** Read Azure's JSON (NBest[0]) */
+        fun parse(json: String, durationSec: Double): AssessmentResult {
+            val root = Json.parseToJsonElement(json).jsonObject
+            val best = root["NBest"]?.jsonArray?.firstOrNull()?.jsonObject
+                ?: throw AssessmentException(AssessmentException.Kind.OTHER, "Unexpected response")
+            val pa = best["PronunciationAssessment"]?.jsonObject
+            fun JsonObject.score(key: String) = this[key]?.jsonPrimitive?.doubleOrNull ?: 0.0
+            val words = best["Words"]?.jsonArray?.map { w ->
+                val o = w.jsonObject
+                val wpa = o["PronunciationAssessment"]?.jsonObject ?: JsonObject(emptyMap())
+                WordScore(
+                    word = o["Word"]?.jsonPrimitive?.contentOrNull.orEmpty(),
+                    accuracy = wpa.score("AccuracyScore"),
+                    errorType = wpa["ErrorType"]?.jsonPrimitive?.contentOrNull ?: "None",
+                    phonemes = o["Phonemes"]?.jsonArray?.map { p ->
+                        val po = p.jsonObject
+                        val ppa = po["PronunciationAssessment"]?.jsonObject ?: JsonObject(emptyMap())
+                        PhonemeScore(
+                            phoneme = po["Phoneme"]?.jsonPrimitive?.contentOrNull.orEmpty(),
+                            accuracy = ppa.score("AccuracyScore"),
+                            nBest = ppa["NBestPhonemes"]?.jsonArray?.map { n ->
+                                val no = n.jsonObject
+                                no["Phoneme"]?.jsonPrimitive?.contentOrNull.orEmpty() to no.score("Score")
+                            } ?: emptyList(),
+                        )
+                    } ?: emptyList(),
+                )
+            } ?: emptyList()
+            return AssessmentResult(
+                recognizedText = best["Display"]?.jsonPrimitive?.contentOrNull ?: "",
+                accuracy = pa?.score("AccuracyScore") ?: 0.0,
+                fluency = pa?.score("FluencyScore") ?: 0.0,
+                completeness = pa?.score("CompletenessScore") ?: 0.0,
+                pronunciation = pa?.score("PronScore") ?: 0.0,
+                words = words,
+                durationSec = durationSec,
+            )
+        }
+    }
+}

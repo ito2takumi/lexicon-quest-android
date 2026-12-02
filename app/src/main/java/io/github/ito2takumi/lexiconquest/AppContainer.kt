@@ -17,5 +17,7 @@ class AppContainer(context: Context) {
     val vocab by lazy { VocabRepository(db) }
     val vocabDeps by lazy { VocabDeps(content, progress, vocab) }
     val photos by lazy { io.github.ito2takumi.lexiconquest.data.PhotoRepository() }
+    /** Azure settings for the pronunciation module (SPEC 4.5, 7) */
+    val azure = io.github.ito2takumi.lexiconquest.pronunciation.AzureConfig(BuildConfig.AZURE_SPEECH_KEY, BuildConfig.AZURE_SPEECH_REGION)
     val backup by lazy { BackupRepository(db, File(context.filesDir, "backups")) }
 }
