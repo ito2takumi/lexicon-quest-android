@@ -71,7 +71,6 @@ class PronunciationStore(
         fun phonemeRows(result: AssessmentResult, attemptId: Long, at: Long): List<PhonemeResultEntity> =
             result.words.filter { it.errorType != "Insertion" }.flatMap { w ->
                 w.phonemes.mapIndexed { i, p ->
-                    val top = p.nBest.firstOrNull()?.first
                     PhonemeResultEntity(
                         attemptId = attemptId,
                         word = w.word.lowercase(),
@@ -79,7 +78,7 @@ class PronunciationStore(
                         azure = p.phoneme,
                         arpabet = Phonemes.toArpabet(p.phoneme) ?: "",
                         accuracy = p.accuracy,
-                        heard = if (top != null && top != p.phoneme) top else "",
+                        heard = StrictScore.misheardAs(p) ?: "",
                         at = at,
                     )
                 }

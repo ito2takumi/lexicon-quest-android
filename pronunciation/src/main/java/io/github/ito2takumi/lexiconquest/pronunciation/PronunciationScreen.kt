@@ -46,6 +46,8 @@ import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import io.github.ito2takumi.lexiconquest.designsystem.BackBar
+import io.github.ito2takumi.lexiconquest.designsystem.LqIcon
+import io.github.ito2takumi.lexiconquest.designsystem.LqIconImage
 import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
 import io.github.ito2takumi.lexiconquest.designsystem.LqTheme
 import io.github.ito2takumi.lexiconquest.designsystem.PrimaryButton
@@ -196,31 +198,37 @@ private fun ResultView(r: AssessmentResult) {
     val lq = LqTheme.colors
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Text("Heard: “${r.recognizedText}” (sent ${"%.1f".format(r.recordedSec)} s)", color = lq.muted)
-        Row(horizontalArrangement = Arrangement.spacedBy(16.dp)) {
-            ScoreLabel("Pronunciation", r.pronunciation)
-            ScoreLabel("Accuracy", r.accuracy)
-            ScoreLabel("Fluency", r.fluency)
-            ScoreLabel("Completeness", r.completeness)
-        }
+        // SPEC 7.5: the strict score is the main one; Azure's own scores are shown small for comparison
+        ScoreLabel("Strict score", StrictScore.overall(r))
+        Text(
+            "Azure: pronunciation ${r.pronunciation.toInt()} · accuracy ${r.accuracy.toInt()} · " +
+                "fluency ${r.fluency.toInt()} · completeness ${r.completeness.toInt()}",
+            style = MaterialTheme.typography.bodySmall, color = lq.muted,
+        )
         r.words.forEach { w ->
+            val ws = StrictScore.word(w)
             Column(
                 Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(lq.surfaceRaised).padding(12.dp),
                 verticalArrangement = Arrangement.spacedBy(4.dp),
             ) {
                 Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(w.word, style = MaterialTheme.typography.titleLarge, color = scoreColor(w.accuracy), modifier = Modifier.weight(1f))
-                    Text("${w.accuracy.toInt()}", style = MaterialTheme.typography.titleLarge, color = scoreColor(w.accuracy))
+                    Text(w.word, style = MaterialTheme.typography.titleLarge, color = scoreColor(ws), modifier = Modifier.weight(1f))
+                    Text("Azure ${w.accuracy.toInt()}", style = MaterialTheme.typography.bodySmall, color = lq.muted,
+                        modifier = Modifier.padding(end = 10.dp))
+                    Text("${ws.toInt()}", style = MaterialTheme.typography.titleLarge, color = scoreColor(ws))
                 }
                 if (w.errorType != "None") Text("Issue: ${w.errorType}", color = lq.wrongFg, style = MaterialTheme.typography.bodySmall)
                 w.phonemes.forEach { p ->
+                    val ps = StrictScore.phoneme(p)
+                    val heard = StrictScore.misheardAs(p)
                     Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text("/${p.phoneme}/", color = scoreColor(p.accuracy), style = MaterialTheme.typography.titleMedium,
+                        Text("/${p.phoneme}/", color = scoreColor(ps), style = MaterialTheme.typography.titleMedium,
                             modifier = Modifier.padding(end = 8.dp))
-                        Text("${p.accuracy.toInt()}", color = scoreColor(p.accuracy), modifier = Modifier.padding(end = 12.dp))
-                        // Phonemes the recognizer heard (top candidates). Shown when the expected one is not first
-                        val heard = p.nBest.take(3).joinToString("  ") { (ph, sc) -> "/$ph/ ${sc.toInt()}" }
-                        if (p.nBest.isNotEmpty() && p.nBest.first().first != p.phoneme) {
-                            Text("heard: $heard", style = MaterialTheme.typography.bodySmall, color = lq.muted)
+                        Text("${ps.toInt()}", color = scoreColor(ps), modifier = Modifier.padding(end = 12.dp))
+                        // Not only color (SPEC 9): say in words which phoneme was heard instead
+                        if (heard != null) {
+                            LqIconImage(LqIcon.Close, "Wrong phoneme", tint = lq.wrongFg, size = 16.dp)
+                            Text(" heard as /$heard/", style = MaterialTheme.typography.bodySmall, color = lq.wrongFg)
                         }
                     }
                 }
@@ -233,7 +241,7 @@ private fun ResultView(r: AssessmentResult) {
 private fun ScoreLabel(label: String, v: Double) {
     Column {
         Text(label, style = MaterialTheme.typography.labelSmall, color = LqTheme.colors.muted)
-        Text("${v.toInt()}", style = MaterialTheme.typography.titleLarge, color = scoreColor(v))
+        Text("${v.toInt()}", style = MaterialTheme.typography.headlineMedium, color = scoreColor(v))
     }
 }
 
