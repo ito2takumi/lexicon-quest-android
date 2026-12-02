@@ -46,6 +46,8 @@ data class PhonemeResultEntity(
     val at: Long,
 )
 
+data class TextCount(val referenceText: String, val n: Int)
+
 @Entity(tableName = "pron_setting")
 data class PronSettingEntity(@PrimaryKey val key: String, val value: String)
 
@@ -65,6 +67,9 @@ interface PronunciationDao {
 
     @Query("SELECT COALESCE(SUM(recordedSec), 0) FROM attempt WHERE at >= :fromMillis")
     fun recordedSecSince(fromMillis: Long): Flow<Double>
+
+    @Query("SELECT referenceText, COUNT(*) AS n FROM attempt WHERE kind = :kind AND scored = 1 GROUP BY referenceText")
+    suspend fun scoredCounts(kind: String): List<TextCount>
 
     @Query("SELECT value FROM pron_setting WHERE `key` = :key")
     fun setting(key: String): Flow<String?>

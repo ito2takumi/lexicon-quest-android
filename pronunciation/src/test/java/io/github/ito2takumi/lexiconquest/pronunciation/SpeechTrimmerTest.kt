@@ -64,6 +64,33 @@ class SpeechTrimmerTest {
     }
 
     @Test
+    fun passageShortensLongPausesOnly() {
+        val t = SpeechTrimmer.forPassage()
+        // pause of 2 s -> 0.3 s; pause of 0.4 s is kept
+        t.run(quiet(500), voice(1000), quiet(2000), voice(1000), quiet(400), voice(500), quiet(4000))
+        assertEquals(16 * (240 + 1000 + 300 + 1000 + 400 + 500 + 240), t.trimmed()!!.size)
+    }
+
+    @Test
+    fun passageWaitsThreeSecondsOfSilence() {
+        val t = SpeechTrimmer.forPassage()
+        val fed = t.run(quiet(500), voice(1000), quiet(2500), voice(500), quiet(5000))
+        // 500 + 1000 + 2500 + 500 + 3000 ms
+        assertEquals(375, fed)
+    }
+
+    @Test
+    fun stopButtonEndsRecording() {
+        val t = SpeechTrimmer.forPassage()
+        t.run(quiet(500), voice(500))
+        assertFalse(t.done)
+        t.requestStop()
+        t.feed(quiet(20))
+        assertTrue(t.done)
+        assertEquals(16 * (240 + 500 + 20), t.trimmed()!!.size)
+    }
+
+    @Test
     fun stopsAtTheLengthLimit() {
         val t = SpeechTrimmer()
         val fed = t.run(quiet(200), voice(20_000))

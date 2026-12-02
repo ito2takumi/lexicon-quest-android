@@ -1,6 +1,7 @@
 package io.github.ito2takumi.lexiconquest.pronunciation
 
 import android.Manifest
+import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
@@ -37,6 +38,8 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import androidx.lifecycle.ViewModel
@@ -52,14 +55,17 @@ import io.github.ito2takumi.lexiconquest.designsystem.LqPalette
 import io.github.ito2takumi.lexiconquest.designsystem.LqTheme
 import io.github.ito2takumi.lexiconquest.designsystem.PrimaryButton
 import io.github.ito2takumi.lexiconquest.pronunciation.db.PronunciationDatabase
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
-/** Step 1 of SPEC 7: say one word or short phrase and see its scores (on-device check) */
+/** State of one recording and its scores (SPEC 7.4) */
 sealed interface PracticeState {
     data object Idle : PracticeState
     data object Listening : PracticeState
@@ -68,51 +74,116 @@ sealed interface PracticeState {
     data class Error(val kind: AssessmentException.Kind, val message: String) : PracticeState
 }
 
+/** Word practice (a word or short phrase) or passage practice (SPEC 7.4-1) */
+enum class PracticeMode { WORD, PASSAGE }
+
 class PronunciationViewModel(
     private val assessor: PronunciationAssessor,
     private val store: PronunciationStore,
+    private val loadPassages: () -> List<Passage>,
 ) : ViewModel() {
     private val _state = MutableStateFlow<PracticeState>(PracticeState.Idle)
     val state: StateFlow<PracticeState> = _state.asStateFlow()
 
+    private val _mode = MutableStateFlow(PracticeMode.WORD)
+    val mode: StateFlow<PracticeMode> = _mode.asStateFlow()
+
+    private val _passage = MutableStateFlow<Passage?>(null)
+    val passage: StateFlow<Passage?> = _passage.asStateFlow()
+    private var passages: List<Passage> = emptyList()
+
+    /** The trimmer of the recording in progress, so that Stop can end it */
+    @Volatile private var trimmer: SpeechTrimmer? = null
+
     /** Recording time in the current billing month (SPEC 7.2) */
     val usage: StateFlow<UsageSummary?> = store.usage.stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), null)
+
+    private val busy: Boolean get() = _state.value == PracticeState.Listening || _state.value == PracticeState.Scoring
+
+    init {
+        viewModelScope.launch {
+            passages = withContext(Dispatchers.IO) { loadPassages() }
+            _passage.value = Passages.pickNext(passages, store.passageAttempts(), null)
+        }
+    }
 
     fun setResetDay(day: Int) {
         viewModelScope.launch { store.setResetDay(day) }
     }
 
+    fun setMode(m: PracticeMode) {
+        if (busy || m == _mode.value) return
+        _mode.value = m
+        _state.value = PracticeState.Idle
+    }
+
+    /** Another passage: fewest attempts first, never the one on screen (SPEC 7.6) */
+    fun nextPassage() {
+        if (busy) return
+        viewModelScope.launch {
+            _passage.value = Passages.pickNext(passages, store.passageAttempts(), _passage.value?.id)
+            _state.value = PracticeState.Idle
+        }
+    }
+
+    /** The Stop button: end the recording now and score what was said */
+    fun stop() {
+        trimmer?.requestStop()
+    }
+
     fun assess(text: String) {
-        if (text.isBlank() || _state.value == PracticeState.Listening || _state.value == PracticeState.Scoring) return
+        val ref = text.trim()
+        if (ref.isEmpty()) return
+        record(ref, PronunciationStore.KIND_WORD, SpeechTrimmer.forWord()) { pcm -> assessor.assess(ref, pcm) }
+    }
+
+    fun assessPassage() {
+        val p = _passage.value ?: return
+        record(p.text, PronunciationStore.KIND_PASSAGE, SpeechTrimmer.forPassage()) { pcm -> assessor.assessPassage(p.text, pcm) }
+    }
+
+    private fun record(ref: String, kind: String, t: SpeechTrimmer, score: suspend (ShortArray) -> AssessmentResult) {
+        if (busy) return
         // SPEC 7.2: stop scoring at 100% of the monthly limit
         if (usage.value?.level == Usage.Level.STOP) {
             _state.value = PracticeState.Error(AssessmentException.Kind.QUOTA, "Monthly limit reached")
             return
         }
-        val ref = text.trim()
         _state.value = PracticeState.Listening
+        trimmer = t
         viewModelScope.launch {
             _state.value = try {
                 // SPEC 7.2.2: record on the device, keep only the voiced part; nothing is sent if no speech
-                val pcm = SpeechRecorder.recordUntilSilence()
+                val pcm = SpeechRecorder.recordUntilSilence(t)
                     ?: throw AssessmentException(AssessmentException.Kind.NO_SPEECH, "No speech was heard")
+                trimmer = null
                 _state.value = PracticeState.Scoring
-                val r = assessor.assess(ref, pcm)
-                store.saveScored(ref, PronunciationStore.KIND_WORD, r)
+                val r = score(pcm)
+                store.saveScored(ref, kind, r)
                 PracticeState.Done(r)
             } catch (e: AssessmentException) {
-                if (e.countsTowardLimit) store.saveUnscored(ref, PronunciationStore.KIND_WORD, e.recordedSec)
+                if (e.countsTowardLimit) store.saveUnscored(ref, kind, e.recordedSec)
                 PracticeState.Error(e.kind, e.message ?: "")
+            } catch (e: CancellationException) {
+                throw e
             } catch (e: Exception) {
                 android.util.Log.w("LQPron", "Scoring failed", e)
                 PracticeState.Error(AssessmentException.Kind.OTHER, e.toString())
+            } finally {
+                trimmer = null
             }
         }
     }
 
     companion object {
-        fun factory(config: AzureConfig, db: PronunciationDatabase): ViewModelProvider.Factory =
-            viewModelFactory { initializer { PronunciationViewModel(PronunciationAssessor(config), PronunciationStore(db.dao())) } }
+        fun factory(config: AzureConfig, db: PronunciationDatabase, context: Context): ViewModelProvider.Factory {
+            val app = context.applicationContext
+            return viewModelFactory {
+                initializer {
+                    PronunciationViewModel(PronunciationAssessor(config), PronunciationStore(db.dao())) { Passages.load(app) }
+                }
+            }
+        }
     }
 }
 
@@ -132,32 +203,67 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
     val context = LocalContext.current
     val state by viewModel.state.collectAsStateWithLifecycle()
     val usage by viewModel.usage.collectAsStateWithLifecycle()
+    val mode by viewModel.mode.collectAsStateWithLifecycle()
+    val passage by viewModel.passage.collectAsStateWithLifecycle()
     var text by remember { mutableStateOf("think") }
     var micGranted by remember {
         mutableStateOf(ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED)
     }
     var micDenied by remember { mutableStateOf(false) }
+    val start: () -> Unit = { if (mode == PracticeMode.WORD) viewModel.assess(text) else viewModel.assessPassage() }
     val permission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { ok ->
         micGranted = ok
         micDenied = !ok
-        if (ok) viewModel.assess(text)
+        if (ok) start()
     }
     val lq = LqTheme.colors
+    val busy = state == PracticeState.Listening || state == PracticeState.Scoring
 
     Column(modifier.fillMaxSize()) {
         BackBar("Pronunciation", onBack)
         Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            Text("Say the word or phrase after pressing the button. Your voice is sent to Azure for scoring and is not saved.",
-                color = lq.muted)
             usage?.let { UsageView(it, viewModel::setResetDay) }
-            OutlinedTextField(text, { text = it }, label = { Text("Word or phrase") }, singleLine = true, modifier = Modifier.fillMaxWidth())
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                SAMPLES.forEach { w -> FilterChip(selected = text == w, onClick = { text = w }, label = { Text(w) }) }
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                FilterChip(selected = mode == PracticeMode.WORD, onClick = { viewModel.setMode(PracticeMode.WORD) },
+                    enabled = !busy, label = { Text("Word") })
+                FilterChip(selected = mode == PracticeMode.PASSAGE, onClick = { viewModel.setMode(PracticeMode.PASSAGE) },
+                    enabled = !busy, label = { Text("Passage") })
             }
-            val busy = state == PracticeState.Listening || state == PracticeState.Scoring
-            PrimaryButton(if (busy) "Listening…" else "Record and score", enabled = !busy && text.isNotBlank(), onClick = {
-                if (micGranted) viewModel.assess(text) else permission.launch(Manifest.permission.RECORD_AUDIO)
-            })
+            when (mode) {
+                PracticeMode.WORD -> {
+                    Text("Say the word or phrase after pressing the button. Only the part with your voice is sent to Azure; nothing is saved.",
+                        color = lq.muted)
+                    OutlinedTextField(text, { text = it }, label = { Text("Word or phrase") }, singleLine = true, modifier = Modifier.fillMaxWidth())
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                        SAMPLES.forEach { w -> FilterChip(selected = text == w, onClick = { text = w }, label = { Text(w) }) }
+                    }
+                }
+                PracticeMode.PASSAGE -> passage?.let { p ->
+                    Column(
+                        Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(lq.surfaceRaised).padding(12.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp),
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text(p.title, style = MaterialTheme.typography.titleMedium, modifier = Modifier.weight(1f))
+                            Text(if (p.topic == "science") "Science" else "Daily life", style = MaterialTheme.typography.labelSmall, color = lq.muted)
+                        }
+                        Text(p.text, style = MaterialTheme.typography.bodyLarge)
+                    }
+                    Text("Read it aloud at a natural pace. Press Stop when you finish (it also stops after 3 seconds of silence).",
+                        style = MaterialTheme.typography.bodySmall, color = lq.muted)
+                }
+            }
+            if (mode == PracticeMode.PASSAGE && state == PracticeState.Listening) {
+                PrimaryButton("Stop", onClick = viewModel::stop)
+            } else {
+                PrimaryButton(if (busy) "Listening…" else "Record and score",
+                    enabled = !busy && (if (mode == PracticeMode.WORD) text.isNotBlank() else passage != null), onClick = {
+                        if (micGranted) start() else permission.launch(Manifest.permission.RECORD_AUDIO)
+                    })
+            }
+            if (mode == PracticeMode.PASSAGE) {
+                TextButton(onClick = viewModel::nextPassage, enabled = !busy) { Text("Another passage", color = LqPalette.Blue) }
+            }
             if (micDenied) {
                 // SPEC 7.7: when the microphone permission is denied, point to the settings screen
                 Text("Microphone permission is needed. Turn it on in the app settings.", color = lq.wrongFg)
@@ -168,7 +274,7 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
             when (val s = state) {
                 PracticeState.Listening -> Row(verticalAlignment = Alignment.CenterVertically) {
                     CircularProgressIndicator(Modifier.padding(end = 12.dp))
-                    Text("Speak now… (stops by itself when you finish)")
+                    Text(if (mode == PracticeMode.WORD) "Speak now… (stops by itself when you finish)" else "Reading… press Stop when you finish")
                 }
                 PracticeState.Scoring -> Row(verticalAlignment = Alignment.CenterVertically) {
                     CircularProgressIndicator(Modifier.padding(end = 12.dp))
@@ -187,9 +293,52 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
                     },
                     color = lq.wrongFg,
                 )
-                is PracticeState.Done -> ResultView(s.result)
+                is PracticeState.Done -> if (mode == PracticeMode.WORD) ResultView(s.result) else PassageResultView(s.result)
                 PracticeState.Idle -> Unit
             }
+        }
+    }
+}
+
+/** Passage result (SPEC 7.4-1): the text colored by word, then the words to work on with their phonemes */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun PassageResultView(r: AssessmentResult) {
+    val lq = LqTheme.colors
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Text("Sent ${"%.1f".format(r.recordedSec)} s of audio", color = lq.muted)
+        ScoreLabel("Strict score", StrictScore.overall(r))
+        Text(
+            "Azure: pronunciation ${r.pronunciation.toInt()} · accuracy ${r.accuracy.toInt()} · " +
+                "fluency ${r.fluency.toInt()} · completeness ${r.completeness.toInt()}",
+            style = MaterialTheme.typography.bodySmall, color = lq.muted,
+        )
+        FlowRow(
+            Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(lq.surfaceRaised).padding(12.dp),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+        ) {
+            r.words.forEach { w ->
+                val ws = StrictScore.word(w)
+                when (w.errorType) {
+                    // Not only color (SPEC 9): omitted words are struck through, inserted ones in brackets
+                    "Omission" -> Text(w.word, color = LqPalette.Red, style = MaterialTheme.typography.bodyLarge,
+                        textDecoration = TextDecoration.LineThrough)
+                    "Insertion" -> Text("[${w.word}]", color = lq.muted, style = MaterialTheme.typography.bodyLarge,
+                        fontStyle = FontStyle.Italic)
+                    else -> Row {
+                        Text(w.word, color = scoreColor(ws), style = MaterialTheme.typography.bodyLarge)
+                        if (ws < 90) Text("${ws.toInt()}", color = scoreColor(ws), style = MaterialTheme.typography.labelSmall)
+                    }
+                }
+            }
+        }
+        val omitted = r.words.count { it.errorType == "Omission" }
+        if (omitted > 0) Text("Skipped words: $omitted (struck through)", color = lq.wrongFg, style = MaterialTheme.typography.bodySmall)
+        val weak = r.words.filter { it.errorType != "Omission" && it.errorType != "Insertion" && StrictScore.word(it) < 75 }
+            .sortedBy { StrictScore.word(it) }
+        if (weak.isNotEmpty()) {
+            Text("Words to work on", style = MaterialTheme.typography.titleMedium)
+            weak.forEach { WordCard(it) }
         }
     }
 }
@@ -206,32 +355,37 @@ private fun ResultView(r: AssessmentResult) {
                 "fluency ${r.fluency.toInt()} · completeness ${r.completeness.toInt()}",
             style = MaterialTheme.typography.bodySmall, color = lq.muted,
         )
-        r.words.forEach { w ->
-            val ws = StrictScore.word(w)
-            Column(
-                Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(lq.surfaceRaised).padding(12.dp),
-                verticalArrangement = Arrangement.spacedBy(4.dp),
-            ) {
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Text(w.word, style = MaterialTheme.typography.titleLarge, color = scoreColor(ws), modifier = Modifier.weight(1f))
-                    Text("Azure ${w.accuracy.toInt()}", style = MaterialTheme.typography.bodySmall, color = lq.muted,
-                        modifier = Modifier.padding(end = 10.dp))
-                    Text("${ws.toInt()}", style = MaterialTheme.typography.titleLarge, color = scoreColor(ws))
-                }
-                if (w.errorType != "None") Text("Issue: ${w.errorType}", color = lq.wrongFg, style = MaterialTheme.typography.bodySmall)
-                w.phonemes.forEach { p ->
-                    val ps = StrictScore.phoneme(p)
-                    val heard = StrictScore.misheardAs(p)
-                    Row(verticalAlignment = Alignment.CenterVertically) {
-                        Text("/${p.phoneme}/", color = scoreColor(ps), style = MaterialTheme.typography.titleMedium,
-                            modifier = Modifier.padding(end = 8.dp))
-                        Text("${ps.toInt()}", color = scoreColor(ps), modifier = Modifier.padding(end = 12.dp))
-                        // Not only color (SPEC 9): say in words which phoneme was heard instead
-                        if (heard != null) {
-                            LqIconImage(LqIcon.Close, "Wrong phoneme", tint = lq.wrongFg, size = 16.dp)
-                            Text(" heard as /$heard/", style = MaterialTheme.typography.bodySmall, color = lq.wrongFg)
-                        }
-                    }
+        r.words.forEach { WordCard(it) }
+    }
+}
+
+/** One word: strict score, Azure's score, and each phoneme with what was heard instead (SPEC 7.4-1) */
+@Composable
+private fun WordCard(w: WordScore) {
+    val lq = LqTheme.colors
+    val ws = StrictScore.word(w)
+    Column(
+        Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(lq.surfaceRaised).padding(12.dp),
+        verticalArrangement = Arrangement.spacedBy(4.dp),
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(w.word, style = MaterialTheme.typography.titleLarge, color = scoreColor(ws), modifier = Modifier.weight(1f))
+            Text("Azure ${w.accuracy.toInt()}", style = MaterialTheme.typography.bodySmall, color = lq.muted,
+                modifier = Modifier.padding(end = 10.dp))
+            Text("${ws.toInt()}", style = MaterialTheme.typography.titleLarge, color = scoreColor(ws))
+        }
+        if (w.errorType != "None") Text("Issue: ${w.errorType}", color = lq.wrongFg, style = MaterialTheme.typography.bodySmall)
+        w.phonemes.forEach { p ->
+            val ps = StrictScore.phoneme(p)
+            val heard = StrictScore.misheardAs(p)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text("/${p.phoneme}/", color = scoreColor(ps), style = MaterialTheme.typography.titleMedium,
+                    modifier = Modifier.padding(end = 8.dp))
+                Text("${ps.toInt()}", color = scoreColor(ps), modifier = Modifier.padding(end = 12.dp))
+                // Not only color (SPEC 9): say in words which phoneme was heard instead
+                if (heard != null) {
+                    LqIconImage(LqIcon.Close, "Wrong phoneme", tint = lq.wrongFg, size = 16.dp)
+                    Text(" heard as /$heard/", style = MaterialTheme.typography.bodySmall, color = lq.wrongFg)
                 }
             }
         }

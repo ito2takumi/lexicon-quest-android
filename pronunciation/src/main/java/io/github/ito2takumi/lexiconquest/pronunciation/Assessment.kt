@@ -2,6 +2,7 @@ package io.github.ito2takumi.lexiconquest.pronunciation
 
 import com.microsoft.cognitiveservices.speech.CancellationDetails
 import com.microsoft.cognitiveservices.speech.CancellationErrorCode
+import com.microsoft.cognitiveservices.speech.CancellationReason
 import com.microsoft.cognitiveservices.speech.PronunciationAssessmentConfig
 import com.microsoft.cognitiveservices.speech.PronunciationAssessmentGradingSystem
 import com.microsoft.cognitiveservices.speech.PronunciationAssessmentGranularity
@@ -77,15 +78,7 @@ class PronunciationAssessor(private val config: AzureConfig) {
         push.write(toLittleEndian(pcm))
         push.close()
         val recognizer = SpeechRecognizer(speechConfig, audio)
-        val pa = PronunciationAssessmentConfig(
-            referenceText,
-            PronunciationAssessmentGradingSystem.HundredMark,
-            PronunciationAssessmentGranularity.Phoneme,
-            true, // miscue detection
-        ).apply {
-            setPhonemeAlphabet("IPA")
-            setNBestPhonemeCount(NBEST_PHONEMES)
-        }
+        val pa = assessmentConfig(referenceText)
         try {
             pa.applyTo(recognizer)
             val result = recognizer.recognizeOnceAsync().get()
@@ -111,6 +104,71 @@ class PronunciationAssessor(private val config: AzureConfig) {
             audio.close()
             speechConfig.close()
         }
+    }
+
+    /**
+     * Score a trimmed passage recording with continuous recognition (SPEC 7.2, 7.2.2).
+     * Segment results are combined and aligned with the reference text by [PassageScoring.combine].
+     */
+    suspend fun assessPassage(referenceText: String, pcm: ShortArray): AssessmentResult = withContext(Dispatchers.IO) {
+        if (!config.isSet) throw AssessmentException(AssessmentException.Kind.NOT_CONFIGURED, "Azure key or region is not set")
+        val recorded = pcm.size.toDouble() / SpeechTrimmer.SAMPLE_RATE
+        val speechConfig = SpeechConfig.fromSubscription(config.key, config.region).apply {
+            speechRecognitionLanguage = "en-US"
+        }
+        val push = AudioInputStream.createPushStream()
+        val audio = AudioConfig.fromStreamInput(push)
+        push.write(toLittleEndian(pcm))
+        push.close()
+        val recognizer = SpeechRecognizer(speechConfig, audio)
+        val pa = assessmentConfig(referenceText)
+        val segments = java.util.Collections.synchronizedList(mutableListOf<AssessmentResult>())
+        val finished = java.util.concurrent.CompletableFuture<AssessmentException?>()
+        try {
+            pa.applyTo(recognizer)
+            recognizer.recognized.addEventListener { _, e ->
+                if (e.result.reason == ResultReason.RecognizedSpeech) {
+                    val json = e.result.properties.getProperty(PropertyId.SpeechServiceResponse_JsonResult)
+                    runCatching { parse(json, e.result.duration.toDouble() / 10_000_000.0) }.onSuccess { segments += it }
+                }
+            }
+            recognizer.canceled.addEventListener { _, e ->
+                if (e.reason == CancellationReason.EndOfStream) {
+                    finished.complete(null)
+                } else {
+                    val why = "${e.reason} / ${e.errorCode}" + (e.errorDetails?.takeIf { it.isNotBlank() }?.let { ": $it" } ?: "")
+                    android.util.Log.w("LQPron", "Canceled: $why (sent ${"%.2f".format(recorded)} s)")
+                    finished.complete(AssessmentException(kindOf(e.errorCode), why, recorded))
+                }
+            }
+            recognizer.sessionStopped.addEventListener { _, _ -> finished.complete(null) }
+            recognizer.startContinuousRecognitionAsync().get()
+            val error = try {
+                finished.get((recorded + 60).toLong(), java.util.concurrent.TimeUnit.SECONDS)
+            } catch (_: java.util.concurrent.TimeoutException) {
+                AssessmentException(AssessmentException.Kind.NETWORK, "Azure did not answer in time", recorded)
+            }
+            runCatching { recognizer.stopContinuousRecognitionAsync().get() }
+            if (error != null) throw error
+            val segs = segments.toList()
+            if (segs.isEmpty()) throw AssessmentException(AssessmentException.Kind.NO_SPEECH, "No speech was recognized", recorded)
+            PassageScoring.combine(referenceText, segs, recorded)
+        } finally {
+            recognizer.close()
+            pa.close()
+            audio.close()
+            speechConfig.close()
+        }
+    }
+
+    private fun assessmentConfig(referenceText: String) = PronunciationAssessmentConfig(
+        referenceText,
+        PronunciationAssessmentGradingSystem.HundredMark,
+        PronunciationAssessmentGranularity.Phoneme,
+        true, // miscue detection
+    ).apply {
+        setPhonemeAlphabet("IPA")
+        setNBestPhonemeCount(NBEST_PHONEMES)
     }
 
     private fun kindOf(code: CancellationErrorCode?): AssessmentException.Kind = when (code) {

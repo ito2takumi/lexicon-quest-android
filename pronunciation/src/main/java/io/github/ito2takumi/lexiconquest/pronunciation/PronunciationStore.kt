@@ -37,6 +37,10 @@ class PronunciationStore(
         }
     }
 
+    /** Scored attempts per reference text (SPEC 7.6) */
+    suspend fun passageAttempts(): Map<String, Int> =
+        dao.scoredCounts(KIND_PASSAGE).associate { it.referenceText to it.n }
+
     suspend fun setResetDay(day: Int) {
         dao.putSetting(PronSettingEntity(KEY_RESET_DAY, Usage.clampResetDay(day).toString()))
     }

@@ -14,6 +14,7 @@ import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.Modifier
 import androidx.lifecycle.viewmodel.compose.viewModel
 import io.github.ito2takumi.lexiconquest.core.vocab.PackEntry
@@ -163,7 +164,7 @@ fun AppNavigation(container: AppContainer) {
                 )
                 Route.Licenses -> LicensesScreen(container.content, onBack = { pop() })
                 Route.Pronunciation -> PronunciationScreen(
-                    viewModel = viewModel(key = "pronunciation", factory = PronunciationViewModel.factory(container.azure, container.pronunciationDb)),
+                    viewModel = viewModel(key = "pronunciation", factory = PronunciationViewModel.factory(container.azure, container.pronunciationDb, LocalContext.current)),
                     onBack = { pop() },
                 )
                 Route.Rewards -> RewardsScreen(
