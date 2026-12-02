@@ -85,12 +85,13 @@ fun PrimaryButton(
 ) {
     val c = if (enabled) color else LqTheme.colors.border
     val e = if (enabled) edgeColor else LqTheme.colors.border.copy(alpha = 0.6f)
-    RaisedSurface(onClick, c, e, modifier.fillMaxWidth(), enabled = enabled) {
+    // Keep it modest (feedback: it was too big). Height is about 44dp including the edge
+    RaisedSurface(onClick, c, e, modifier.fillMaxWidth(), edge = 3.dp, enabled = enabled) {
         Text(
             text.uppercase(),
-            style = MaterialTheme.typography.labelLarge,
+            style = MaterialTheme.typography.labelLarge.copy(fontSize = 15.sp, letterSpacing = 0.6.sp),
             color = if (enabled) Color.White else LqTheme.colors.muted,
-            modifier = Modifier.padding(vertical = 14.dp),
+            modifier = Modifier.padding(vertical = 9.dp),
         )
     }
 }
