@@ -37,7 +37,7 @@ Web版 Lexicon Quest(`legacy/index.html`、単一HTML、約1,660行)の次の3�
 |---|---|
 | 言語 | Kotlin(最新の安定版) |
 | UI | Jetpack Compose + Material 3。独自のテーマで Duolingo 風の見た目にする |
-| 最低 SDK | 26 を既定とする。Azure Speech SDK の要件を公式ドキュメントで確認し、必要なら引き上げる |
+| 最低 SDK | 26。Azure Speech SDK(Android、`com.microsoft.cognitiveservices.speech:client-sdk`、確認時点の最新 1.53.1)の公式ドキュメントには最低 API の明記がなく、公式の Android クイックスタートは API 26 を指定しているため、26 のままとする(2026-12-02 確認) |
 | compileSdk / targetSdk | 37.2 / 37(Compose 1.13 が compileSdk 37.1 以上を要求するため) |
 | パッケージ名 | `io.github.ito2takumi.lexiconquest`(applicationId と namespace。最初のインストール後は変更しない) |
 | 状態・永続化 | Room(進捗・復習・単語帳)、DataStore(設定) |
@@ -610,7 +610,6 @@ Web版は `localStorage` の2つのキーに保存している(`legacy/index.htm
 
 ## 12. 未確定事項
 - ラテン語根の頻度順のレベル再配置と、単元名の I/II/III の廃止(5.2)
-- Azure Speech SDK の最低 SDK 要件(2章)
 - Azure が返す IPA の実際の記号(7.3)
 - 弱点の閾値(75)と習得判定の仕様(通算か連続か。現在は通算2回)
 - 練習文の本数(最初は10本程度から)
