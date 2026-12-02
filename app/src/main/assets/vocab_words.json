@@ -114,7 +114,14 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "ɔr",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Whether a deposit counts as ore depends on extraction costs and commodity prices.",
+      "figure": "rock deposit → extraction → valuable material",
+      "photo": {
+        "topic": "ore",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Hematite-199355.jpg",
+        "link": "https://commons.wikimedia.org/wiki/File%3AHematite-199355.jpg"
+      }
     },
     {
       "id": "wd_alloy",
@@ -130,7 +137,9 @@
       "breakdown": {
         "text": "Old French aloi, related to a verb meaning combine or bind; borrowed as a whole",
         "parts": []
-      }
+      },
+      "context": "Steel is an iron-based alloy that contains carbon.",
+      "figure": "iron + carbon → steel"
     },
     {
       "id": "wd_smelt",
@@ -146,7 +155,9 @@
       "breakdown": {
         "text": "Germanic root related to melt, borrowed through a form with initial s-",
         "parts": []
-      }
+      },
+      "context": "A blast furnace reduces iron oxides to iron; heat alone does not account for the change.",
+      "figure": "iron oxide → reduction → iron"
     },
     {
       "id": "wd_ingot",
@@ -162,7 +173,9 @@
       "breakdown": {
         "text": "Historically in + an element related to pouring; the modern noun is learned as a whole",
         "parts": []
-      }
+      },
+      "context": "An aluminium ingot can later be rolled or remelted.",
+      "figure": "liquid metal → mould → solid block"
     },
     {
       "id": "wd_slag",
@@ -175,7 +188,14 @@
       "difficulty": 3,
       "inDiagnosticPool": false,
       "ipa": "slæɡ",
-      "breakdown": null
+      "breakdown": null,
+      "context": "In a blast furnace, slag incorporates unwanted material from the ore and added flux.",
+      "figure": "impurities + flux → separate slag layer",
+      "photo": {
+        "topic": "slag",
+        "url": "https://coimages.sciencemuseumgroup.org.uk/399/970/large_smg00092547.jpg",
+        "link": "https://collection.sciencemuseumgroup.org.uk/objects/co23175/vesicular-green-slag-from-the-blast-furnaces-at-newland-iron-works-ulverston"
+      }
     },
     {
       "id": "wd_foundry",
@@ -191,7 +211,9 @@
       "breakdown": {
         "text": "found (cast metal) + -ry (place or activity)",
         "parts": []
-      }
+      },
+      "context": "A foundry may use sand moulds to make engine blocks.",
+      "figure": "melt metal → fill mould → casting"
     },
     {
       "id": "wd_coke",
@@ -204,7 +226,9 @@
       "difficulty": 2,
       "inDiagnosticPool": false,
       "ipa": "koʊk",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Coke in a blast furnace supplies heat and helps create reducing conditions.",
+      "figure": "coal → heating with little air → coke"
     },
     {
       "id": "wd_molten",
@@ -220,7 +244,9 @@
       "breakdown": {
         "text": "melt → molten (older participle, now an adjective)",
         "parts": []
-      }
+      },
+      "context": "Molten metal can flow into a mould before it solidifies.",
+      "figure": "solid → heat → liquid"
     },
     {
       "id": "wd_ductile",
@@ -247,7 +273,9 @@
             "elementId": "el_ile"
           }
         ]
-      }
+      },
+      "context": "Copper can be drawn through progressively smaller dies to produce wire.",
+      "figure": "bulk metal → drawing die → wire"
     },
     {
       "id": "wd_tensile",
@@ -274,7 +302,9 @@
             "elementId": "el_ile"
           }
         ]
-      }
+      },
+      "context": "Tensile strength is the maximum engineering tensile stress reached in a test.",
+      "figure": "pull ← specimen → pull"
     },
     {
       "id": "wd_malleable",
@@ -290,7 +320,9 @@
       "breakdown": {
         "text": "Latin malleus (hammer) + -able (able to be)",
         "parts": []
-      }
+      },
+      "context": "Gold can be worked into extremely thin sheets.",
+      "figure": "thick piece → pressing → sheet"
     },
     {
       "id": "wd_corrosion",
@@ -322,7 +354,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Salt water can accelerate electrochemical corrosion of steel.",
+      "figure": "steel + environment → corrosion products"
     },
     {
       "id": "wd_refine",
@@ -354,7 +388,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Molten steel can be refined to adjust its composition.",
+      "figure": "crude metal → impurity removal → refined metal"
     },
     {
       "id": "wd_impurity",
@@ -386,7 +422,9 @@
             "elementId": "el_ity"
           }
         ]
-      }
+      },
+      "context": "Even a small amount of an impurity can change a semiconductor’s properties.",
+      "figure": "host material + unwanted constituent"
     },
     {
       "id": "wd_scrap",
@@ -399,7 +437,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "skræp",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Steel scrap can be remelted in an electric arc furnace.",
+      "figure": "discarded steel → remelting → new steel"
     },
     {
       "id": "wd_cast",
@@ -412,7 +452,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "kæst",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Molten bronze can solidify into the shape of a statue.",
+      "figure": "liquid metal → mould → solid shape"
     },
     {
       "id": "wd_forge",
@@ -425,7 +467,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "fɔrdʒ",
-      "breakdown": null
+      "breakdown": null,
+      "context": "A hammer or press can reshape a metal billet without melting it.",
+      "figure": "billet → compression → new shape"
     },
     {
       "id": "wd_weld",
@@ -438,7 +482,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "wɛld",
-      "breakdown": null
+      "breakdown": null,
+      "context": "In arc welding, an electric arc supplies heat at the joint.",
+      "figure": "pieces + heat → joint"
     },
     {
       "id": "wd_girder",
@@ -454,7 +500,9 @@
       "breakdown": {
         "text": "gird (support or brace) + -er (thing that does)",
         "parts": []
-      }
+      },
+      "context": "A bridge deck may rest on a pair of steel girders.",
+      "figure": "deck → girder → supports"
     },
     {
       "id": "wd_temper",
@@ -470,7 +518,9 @@
       "breakdown": {
         "text": "Latin temperāre (bring to a proper mixture or balance), through French",
         "parts": []
-      }
+      },
+      "context": "Tempering after quenching typically reduces brittleness.",
+      "figure": "hardened steel → controlled reheating → tougher steel"
     },
     {
       "id": "wd_anneal",
@@ -486,7 +536,9 @@
       "breakdown": {
         "text": "Old English on- (intensive) + ǣlan (set alight)",
         "parts": []
-      }
+      },
+      "context": "Steel may be annealed to soften it or relieve internal stresses.",
+      "figure": "metal → heat and hold → controlled cooling"
     },
     {
       "id": "wd_quench",
@@ -499,7 +551,9 @@
       "difficulty": 2,
       "inDiagnosticPool": false,
       "ipa": "kwɛntʃ",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Quenching certain steels from the austenitic range can produce hard martensite.",
+      "figure": "hot steel → rapid cooling → hardened structure"
     },
     {
       "id": "wd_crucible",
@@ -515,6 +569,40 @@
       "breakdown": {
         "text": "Medieval Latin crucibulum (melting pot), borrowed as a whole",
         "parts": []
+      },
+      "context": "A foundry may melt metal in a graphite crucible.",
+      "figure": "heat-resistant vessel holds molten metal",
+      "plot": {
+        "caption": "Cross-section of a heat-resistant crucible holding molten material",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M145 48L165 128Q230 145 293 128L314 48M160 48L177 118Q230 130 281 118L300 48"
+          },
+          {
+            "t": "path",
+            "cls": "sun",
+            "d": "M169 82H292L281 118Q230 130 177 118Z"
+          },
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M248 90L327 63H391M291 125L343 131H398"
+          },
+          {
+            "t": "text",
+            "x": 326,
+            "y": 56,
+            "text": "molten metal"
+          },
+          {
+            "t": "text",
+            "x": 329,
+            "y": 150,
+            "text": "vessel wall"
+          }
+        ]
       }
     },
     {
@@ -528,7 +616,9 @@
       "difficulty": 2,
       "inDiagnosticPool": false,
       "ipa": "kɪln",
-      "breakdown": null
+      "breakdown": null,
+      "context": "A pottery kiln fires clay so that it becomes ceramic.",
+      "figure": "shaped clay → kiln firing → ceramic"
     },
     {
       "id": "wd_arid",
@@ -541,7 +631,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "ˈærəd",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Arid climates can have high evaporation relative to precipitation.",
+      "figure": "precipitation < potential evaporation"
     },
     {
       "id": "wd_terrain",
@@ -557,7 +649,9 @@
       "breakdown": {
         "text": "French terrain (ground), from Latin terra (earth)",
         "parts": []
-      }
+      },
+      "context": "A topographic map can show the slopes and ridges of mountainous terrain.",
+      "figure": "map contours → hills and valleys"
     },
     {
       "id": "wd_sediment",
@@ -589,6 +683,11 @@
             "elementId": "el_ment"
           }
         ]
+      },
+      "context": "A river deposits sand where the current slows enough for grains to settle.",
+      "figure": "transported grains → deposition",
+      "photo": {
+        "topic": "Sediment"
       }
     },
     {
@@ -605,7 +704,9 @@
       "breakdown": {
         "text": "French plat (flat) + -eau (noun ending)",
         "parts": []
-      }
+      },
+      "context": "The Tibetan Plateau stands high above neighbouring lowlands.",
+      "figure": "lowland → steep rise → elevated flat land"
     },
     {
       "id": "wd_basin",
@@ -621,7 +722,9 @@
       "breakdown": {
         "text": "Old French bacin (bowl), extended to a dish-shaped area or a drainage area",
         "parts": []
-      }
+      },
+      "context": "A river basin may contain hills and mountains as well as lowlands.",
+      "figure": "drainage divide → tributaries → outlet"
     },
     {
       "id": "wd_delta",
@@ -637,7 +740,9 @@
       "breakdown": {
         "text": "Named for Greek capital delta, Δ, whose triangular shape resembles some river deltas",
         "parts": []
-      }
+      },
+      "context": "Distributary channels often cross the delta, as at the Nile mouth.",
+      "figure": "river → sediment deposition → river-mouth delta"
     },
     {
       "id": "wd_gorge",
@@ -650,7 +755,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "ɡɔrdʒ",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Incision into bedrock can create steep walls on either side of a channel.",
+      "figure": "steep walls → narrow river channel"
     },
     {
       "id": "wd_ridge",
@@ -663,7 +770,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "rɪdʒ",
-      "breakdown": null
+      "breakdown": null,
+      "context": "A ridge can separate neighbouring drainage basins.",
+      "figure": "valley → crest → valley"
     },
     {
       "id": "wd_peninsula",
@@ -679,6 +788,13 @@
       "breakdown": {
         "text": "Latin paene (almost) + īnsula (island)",
         "parts": []
+      },
+      "context": "The Italian Peninsula projects south into the Mediterranean.",
+      "figure": "mainland → narrow connection → land surrounded on most sides by water",
+      "photo": {
+        "topic": "peninsula",
+        "url": "https://modis.gsfc.nasa.gov/gallery/images/image09212025_main.jpg",
+        "link": "https://modis.gsfc.nasa.gov/gallery/individual.php?db_date=2025-09-21"
       }
     },
     {
@@ -695,7 +811,9 @@
       "breakdown": {
         "text": "Latin aestus (tide) → aestuarium (tidal inlet)",
         "parts": []
-      }
+      },
+      "context": "Tidal mixing creates gradients in salinity in many estuaries.",
+      "figure": "river water ↔ tidal mixing ↔ seawater"
     },
     {
       "id": "wd_strait",
@@ -708,7 +826,9 @@
       "difficulty": 2,
       "inDiagnosticPool": false,
       "ipa": "streɪt",
-      "breakdown": null
+      "breakdown": null,
+      "context": "The Strait of Gibraltar links the Atlantic and Mediterranean.",
+      "figure": "Atlantic ↔ narrow channel ↔ Mediterranean"
     },
     {
       "id": "wd_barren",
@@ -721,7 +841,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "ˈbærən",
-      "breakdown": null
+      "breakdown": null,
+      "context": "A fresh lava surface can be nearly barren until soil develops.",
+      "figure": "bare rock → weathering → soil and vegetation"
     },
     {
       "id": "wd_dynasty",
@@ -737,7 +859,9 @@
       "breakdown": {
         "text": "Greek dynastēs (ruler) + -y (state or domain)",
         "parts": []
-      }
+      },
+      "context": "A dynasty can last through several reigns as power passes within the ruling house.",
+      "figure": "ruler → heir → next ruler"
     },
     {
       "id": "wd_relic",
@@ -753,6 +877,11 @@
       "breakdown": {
         "text": "Latin reliquiae (what is left behind), related to relinquish",
         "parts": []
+      },
+      "context": "A reliquary may house an object associated with a saint.",
+      "figure": "historical object → preservation → relic",
+      "photo": {
+        "topic": "Reliquary"
       }
     },
     {
@@ -769,6 +898,11 @@
       "breakdown": {
         "text": "settle (establish a home) + -ment (result or place)",
         "parts": []
+      },
+      "context": "A river crossing can become a focus of settlement as houses and markets develop.",
+      "figure": "crossing → homes → community",
+      "photo": {
+        "topic": "Human settlement"
       }
     },
     {
@@ -785,7 +919,9 @@
       "breakdown": {
         "text": "Latin imperium (command or authority), through French",
         "parts": []
-      }
+      },
+      "context": "The Roman Empire governed provinces across the Mediterranean world.",
+      "figure": "central power → multiple provinces"
     },
     {
       "id": "wd_monarch",
@@ -812,6 +948,11 @@
             "elementId": "el_arch"
           }
         ]
+      },
+      "context": "A constitutional monarch’s powers may be limited by law or convention.",
+      "figure": "royal office → duties and powers",
+      "photo": {
+        "topic": "Monarch"
       }
     },
     {
@@ -844,7 +985,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Rebellions may start locally and then spread across a territory.",
+      "figure": "grievance → mobilisation → resistance"
     },
     {
       "id": "wd_invasion",
@@ -860,7 +1003,9 @@
       "breakdown": {
         "text": "invade (enter by force) → invasion (-sion, act)",
         "parts": []
-      }
+      },
+      "context": "Historical accounts distinguish the initial crossing from the occupation that may follow.",
+      "figure": "border crossing → entry into territory"
     },
     {
       "id": "wd_ruins",
@@ -876,6 +1021,11 @@
       "breakdown": {
         "text": "ruin (remains of something destroyed) + -s (plural)",
         "parts": []
+      },
+      "context": "Walls and streets preserved at Pompeii help archaeologists study Roman urban life.",
+      "figure": "once-complete building → surviving walls",
+      "photo": {
+        "topic": "Pompeii"
       }
     },
     {
@@ -889,7 +1039,9 @@
       "difficulty": 2,
       "inDiagnosticPool": false,
       "ipa": "ˈtrɪbjut",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Historical accounts may describe tribute paid in goods, money or labour.",
+      "figure": "subordinate state → payment → dominant state"
     },
     {
       "id": "wd_decree",
@@ -905,6 +1057,11 @@
       "breakdown": {
         "text": "Latin dēcrētum (decision), from dē- (off) and cernere (separate or decide)",
         "parts": []
+      },
+      "context": "A royal decree may formalise a decision by setting it out in writing.",
+      "figure": "authority → written order → implementation",
+      "photo": {
+        "topic": "Decree"
       }
     },
     {
@@ -921,7 +1078,9 @@
       "breakdown": {
         "text": "Latin regnum (kingship), through French, related to rex (king)",
         "parts": []
-      }
+      },
+      "context": "A ruler’s reign is usually dated from accession to death, abdication or deposition.",
+      "figure": "accession → period of rule → end of reign"
     },
     {
       "id": "wd_abdicate",
@@ -953,7 +1112,9 @@
             "elementId": "el_ate"
           }
         ]
-      }
+      },
+      "context": "An abdication may transfer the office to a successor under established rules.",
+      "figure": "monarch gives up throne → succession"
     },
     {
       "id": "wd_mutation",
@@ -980,7 +1141,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "A substitution replaces one nucleotide with another.",
+      "figure": "original sequence → base substitution → altered sequence"
     },
     {
       "id": "wd_dormant",
@@ -1231,7 +1394,9 @@
       },
       "legacyHeadwords": [
         "artefact"
-      ]
+      ],
+      "context": "A flaked stone tool can help identify past manufacturing techniques.",
+      "figure": "raw material → human modification → archaeological find"
     },
     {
       "id": "wd_radiocarbon",
@@ -1247,7 +1412,9 @@
       "breakdown": {
         "text": "radio- (radioactive) + carbon",
         "parts": []
-      }
+      },
+      "context": "The remaining carbon-14 in once-living material can help date it.",
+      "figure": "living material → death → carbon-14 decay"
     },
     {
       "id": "wd_necropolis",
@@ -1274,7 +1441,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "The Theban Necropolis preserves tombs across the Nile from ancient Thebes.",
+      "figure": "ancient city → nearby burial ground"
     },
     {
       "id": "wd_sarcophagus",
@@ -1306,7 +1475,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "An inscription on a sarcophagus may identify the deceased.",
+      "figure": "decorated outer coffin encloses burial"
     },
     {
       "id": "wd_hieroglyph",
@@ -1333,7 +1504,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Some Egyptian hieroglyphs represent sounds, while others indicate meaning.",
+      "figure": "pictorial sign → sound or meaning"
     },
     {
       "id": "wd_amphora",
@@ -1365,6 +1538,13 @@
             "elementId": null
           }
         ]
+      },
+      "context": "Amphorae carried commodities such as wine and olive oil.",
+      "figure": "handle ← narrow neck → handle",
+      "photo": {
+        "topic": "amphora",
+        "url": "https://collectionapi.metmuseum.org/api/collection/v1/iiif/246725/2282672/main-image",
+        "link": "https://www.metmuseum.org/art/collection/search/246725"
       }
     },
     {
@@ -1397,7 +1577,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "The Rosetta Stone preserves a decree in three scripts.",
+      "figure": "text → carved into stone"
     },
     {
       "id": "wd_obelisk",
@@ -1410,7 +1592,9 @@
       "difficulty": 2,
       "inDiagnosticPool": false,
       "ipa": "ˈɑbəˌlɪsk",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Ancient Egyptian obelisks were often erected near temple entrances.",
+      "figure": "square base → tapering shaft → pyramidal top"
     },
     {
       "id": "wd_molecule",
@@ -1437,6 +1621,57 @@
             "elementId": "el_ule"
           }
         ]
+      },
+      "context": "A water molecule has two hydrogen atoms bonded to one oxygen atom.",
+      "figure": "H–O–H",
+      "plot": {
+        "caption": "Water molecule shown as two hydrogen atoms bonded to oxygen",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M230 61L167 111M230 61L293 111"
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 230,
+            "cy": 61,
+            "r": 23
+          },
+          {
+            "t": "circle",
+            "cls": "water",
+            "cx": 167,
+            "cy": 111,
+            "r": 18
+          },
+          {
+            "t": "circle",
+            "cls": "water",
+            "cx": 293,
+            "cy": 111,
+            "r": 18
+          },
+          {
+            "t": "text",
+            "x": 225,
+            "y": 66,
+            "text": "O"
+          },
+          {
+            "t": "text",
+            "x": 162,
+            "y": 116,
+            "text": "H"
+          },
+          {
+            "t": "text",
+            "x": 288,
+            "y": 116,
+            "text": "H"
+          }
+        ]
       }
     },
     {
@@ -1453,7 +1688,9 @@
       "breakdown": {
         "text": "Historical Latin com- (together) + pōnere (put), through French",
         "parts": []
-      }
+      },
+      "context": "Sodium chloride is an ionic compound; it does not consist of discrete NaCl molecules in its solid form.",
+      "figure": "sodium + chlorine → ionic lattice"
     },
     {
       "id": "wd_ion",
@@ -1469,7 +1706,9 @@
       "breakdown": {
         "text": "Greek ión (going), named for movement in an electric field",
         "parts": []
-      }
+      },
+      "context": "A sodium atom becomes Na⁺ on losing an electron.",
+      "figure": "Na → Na⁺ + e⁻"
     },
     {
       "id": "wd_electrolysis",
@@ -1496,7 +1735,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Molten sodium chloride can be decomposed in an electrolytic cell.",
+      "figure": "power supply → electrodes → redox reaction"
     },
     {
       "id": "wd_combustion",
@@ -1512,7 +1753,9 @@
       "breakdown": {
         "text": "combust (burn) + -ion (process)",
         "parts": []
-      }
+      },
+      "context": "Complete combustion of methane in oxygen produces carbon dioxide and water.",
+      "figure": "CH₄ + 2O₂ → CO₂ + 2H₂O"
     },
     {
       "id": "wd_corrosive",
@@ -1544,7 +1787,9 @@
             "elementId": "el_ive"
           }
         ]
-      }
+      },
+      "context": "Strong acids or bases can attack tissue or particular materials.",
+      "figure": "reactive substance + surface → damage"
     },
     {
       "id": "wd_synthesize",
@@ -1579,7 +1824,9 @@
       },
       "legacyHeadwords": [
         "synthesise"
-      ]
+      ],
+      "context": "A chemist can synthesise an ester from an alcohol and a carboxylic acid.",
+      "figure": "reactants → reaction → new compound"
     },
     {
       "id": "wd_saturated",
@@ -1611,7 +1858,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Undissolved salt can coexist with a saturated salt solution.",
+      "figure": "dissolved solute ↔ excess solid"
     },
     {
       "id": "wd_contagious",
@@ -1643,7 +1892,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "A contagious infection can spread through close contact, depending on the agent.",
+      "figure": "infected individual → transmission → another individual"
     },
     {
       "id": "wd_epidemic",
@@ -1675,7 +1926,9 @@
             "elementId": "el_ic"
           }
         ]
-      }
+      },
+      "context": "An unexpected rise in cases can trigger an epidemiological investigation.",
+      "figure": "expected baseline → excess cases"
     },
     {
       "id": "wd_antibiotic",
@@ -1712,7 +1965,9 @@
             "elementId": "el_ic"
           }
         ]
-      }
+      },
+      "context": "Antibiotics target bacteria through mechanisms such as interfering with cell wall formation.",
+      "figure": "bacterial target → inhibited growth or death"
     },
     {
       "id": "wd_dehydration",
@@ -1744,7 +1999,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Losses through sweat or illness can exceed water intake.",
+      "figure": "fluid loss > intake → dehydration"
     },
     {
       "id": "wd_cardiac",
@@ -1771,7 +2028,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Cardiac muscle contracts to pump blood.",
+      "figure": "heart muscle contraction → blood flow"
     },
     {
       "id": "wd_arthritis",
@@ -1798,7 +2057,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Rheumatoid arthritis involves immune-mediated inflammation of joint tissues.",
+      "figure": "affected joint → pain and stiffness"
     },
     {
       "id": "wd_therapy",
@@ -1814,7 +2075,9 @@
       "breakdown": {
         "text": "Greek therapeia (care, treatment), through French",
         "parts": []
-      }
+      },
+      "context": "Physical therapy can support recovery of movement after injury.",
+      "figure": "assessment → treatment → reassessment"
     },
     {
       "id": "wd_sedative",
@@ -1830,7 +2093,9 @@
       "breakdown": {
         "text": "sedate (calm) + -ive (having an effect)",
         "parts": []
-      }
+      },
+      "context": "Clinicians may use sedation during certain medical procedures.",
+      "figure": "medication → reduced arousal"
     },
     {
       "id": "wd_blueprint",
@@ -1846,7 +2111,9 @@
       "breakdown": {
         "text": "blue + print, named for the traditional blue-background copying process",
         "parts": []
-      }
+      },
+      "context": "An architectural blueprint may show the positions of walls, doors and stairs.",
+      "figure": "drawing → scaled plan → construction reference"
     },
     {
       "id": "wd_spire",
@@ -1859,7 +2126,9 @@
       "difficulty": 2,
       "inDiagnosticPool": false,
       "ipa": "spaɪr",
-      "breakdown": null
+      "breakdown": null,
+      "context": "A Gothic church may have a pointed spire above its crossing tower.",
+      "figure": "tower → tapering structure → point"
     },
     {
       "id": "wd_dome",
@@ -1872,7 +2141,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "doʊm",
-      "breakdown": null
+      "breakdown": null,
+      "context": "The Pantheon has a concrete dome with a central opening.",
+      "figure": "round plan → curved enclosing roof"
     },
     {
       "id": "wd_turret",
@@ -1888,7 +2159,9 @@
       "breakdown": {
         "text": "Old French tour (tower) + -ette (small)",
         "parts": []
-      }
+      },
+      "context": "A castle turret may project from a corner wall.",
+      "figure": "main wall → projecting small tower"
     },
     {
       "id": "wd_cornice",
@@ -1904,7 +2177,9 @@
       "breakdown": {
         "text": "Italian cornice (frame or border), borrowed as a whole",
         "parts": []
-      }
+      },
+      "context": "An exterior cornice can cast a shadow line at the top of a facade.",
+      "figure": "wall face → projecting moulding at top"
     },
     {
       "id": "wd_balustrade",
@@ -1920,7 +2195,9 @@
       "breakdown": {
         "text": "baluster (short supporting post) + -ade (series)",
         "parts": []
-      }
+      },
+      "context": "A stone balustrade can mark the edge of a terrace.",
+      "figure": "post · post · post → supported rail"
     },
     {
       "id": "wd_pavilion",
@@ -1936,7 +2213,9 @@
       "breakdown": {
         "text": "Latin papilio (butterfly), through an Old French word for an ornate tent",
         "parts": []
-      }
+      },
+      "context": "A garden pavilion can provide a sheltered place to sit.",
+      "figure": "garden → small sheltered structure"
     },
     {
       "id": "wd_cloister",
@@ -1949,7 +2228,9 @@
       "difficulty": 3,
       "inDiagnosticPool": false,
       "ipa": "ˈklɔɪstɚ",
-      "breakdown": null
+      "breakdown": null,
+      "context": "A cloister connects rooms while providing a sheltered route around the courtyard.",
+      "figure": "covered walk → open court ← covered walk"
     },
     {
       "id": "wd_revenue",
@@ -1981,7 +2262,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "A sales tax can be a source of government revenue.",
+      "figure": "tax or sale → receipts"
     },
     {
       "id": "wd_subsidy",
@@ -1997,7 +2280,9 @@
       "breakdown": {
         "text": "Latin subsidium (support or reserve), through French",
         "parts": []
-      }
+      },
+      "context": "A subsidy for public transit can help cover operating costs or reduce fares.",
+      "figure": "government support → lower net cost"
     },
     {
       "id": "wd_bankruptcy",
@@ -2029,7 +2314,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Procedures vary by jurisdiction and may involve liquidation or a repayment plan.",
+      "figure": "unmanageable debts → legal process → resolution"
     },
     {
       "id": "wd_mortgage",
@@ -2056,7 +2343,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "A homebuyer may borrow against the house and repay the lender over time.",
+      "figure": "property secures loan → scheduled repayments"
     },
     {
       "id": "wd_recession",
@@ -2088,7 +2377,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Economists examine production, employment and other indicators to assess a downturn.",
+      "figure": "output and employment → broad decline"
     },
     {
       "id": "wd_capital",
@@ -2115,7 +2406,9 @@
             "elementId": "el_al"
           }
         ]
-      }
+      },
+      "context": "For a workshop, tools are physical capital used to produce goods.",
+      "figure": "investment → tools → production"
     },
     {
       "id": "wd_audit",
@@ -2142,7 +2435,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "A financial audit examines evidence that supports the statements being reported.",
+      "figure": "records → evidence testing → audit opinion"
     },
     {
       "id": "wd_commodity",
@@ -2174,6 +2469,11 @@
             "elementId": "el_ity"
           }
         ]
+      },
+      "context": "Wheat of a specified grade can be traded on commodity markets.",
+      "figure": "standard grade → interchangeable lots → trade",
+      "photo": {
+        "topic": "Commodity"
       }
     },
     {
@@ -2187,7 +2487,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "ˈtɪsˌju",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Muscle tissue contracts to produce movement.",
+      "figure": "cells + extracellular material → working tissue"
     },
     {
       "id": "wd_organism",
@@ -2214,7 +2516,9 @@
             "elementId": "el_ism"
           }
         ]
-      }
+      },
+      "context": "A bacterium is a single-celled organism; an oak tree contains many specialised cells.",
+      "figure": "single cell or many cells → living individual"
     },
     {
       "id": "wd_species",
@@ -2227,7 +2531,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "ˈspiʃiz",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Interbreeding is one useful criterion, but it cannot be applied directly to fossils or asexual organisms.",
+      "figure": "individuals → delimited evolutionary group"
     },
     {
       "id": "wd_genus",
@@ -2254,7 +2560,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Homo is the genus in Homo sapiens.",
+      "figure": "family → genus → species"
     },
     {
       "id": "wd_carnivore",
@@ -2291,7 +2599,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "A lion obtains most of its food from animal prey.",
+      "figure": "prey → carnivore"
     },
     {
       "id": "wd_herbivore",
@@ -2328,7 +2638,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "A deer can browse leaves and shoots.",
+      "figure": "plants → herbivore"
     },
     {
       "id": "wd_amphibian",
@@ -2360,7 +2672,9 @@
             "elementId": null
           }
         ]
-      }
+      },
+      "context": "Many frogs have an aquatic larval stage and undergo metamorphosis.",
+      "figure": "tadpole → metamorphosis → frog"
     },
     {
       "id": "wd_nutrient",
@@ -2387,7 +2701,9 @@
             "elementId": "el_ant"
           }
         ]
-      }
+      },
+      "context": "Plants require mineral nutrients such as nitrogen and phosphorus.",
+      "figure": "nutrient intake → growth and maintenance"
     },
     {
       "id": "wd_crust",
@@ -2400,7 +2716,9 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "krʌst",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Oceanic crust is generally thinner and denser than continental crust.",
+      "figure": "crust → mantle → core"
     },
     {
       "id": "wd_mineral",
@@ -2416,7 +2734,9 @@
       "breakdown": {
         "text": "mine + historical -al (relating to)",
         "parts": []
-      }
+      },
+      "context": "Quartz is a mineral composed of silicon dioxide.",
+      "figure": "ordered atomic pattern → quartz crystal"
     },
     {
       "id": "wd_fossil",
@@ -2432,7 +2752,9 @@
       "breakdown": {
         "text": "Latin fossilis (dug up), from fodere (dig)",
         "parts": []
-      }
+      },
+      "context": "A footprint can be a trace fossil even when no body remains.",
+      "figure": "organism or trace → preservation → fossil"
     },
     {
       "id": "wd_granite",
@@ -2445,7 +2767,14 @@
       "difficulty": 1,
       "inDiagnosticPool": false,
       "ipa": "ˈɡrænət",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Slow cooling beneath the surface allows visible crystals to grow.",
+      "figure": "magma → slow cooling → coarse crystals",
+      "photo": {
+        "topic": "granite",
+        "url": "https://ids.si.edu/ids/deliveryService/id/ark%3A/65665/m36389de8ac4d745bf917744d33b93c17e/12000",
+        "link": "https://qrius.si.edu/browse/object/11038357"
+      }
     },
     {
       "id": "wd_limestone",
@@ -2461,7 +2790,9 @@
       "breakdown": {
         "text": "lime + stone",
         "parts": []
-      }
+      },
+      "context": "Limestone can form from accumulated shells or carbonate precipitation.",
+      "figure": "shell debris or precipitate → carbonate rock"
     },
     {
       "id": "wd_seismograph",
@@ -2488,7 +2819,9 @@
             "elementId": "el_graph"
           }
         ]
-      }
+      },
+      "context": "Records at several stations can help locate an earthquake.",
+      "figure": "ground motion → sensor → recorded trace"
     },
     {
       "id": "wd_epicenter",
@@ -2518,7 +2851,9 @@
       },
       "legacyHeadwords": [
         "epicentre"
-      ]
+      ],
+      "context": "The focus lies underground, where rupture starts.",
+      "figure": "underground focus → surface point"
     },
     {
       "id": "wd_geyser",
@@ -2531,7 +2866,14 @@
       "difficulty": 2,
       "inDiagnosticPool": false,
       "ipa": "ˈɡaɪzɚ",
-      "breakdown": null
+      "breakdown": null,
+      "context": "Pressure changes in a constricted underground plumbing system can trigger an eruption.",
+      "figure": "heated underground water → sudden eruption",
+      "photo": {
+        "topic": "geyser",
+        "url": "https://www.nps.gov/common/uploads/cropped_image/primary/C90D1E17-F0EE-A8B6-DA00D5CD53B65DF2.jpg?mode=crop&quality=90&width=1600",
+        "link": "https://www.nps.gov/places/old-faithful-geyser.htm"
+      }
     },
     {
       "id": "wd_tepid",
@@ -4033,7 +4375,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 0
+      "legacyDiagnosticIndex": 0,
+      "context": "A researcher maps how a child is related to parents, aunts and cousins",
+      "figure": "parents → child ← extended family"
     },
     {
       "id": "wd_polygamy",
@@ -4061,7 +4405,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 1
+      "legacyDiagnosticIndex": 1,
+      "context": "A marriage system may allow one person to be married to several spouses at once",
+      "figure": "one spouse linked to multiple spouses"
     },
     {
       "id": "wd_taboo",
@@ -4075,7 +4421,9 @@
       "inDiagnosticPool": true,
       "ipa": "tæˈbu",
       "breakdown": null,
-      "legacyDiagnosticIndex": 2
+      "legacyDiagnosticIndex": 2,
+      "context": "A community may treat speaking the names of the dead as socially forbidden",
+      "figure": "community norm → prohibited practice"
     },
     {
       "id": "wd_ethnography",
@@ -4108,7 +4456,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 3
+      "legacyDiagnosticIndex": 3,
+      "context": "A researcher lives in a fishing village, observing and documenting everyday work",
+      "figure": "participant observation → field notes → interpretation"
     },
     {
       "id": "wd_hominid",
@@ -4125,7 +4475,12 @@
         "text": "Latin homin- (human) + -id (member of a family)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 4
+      "legacyDiagnosticIndex": 4,
+      "context": "Humans and orangutans both belong to Hominidae",
+      "figure": "Hominidae → humans · orangutans · gorillas · chimpanzees",
+      "photo": {
+        "topic": "Hominidae"
+      }
     },
     {
       "id": "wd_clan",
@@ -4139,7 +4494,12 @@
       "inDiagnosticPool": true,
       "ipa": "klæn",
       "breakdown": null,
-      "legacyDiagnosticIndex": 5
+      "legacyDiagnosticIndex": 5,
+      "context": "Clan members may trace a shared ancestor without knowing every intervening generation",
+      "figure": "shared ancestor → many households",
+      "photo": {
+        "topic": "Clan"
+      }
     },
     {
       "id": "wd_fieldwork",
@@ -4156,7 +4516,9 @@
         "text": "field (site of investigation) + work",
         "parts": []
       },
-      "legacyDiagnosticIndex": 6
+      "legacyDiagnosticIndex": 6,
+      "context": "An anthropologist records interviews in the community being studied",
+      "figure": "research question → site visits → interviews"
     },
     {
       "id": "wd_patrilineal",
@@ -4194,7 +4556,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 7
+      "legacyDiagnosticIndex": 7,
+      "context": "Children belong to their father’s descent group in a patrilineal system",
+      "figure": "father’s lineage → father → child"
     },
     {
       "id": "wd_matriarchy",
@@ -4222,7 +4586,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 8
+      "legacyDiagnosticIndex": 8,
+      "context": "An anthropologist distinguishes women’s political authority from descent through the mother’s line",
+      "figure": "political authority ≠ descent"
     },
     {
       "id": "wd_totem",
@@ -4239,7 +4605,12 @@
         "text": "From an Ojibwe word for a clan relationship or emblem; borrowed as a whole",
         "parts": []
       },
-      "legacyDiagnosticIndex": 9
+      "legacyDiagnosticIndex": 9,
+      "context": "An animal may represent a community’s shared identity",
+      "figure": "animal or natural object → group emblem",
+      "photo": {
+        "topic": "Totem pole"
+      }
     },
     {
       "id": "wd_initiation",
@@ -4256,7 +4627,9 @@
         "text": "initiate (admit or begin) + -ion (process)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 10
+      "legacyDiagnosticIndex": 10,
+      "context": "A ceremony may mark a person’s admission to a religious or social group",
+      "figure": "outsider → rite → member"
     },
     {
       "id": "wd_assimilation",
@@ -4289,7 +4662,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 11
+      "legacyDiagnosticIndex": 11,
+      "context": "A migrant group may gradually adopt the majority language and customary practices",
+      "figure": "minority practices → majority practices"
     },
     {
       "id": "wd_excavation",
@@ -4322,7 +4697,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 12
+      "legacyDiagnosticIndex": 12,
+      "context": "Archaeologists uncover a buried wall while recording each find’s coordinates",
+      "figure": "surface soil → excavation → recorded wall",
+      "photo": {
+        "topic": "Archaeological excavation"
+      }
     },
     {
       "id": "wd_stratigraphy",
@@ -4360,7 +4740,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 13
+      "legacyDiagnosticIndex": 13,
+      "context": "In an undisturbed deposit, layers lower down are generally older",
+      "figure": "top: younger layer → bottom: older layer"
     },
     {
       "id": "wd_midden",
@@ -4374,7 +4756,12 @@
       "inDiagnosticPool": true,
       "ipa": "ˈmɪdən",
       "breakdown": null,
-      "legacyDiagnosticIndex": 14
+      "legacyDiagnosticIndex": 14,
+      "context": "A shell midden can reveal what people ate and discarded at a settlement",
+      "figure": "discarded shells → accumulated mound",
+      "photo": {
+        "topic": "Midden"
+      }
     },
     {
       "id": "wd_potsherd",
@@ -4391,7 +4778,12 @@
         "text": "pot + sherd (broken piece)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 15
+      "legacyDiagnosticIndex": 15,
+      "context": "A fragment of a pot rim helps an archaeologist infer the vessel’s shape",
+      "figure": "rim fragment → reconstructed rim",
+      "photo": {
+        "topic": "Sherd"
+      }
     },
     {
       "id": "wd_provenance",
@@ -4424,7 +4816,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 16
+      "legacyDiagnosticIndex": 16,
+      "context": "Museum staff use ownership records to establish an object’s provenance",
+      "figure": "findspot → ownership history → museum"
     },
     {
       "id": "wd_lithic",
@@ -4452,7 +4846,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 17
+      "legacyDiagnosticIndex": 17,
+      "context": "Sharp flakes struck from a stone core are lithic artefacts",
+      "figure": "stone core → struck flake"
     },
     {
       "id": "wd_megalith",
@@ -4480,7 +4876,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 18
+      "legacyDiagnosticIndex": 18,
+      "context": "The standing stones at Stonehenge are megaliths",
+      "figure": "large stones → prehistoric monument",
+      "photo": {
+        "topic": "Stonehenge"
+      }
     },
     {
       "id": "wd_hoard",
@@ -4494,7 +4895,12 @@
       "inDiagnosticPool": true,
       "ipa": "hɔrd",
       "breakdown": null,
-      "legacyDiagnosticIndex": 19
+      "legacyDiagnosticIndex": 19,
+      "context": "A buried group of coins may have been hidden for safekeeping",
+      "figure": "coins → deliberate burial → discovery",
+      "photo": {
+        "topic": "Staffordshire Hoard"
+      }
     },
     {
       "id": "wd_tumulus",
@@ -4511,7 +4917,12 @@
         "text": "Latin tumulus (mound), related to tumēre (swell)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 20
+      "legacyDiagnosticIndex": 20,
+      "context": "Soil piled over an ancient burial chamber forms a tumulus",
+      "figure": "burial chamber → mound above it",
+      "photo": {
+        "topic": "Tumulus"
+      }
     },
     {
       "id": "wd_paleolithic",
@@ -4547,7 +4958,9 @@
       "legacyHeadwords": [
         "palaeolithic"
       ],
-      "legacyDiagnosticIndex": 21
+      "legacyDiagnosticIndex": 21,
+      "context": "Stone flakes from a Palaeolithic site can reveal early toolmaking",
+      "figure": "stone core → early tool"
     },
     {
       "id": "wd_cairn",
@@ -4561,7 +4974,12 @@
       "inDiagnosticPool": true,
       "ipa": "kɛrn",
       "breakdown": null,
-      "legacyDiagnosticIndex": 22
+      "legacyDiagnosticIndex": 22,
+      "context": "Walkers may use an established cairn to recognise a route in poor visibility",
+      "figure": "stacked stones → route marker",
+      "photo": {
+        "topic": "Cairn"
+      }
     },
     {
       "id": "wd_papyrus",
@@ -4575,7 +4993,14 @@
       "inDiagnosticPool": true,
       "ipa": "pəˈpaɪrəs",
       "breakdown": null,
-      "legacyDiagnosticIndex": 23
+      "legacyDiagnosticIndex": 23,
+      "context": "Ancient scribes wrote on sheets formed from strips of papyrus pith",
+      "figure": "papyrus plant → pressed strips → sheet",
+      "photo": {
+        "topic": "Papyrus",
+        "url": "https://images.metmuseum.org/CRDImages/eg/original/LC-66_99_142_EGDP028235.jpg",
+        "link": "https://www.metmuseum.org/art/collection/search/557657"
+      }
     },
     {
       "id": "wd_solvent",
@@ -4603,7 +5028,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 24
+      "legacyDiagnosticIndex": 24,
+      "context": "Water acts as the solvent when salt dissolves in it",
+      "figure": "water + salt → salt solution",
+      "photo": {
+        "topic": "Water"
+      }
     },
     {
       "id": "wd_solute",
@@ -4631,7 +5061,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 25
+      "legacyDiagnosticIndex": 25,
+      "context": "In salt water, salt is the solute and water is the solvent",
+      "figure": "salt → dissolved ions in water",
+      "photo": {
+        "topic": "Sodium chloride"
+      }
     },
     {
       "id": "wd_precipitate",
@@ -4648,7 +5083,12 @@
         "text": "Latin prae- (before) + caput (head) → praecipitāre (send headlong)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 26
+      "legacyDiagnosticIndex": 26,
+      "context": "Mixing silver nitrate and sodium chloride solutions can produce solid silver chloride",
+      "figure": "dissolved ions → AgCl solid",
+      "photo": {
+        "topic": "Silver chloride"
+      }
     },
     {
       "id": "wd_oxidation",
@@ -4665,7 +5105,9 @@
         "text": "oxidise (undergo oxidation) + -ation (process); oxide contains oxy- (oxygen)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 27
+      "legacyDiagnosticIndex": 27,
+      "context": "During rusting, iron atoms lose electrons as they form iron ions",
+      "figure": "Fe → Fe²⁺ + 2e⁻"
     },
     {
       "id": "wd_isotope",
@@ -4682,7 +5124,9 @@
         "text": "iso- (same) + Greek topos (place), same position in the periodic table",
         "parts": []
       },
-      "legacyDiagnosticIndex": 28
+      "legacyDiagnosticIndex": 28,
+      "context": "Carbon-12 and carbon-14 both have six protons, but have different neutron counts",
+      "figure": "¹²C: 6p + 6n → ¹⁴C: 6p + 8n"
     },
     {
       "id": "wd_covalent",
@@ -4715,7 +5159,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 29
+      "legacyDiagnosticIndex": 29,
+      "context": "The two hydrogen atoms in H₂ share a pair of electrons",
+      "figure": "H · + · H → H:H"
     },
     {
       "id": "wd_titration",
@@ -4732,7 +5178,9 @@
         "text": "titrate (measure using a standard solution) + -ion (process)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 30
+      "legacyDiagnosticIndex": 30,
+      "context": "A burette delivers a standard solution into a flask until the chosen endpoint is reached",
+      "figure": "burette → measured titrant → flask"
     },
     {
       "id": "wd_reagent",
@@ -4765,7 +5213,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 31
+      "legacyDiagnosticIndex": 31,
+      "context": "Iodine solution is a reagent used to test for starch",
+      "figure": "sample + iodine reagent → colour change",
+      "photo": {
+        "topic": "Lugol's iodine"
+      }
     },
     {
       "id": "wd_distillation",
@@ -4782,7 +5235,9 @@
         "text": "distil (separate by evaporation and condensation) + -ation (process)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 32
+      "legacyDiagnosticIndex": 32,
+      "context": "A still can separate a more volatile component by collecting condensed vapour",
+      "figure": "liquid mixture → vapour → condenser → distillate"
     },
     {
       "id": "wd_polymer",
@@ -4810,7 +5265,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 33
+      "legacyDiagnosticIndex": 33,
+      "context": "Polyethylene contains many repeat units derived from ethene",
+      "figure": "ethene → –CH₂–CH₂– repeated",
+      "photo": {
+        "topic": "Polyethylene"
+      }
     },
     {
       "id": "wd_inert",
@@ -4827,7 +5287,9 @@
         "text": "Latin in- (without) + ars, art- (skill)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 34
+      "legacyDiagnosticIndex": 34,
+      "context": "Argon helps protect hot metals from reacting with surrounding air during welding",
+      "figure": "molten metal surrounded by argon"
     },
     {
       "id": "wd_volatile",
@@ -4844,7 +5306,9 @@
         "text": "Latin volāre (fly) + historical -tilis (capable of), easily passing into vapour",
         "parts": []
       },
-      "legacyDiagnosticIndex": 35
+      "legacyDiagnosticIndex": 35,
+      "context": "Acetone evaporates readily at room temperature, an example of high volatility",
+      "figure": "liquid acetone → vapour"
     },
     {
       "id": "wd_magma",
@@ -4861,7 +5325,12 @@
         "text": "Greek magma (kneaded mass or thick mixture), borrowed as a whole",
         "parts": []
       },
-      "legacyDiagnosticIndex": 36
+      "legacyDiagnosticIndex": 36,
+      "context": "Magma that reaches Earth’s surface is called lava",
+      "figure": "magma underground → eruption → lava",
+      "photo": {
+        "topic": "Magma"
+      }
     },
     {
       "id": "wd_igneous",
@@ -4878,7 +5347,9 @@
         "text": "Latin ignis (fire) + -eous (relating to)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 37
+      "legacyDiagnosticIndex": 37,
+      "context": "Intrusive igneous rocks like granite form as magma cools underground",
+      "figure": "magma → cooling and crystallisation → granite"
     },
     {
       "id": "wd_sedimentary",
@@ -4916,7 +5387,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 38
+      "legacyDiagnosticIndex": 38,
+      "context": "Buried sand can become sandstone through compaction and cementation",
+      "figure": "sand → burial and cementation → sandstone"
     },
     {
       "id": "wd_metamorphic",
@@ -4949,7 +5422,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 39
+      "legacyDiagnosticIndex": 39,
+      "context": "Limestone can recrystallise into marble under metamorphic conditions",
+      "figure": "limestone → heat and pressure → marble"
     },
     {
       "id": "wd_fault",
@@ -4963,7 +5438,12 @@
       "inDiagnosticPool": true,
       "ipa": "fɔlt",
       "breakdown": null,
-      "legacyDiagnosticIndex": 40
+      "legacyDiagnosticIndex": 40,
+      "context": "Fault movement can offset layers that originally lined up",
+      "figure": "unbroken beds → slip → offset beds",
+      "photo": {
+        "topic": "Fault (geology)"
+      }
     },
     {
       "id": "wd_tectonic",
@@ -4980,7 +5460,9 @@
         "text": "Greek tektōn (builder) + -ic (relating to)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 41
+      "legacyDiagnosticIndex": 41,
+      "context": "Plate convergence can create mountain belts and earthquakes",
+      "figure": "plate → ← plate"
     },
     {
       "id": "wd_strata",
@@ -5008,7 +5490,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 42
+      "legacyDiagnosticIndex": 42,
+      "context": "Sedimentary strata can differ in grain size or fossil content",
+      "figure": "sandstone layer → shale layer → limestone layer",
+      "photo": {
+        "topic": "Stratum"
+      }
     },
     {
       "id": "wd_obsidian",
@@ -5025,7 +5512,12 @@
         "text": "Latin obsidianus, named after the Roman Obsidius in a traditional account",
         "parts": []
       },
-      "legacyDiagnosticIndex": 43
+      "legacyDiagnosticIndex": 43,
+      "context": "Rapid cooling can prevent most crystals from growing in obsidian",
+      "figure": "silica-rich lava → rapid cooling → glass",
+      "photo": {
+        "topic": "Obsidian"
+      }
     },
     {
       "id": "wd_basalt",
@@ -5039,7 +5531,12 @@
       "inDiagnosticPool": true,
       "ipa": "bəˈsɔlt",
       "breakdown": null,
-      "legacyDiagnosticIndex": 44
+      "legacyDiagnosticIndex": 44,
+      "context": "Many ocean-floor lavas solidify into basalt",
+      "figure": "seafloor eruption → dark fine-grained rock",
+      "photo": {
+        "topic": "Basalt"
+      }
     },
     {
       "id": "wd_mantle",
@@ -5053,7 +5550,12 @@
       "inDiagnosticPool": true,
       "ipa": "ˈmæntəl",
       "breakdown": null,
-      "legacyDiagnosticIndex": 45
+      "legacyDiagnosticIndex": 45,
+      "context": "Most of the mantle is solid rock that can flow over geological timescales",
+      "figure": "crust → mantle → core",
+      "photo": {
+        "topic": "Earth's mantle"
+      }
     },
     {
       "id": "wd_aquifer",
@@ -5086,7 +5588,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 46
+      "legacyDiagnosticIndex": 46,
+      "context": "A well can draw groundwater from the connected pores of a permeable rock layer",
+      "figure": "rain → permeable rock → well",
+      "photo": {
+        "topic": "Aquifer"
+      }
     },
     {
       "id": "wd_fossilize",
@@ -5106,7 +5613,9 @@
       "legacyHeadwords": [
         "fossilise"
       ],
-      "legacyDiagnosticIndex": 47
+      "legacyDiagnosticIndex": 47,
+      "context": "Minerals can fill spaces in buried bone during fossilisation",
+      "figure": "buried bone → mineral deposition → fossil"
     },
     {
       "id": "wd_nebula",
@@ -5123,7 +5632,14 @@
         "text": "Latin nebula (mist or cloud), borrowed as a whole",
         "parts": []
       },
-      "legacyDiagnosticIndex": 48
+      "legacyDiagnosticIndex": 48,
+      "context": "The Orion Nebula is a nearby cloud where stars are forming",
+      "figure": "gas and dust → star-forming region",
+      "photo": {
+        "topic": "Orion Nebula",
+        "url": "https://cdn.esahubble.org/archives/images/publicationjpg/heic0601a.jpg",
+        "link": "https://esahubble.org/images/heic0601a/"
+      }
     },
     {
       "id": "wd_supernova",
@@ -5156,7 +5672,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 49
+      "legacyDiagnosticIndex": 49,
+      "context": "A white dwarf can also produce a supernova in a binary system",
+      "figure": "stellar system → explosion → expanding debris",
+      "photo": {
+        "topic": "Supernova remnant"
+      }
     },
     {
       "id": "wd_exoplanet",
@@ -5184,7 +5705,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 50
+      "legacyDiagnosticIndex": 50,
+      "context": "A tiny recurring dip in a star’s brightness may reveal a transiting exoplanet",
+      "figure": "star → planet passes in front → dip",
+      "photo": {
+        "topic": "Exoplanet"
+      }
     },
     {
       "id": "wd_perihelion",
@@ -5217,7 +5743,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 51
+      "legacyDiagnosticIndex": 51,
+      "context": "Earth travels fastest near perihelion, the point in its orbit closest to the Sun",
+      "figure": "elliptical orbit → closest approach to Sun"
     },
     {
       "id": "wd_redshift",
@@ -5234,7 +5762,9 @@
         "text": "red (longer visible wavelengths) + shift (change)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 52
+      "legacyDiagnosticIndex": 52,
+      "context": "Light from distant galaxies is often redshifted because the universe has expanded during its journey",
+      "figure": "shorter emitted wavelength → longer observed wavelength"
     },
     {
       "id": "wd_asteroid",
@@ -5262,7 +5792,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 53
+      "legacyDiagnosticIndex": 53,
+      "context": "Many asteroids orbit in the main belt between Mars and Jupiter",
+      "figure": "Mars → asteroid belt → Jupiter",
+      "photo": {
+        "topic": "101955 Bennu"
+      }
     },
     {
       "id": "wd_quasar",
@@ -5279,7 +5814,12 @@
         "text": "blend of quasi-stellar (star-like) and radio source",
         "parts": []
       },
-      "legacyDiagnosticIndex": 54
+      "legacyDiagnosticIndex": 54,
+      "context": "Gas accreting onto a supermassive black hole can power a quasar",
+      "figure": "infalling gas → hot accretion disc → intense light",
+      "photo": {
+        "topic": "Quasar"
+      }
     },
     {
       "id": "wd_eclipse",
@@ -5296,7 +5836,61 @@
         "text": "Greek ek- (out) + leipein (leave), through ekleipsis (failure or disappearance)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 55
+      "legacyDiagnosticIndex": 55,
+      "context": "In a solar eclipse, the Moon casts its shadow on part of Earth",
+      "figure": "Sun → Moon → Earth",
+      "plot": {
+        "caption": "Sun, Moon and Earth aligned during a solar eclipse; the Moon casts a shadow toward Earth",
+        "shapes": [
+          {
+            "t": "circle",
+            "cls": "sun",
+            "cx": 97,
+            "cy": 81,
+            "r": 48
+          },
+          {
+            "t": "path",
+            "cls": "guide",
+            "d": "M143 50L377 87M143 112L377 75"
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 239,
+            "cy": 81,
+            "r": 13
+          },
+          {
+            "t": "circle",
+            "cls": "water",
+            "cx": 374,
+            "cy": 81,
+            "r": 31
+          },
+          {
+            "t": "text",
+            "x": 83,
+            "y": 149,
+            "text": "Sun"
+          },
+          {
+            "t": "text",
+            "x": 218,
+            "y": 111,
+            "text": "Moon"
+          },
+          {
+            "t": "text",
+            "x": 353,
+            "y": 128,
+            "text": "Earth"
+          }
+        ]
+      },
+      "photo": {
+        "topic": "Solar eclipse"
+      }
     },
     {
       "id": "wd_pulsar",
@@ -5313,7 +5907,12 @@
         "text": "blend of pulsating + star, modelled on quasar",
         "parts": []
       },
-      "legacyDiagnosticIndex": 56
+      "legacyDiagnosticIndex": 56,
+      "context": "A rotating neutron star can sweep a radiation beam across Earth once per turn",
+      "figure": "rotating neutron star → sweeping beam → pulses",
+      "photo": {
+        "topic": "Pulsar"
+      }
     },
     {
       "id": "wd_constellation",
@@ -5346,7 +5945,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 57
+      "legacyDiagnosticIndex": 57,
+      "context": "Modern astronomical constellations divide the sky into 88 defined regions",
+      "figure": "star pattern within a bounded sky region",
+      "photo": {
+        "topic": "Orion (constellation)"
+      }
     },
     {
       "id": "wd_zenith",
@@ -5360,7 +5964,9 @@
       "inDiagnosticPool": true,
       "ipa": "ˈzinəθ",
       "breakdown": null,
-      "legacyDiagnosticIndex": 58
+      "legacyDiagnosticIndex": 58,
+      "context": "An object at the zenith is at an altitude of ninety degrees",
+      "figure": "horizon: 0° → directly above: 90°"
     },
     {
       "id": "wd_meteorite",
@@ -5377,7 +5983,14 @@
         "text": "meteor + -ite (rock or material)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 59
+      "legacyDiagnosticIndex": 59,
+      "context": "A meteoroid makes a meteor in the atmosphere and may leave a meteorite on the ground",
+      "figure": "meteoroid → meteor → meteorite",
+      "photo": {
+        "topic": "Meteorite",
+        "url": "https://astro4edu.org/media/multimedia/iron-meteorite.png",
+        "link": "https://astro4edu.org/ar/resources/media/9j76AZ10iH86/"
+      }
     },
     {
       "id": "wd_momentum",
@@ -5394,7 +6007,9 @@
         "text": "Latin momentum (movement or impulse), from movēre (move)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 60
+      "legacyDiagnosticIndex": 60,
+      "context": "Doubling a cart’s velocity at fixed mass doubles its momentum",
+      "figure": "mass × velocity → momentum"
     },
     {
       "id": "wd_entropy",
@@ -5427,7 +6042,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 61
+      "legacyDiagnosticIndex": 61,
+      "context": "An ideal gas expanding freely into a vacuum gains entropy even though it receives no heat",
+      "figure": "gas confined to half a container → gas throughout container"
     },
     {
       "id": "wd_friction",
@@ -5455,7 +6072,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 62
+      "legacyDiagnosticIndex": 62,
+      "context": "Static friction can prevent a stationary box from slipping down a slope",
+      "figure": "gravity down slope ↔ static friction up slope"
     },
     {
       "id": "wd_inertia",
@@ -5488,7 +6107,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 63
+      "legacyDiagnosticIndex": 63,
+      "context": "A passenger tends to keep moving forwards when a bus brakes",
+      "figure": "moving bus → brakes → passenger continues forwards"
     },
     {
       "id": "wd_refraction",
@@ -5521,7 +6142,46 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 64
+      "legacyDiagnosticIndex": 64,
+      "context": "A ray bends toward the normal when it enters water obliquely from air",
+      "figure": "air ray → water surface → refracted ray",
+      "plot": {
+        "caption": "A ray crossing the air–water interface bends towards the normal",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "water",
+            "d": "M5 80H455V160H5Z"
+          },
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M5 80H455"
+          },
+          {
+            "t": "path",
+            "cls": "guide",
+            "d": "M230 14V151"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M112 25L230 80L290 149 M211 62L230 80L207 79 M276 144L290 149L285 134"
+          },
+          {
+            "t": "text",
+            "x": 307,
+            "y": 57,
+            "text": "air"
+          },
+          {
+            "t": "text",
+            "x": 307,
+            "y": 118,
+            "text": "water"
+          }
+        ]
+      }
     },
     {
       "id": "wd_wavelength",
@@ -5538,7 +6198,35 @@
         "text": "wave + length",
         "parts": []
       },
-      "legacyDiagnosticIndex": 65
+      "legacyDiagnosticIndex": 65,
+      "context": "Successive peaks of a periodic water wave are one wavelength apart",
+      "figure": "crest → one wavelength → crest",
+      "plot": {
+        "caption": "A wave with one wavelength marked between neighbouring crests",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M40 94H420"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M40 94Q76 20 112 94T184 94T256 94T328 94T400 94"
+          },
+          {
+            "t": "path",
+            "cls": "guide",
+            "d": "M76 49V36H220V49"
+          },
+          {
+            "t": "text",
+            "x": 105,
+            "y": 29,
+            "text": "wavelength λ"
+          }
+        ]
+      }
     },
     {
       "id": "wd_conductor",
@@ -5571,7 +6259,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 66
+      "legacyDiagnosticIndex": 66,
+      "context": "Copper wires are used because charge moves readily through them",
+      "figure": "battery → copper wire → lamp",
+      "photo": {
+        "topic": "Copper conductor"
+      }
     },
     {
       "id": "wd_velocity",
@@ -5599,7 +6292,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 67
+      "legacyDiagnosticIndex": 67,
+      "context": "A cyclist moving east at 5 m/s and one moving west at 5 m/s have opposite velocities",
+      "figure": "5 m/s west ← origin → 5 m/s east"
     },
     {
       "id": "wd_kinetic",
@@ -5632,7 +6327,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 68
+      "legacyDiagnosticIndex": 68,
+      "context": "A moving ball has kinetic energy proportional to the square of its speed",
+      "figure": "speed doubles → kinetic energy quadruples"
     },
     {
       "id": "wd_thermodynamics",
@@ -5670,7 +6367,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 69
+      "legacyDiagnosticIndex": 69,
+      "context": "A heat engine absorbs heat, performs work and rejects some heat",
+      "figure": "hot reservoir → engine → work + rejected heat"
     },
     {
       "id": "wd_resonance",
@@ -5703,7 +6402,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 70
+      "legacyDiagnosticIndex": 70,
+      "context": "Repeated pushes at the right interval can produce a large swing amplitude",
+      "figure": "periodic pushes → swing near natural frequency → large motion"
     },
     {
       "id": "wd_amplitude",
@@ -5731,7 +6432,48 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 71
+      "legacyDiagnosticIndex": 71,
+      "context": "For a sinusoidal wave, amplitude is half the peak-to-trough height",
+      "figure": "equilibrium → crest = amplitude",
+      "plot": {
+        "caption": "Vertical displacement from the equilibrium line to the first crest",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M42 94H418"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M40 94Q76 20 112 94T184 94T256 94T328 94T400 94"
+          },
+          {
+            "t": "path",
+            "cls": "guide",
+            "d": "M76 57V94"
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 76,
+            "cy": 57,
+            "r": 3
+          },
+          {
+            "t": "text",
+            "x": 86,
+            "y": 71,
+            "text": "amplitude A"
+          },
+          {
+            "t": "text",
+            "x": 323,
+            "y": 87,
+            "text": "equilibrium"
+          }
+        ]
+      }
     },
     {
       "id": "wd_enzyme",
@@ -5748,7 +6490,12 @@
         "text": "Greek en- (in) + zymē (leaven)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 72
+      "legacyDiagnosticIndex": 72,
+      "context": "Amylase speeds up the breakdown of starch; some RNA molecules also act as enzymes",
+      "figure": "enzyme + substrate → products + enzyme",
+      "photo": {
+        "topic": "Alpha-amylase"
+      }
     },
     {
       "id": "wd_chromosome",
@@ -5786,7 +6533,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 73
+      "legacyDiagnosticIndex": 73,
+      "context": "A cell copies its chromosomal DNA before mitosis",
+      "figure": "DNA + proteins → chromosome",
+      "photo": {
+        "topic": "Chromosome"
+      }
     },
     {
       "id": "wd_photosynthesis",
@@ -5824,7 +6576,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 74
+      "legacyDiagnosticIndex": 74,
+      "context": "A leaf uses light energy to build sugars from carbon dioxide and water",
+      "figure": "light + CO₂ + H₂O → sugars + O₂"
     },
     {
       "id": "wd_mitosis",
@@ -5841,7 +6595,9 @@
         "text": "Greek mitos (thread) + -osis (process), for threadlike chromosomes",
         "parts": []
       },
-      "legacyDiagnosticIndex": 75
+      "legacyDiagnosticIndex": 75,
+      "context": "Duplicated chromosomes separate into two daughter nuclei; cytokinesis partitions the cytoplasm",
+      "figure": "chromosome alignment → separation → two nuclei"
     },
     {
       "id": "wd_osmosis",
@@ -5858,7 +6614,115 @@
         "text": "Greek ōsmos (push) + -osis (process)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 76
+      "legacyDiagnosticIndex": 76,
+      "context": "Water crosses a membrane towards the side with lower water potential",
+      "figure": "higher water potential → selective membrane → lower water potential",
+      "plot": {
+        "caption": "Selective membrane between dilute and concentrated solutions, with net water movement to the right",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "water",
+            "d": "M78 62H380V126H78Z"
+          },
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M78 35V126H380V35"
+          },
+          {
+            "t": "path",
+            "cls": "guide",
+            "d": "M229 44V126"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M177 76H279M269 68L279 76L269 84"
+          },
+          {
+            "t": "text",
+            "x": 189,
+            "y": 65,
+            "text": "net water"
+          },
+          {
+            "t": "text",
+            "x": 113,
+            "y": 149,
+            "text": "dilute"
+          },
+          {
+            "t": "text",
+            "x": 294,
+            "y": 149,
+            "text": "concentrated"
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 105,
+            "cy": 82,
+            "r": 3
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 145,
+            "cy": 104,
+            "r": 3
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 299,
+            "cy": 72,
+            "r": 3
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 329,
+            "cy": 80,
+            "r": 3
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 362,
+            "cy": 64,
+            "r": 3
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 282,
+            "cy": 104,
+            "r": 3
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 308,
+            "cy": 115,
+            "r": 3
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 347,
+            "cy": 102,
+            "r": 3
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 365,
+            "cy": 114,
+            "r": 3
+          }
+        ]
+      }
     },
     {
       "id": "wd_organelle",
@@ -5875,7 +6739,12 @@
         "text": "organ + diminutive -elle (small)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 77
+      "legacyDiagnosticIndex": 77,
+      "context": "Mitochondria are organelles involved in ATP production in eukaryotic cells",
+      "figure": "eukaryotic cell → mitochondrion",
+      "photo": {
+        "topic": "Mitochondrion"
+      }
     },
     {
       "id": "wd_pathogen",
@@ -5908,7 +6777,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 78
+      "legacyDiagnosticIndex": 78,
+      "context": "A virus or bacterium can be a pathogen if it causes disease in a host",
+      "figure": "pathogen → host → disease",
+      "photo": {
+        "topic": "Pathogen"
+      }
     },
     {
       "id": "wd_symbiosis",
@@ -5941,7 +6815,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 79
+      "legacyDiagnosticIndex": 79,
+      "context": "A lichen is a close association between a fungus and photosynthetic partners",
+      "figure": "fungus + photosynthetic partner → lichen"
     },
     {
       "id": "wd_metabolism",
@@ -5974,7 +6850,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 80
+      "legacyDiagnosticIndex": 80,
+      "context": "Cells break down molecules to obtain energy and build new molecules from smaller ones",
+      "figure": "breakdown reactions ↔ building reactions"
     },
     {
       "id": "wd_nucleus",
@@ -5991,7 +6869,12 @@
         "text": "Latin nuc- (nut) + -leus (diminutive), originally kernel",
         "parts": []
       },
-      "legacyDiagnosticIndex": 81
+      "legacyDiagnosticIndex": 81,
+      "context": "Most of the DNA in a eukaryotic cell is inside the membrane-bound nucleus",
+      "figure": "cell → nuclear envelope → chromosomes",
+      "photo": {
+        "topic": "Cell nucleus"
+      }
     },
     {
       "id": "wd_larva",
@@ -6008,7 +6891,12 @@
         "text": "Latin larva (mask or ghost), applied to an immature animal that looks unlike its adult form",
         "parts": []
       },
-      "legacyDiagnosticIndex": 82
+      "legacyDiagnosticIndex": 82,
+      "context": "A caterpillar is a butterfly’s larval stage",
+      "figure": "egg → caterpillar → pupa → butterfly",
+      "photo": {
+        "topic": "Caterpillar"
+      }
     },
     {
       "id": "wd_vertebrate",
@@ -6025,7 +6913,12 @@
         "text": "vertebra (spinal segment) + -ate (provided with)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 83
+      "legacyDiagnosticIndex": 83,
+      "context": "Frogs and humans are both vertebrates and have a vertebral column",
+      "figure": "fish · frog · human → vertebral column",
+      "photo": {
+        "topic": "Vertebrate"
+      }
     },
     {
       "id": "wd_ecosystem",
@@ -6042,7 +6935,12 @@
         "text": "eco- (environment) + system (interacting whole)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 84
+      "legacyDiagnosticIndex": 84,
+      "context": "A pond ecosystem connects organisms with sunlight, water and dissolved nutrients",
+      "figure": "water and nutrients ↔ interacting organisms",
+      "photo": {
+        "topic": "Pond"
+      }
     },
     {
       "id": "wd_invasive",
@@ -6075,7 +6973,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 85
+      "legacyDiagnosticIndex": 85,
+      "context": "An invasive species is introduced outside its native range and causes or is likely to cause harm",
+      "figure": "introduction → establishment → harmful spread"
     },
     {
       "id": "wd_wetland",
@@ -6092,7 +6992,14 @@
         "text": "wet + land",
         "parts": []
       },
-      "legacyDiagnosticIndex": 86
+      "legacyDiagnosticIndex": 86,
+      "context": "A marsh’s waterlogged soil supports plants adapted to saturated conditions",
+      "figure": "shallow water → saturated soil → marsh plants",
+      "photo": {
+        "topic": "Marsh",
+        "url": "https://www.fws.gov/sites/default/files/2022-04/Colusa%20Refuge%20permanent%20wetland%20at%20Sacramento%20National%20Wildlife%20Refuge%20Complex.jpg",
+        "link": "https://www.fws.gov/media/colusa-refuge-permanent-wetland-sacramento-national-wildlife-refuge-complex"
+      }
     },
     {
       "id": "wd_pollutant",
@@ -6109,7 +7016,12 @@
         "text": "pollute + -ant (thing that does)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 87
+      "legacyDiagnosticIndex": 87,
+      "context": "Excess nutrient runoff can pollute a lake by encouraging algal blooms",
+      "figure": "runoff → excess nutrients → algal bloom",
+      "photo": {
+        "topic": "Water pollution"
+      }
     },
     {
       "id": "wd_extinction",
@@ -6126,7 +7038,9 @@
         "text": "extinct (no longer existing) + -ion (process or state)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 88
+      "legacyDiagnosticIndex": 88,
+      "context": "Global extinction occurs when the last member of a species dies",
+      "figure": "population decline → zero living individuals"
     },
     {
       "id": "wd_endangered",
@@ -6143,7 +7057,9 @@
         "text": "en- (put into) + danger + -ed (in that state)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 89
+      "legacyDiagnosticIndex": 89,
+      "context": "A species can be formally classified as Endangered when it meets criteria for a very high extinction risk in the wild",
+      "figure": "population evidence → risk criteria → status"
     },
     {
       "id": "wd_pollination",
@@ -6160,7 +7076,9 @@
         "text": "pollinate (transfer pollen) + -ion (process)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 90
+      "legacyDiagnosticIndex": 90,
+      "context": "Bees can carry pollen from an anther to a receptive stigma",
+      "figure": "anther → bee → stigma"
     },
     {
       "id": "wd_scavenger",
@@ -6177,7 +7095,12 @@
         "text": "scavenge (search for usable remains) + -er (agent)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 91
+      "legacyDiagnosticIndex": 91,
+      "context": "Vultures obtain food by consuming dead animals",
+      "figure": "carcass → vulture",
+      "photo": {
+        "topic": "Vulture"
+      }
     },
     {
       "id": "wd_decompose",
@@ -6215,7 +7138,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 92
+      "legacyDiagnosticIndex": 92,
+      "context": "Fungi and bacteria convert dead leaves into simpler materials",
+      "figure": "leaf litter → microbial breakdown → nutrients"
     },
     {
       "id": "wd_emission",
@@ -6248,7 +7173,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 93
+      "legacyDiagnosticIndex": 93,
+      "context": "A power station can emit gases and particles into the atmosphere",
+      "figure": "source → gas and particles → atmosphere"
     },
     {
       "id": "wd_landfill",
@@ -6265,7 +7192,12 @@
         "text": "land + fill",
         "parts": []
       },
-      "legacyDiagnosticIndex": 94
+      "legacyDiagnosticIndex": 94,
+      "context": "A lined landfill may collect liquid that drains through waste",
+      "figure": "waste layers → liner → leachate collection",
+      "photo": {
+        "topic": "Landfill"
+      }
     },
     {
       "id": "wd_overgrazing",
@@ -6282,7 +7214,9 @@
         "text": "over- (too much) + graze + -ing (activity)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 95
+      "legacyDiagnosticIndex": 95,
+      "context": "Repeated grazing can remove vegetation faster than it grows back",
+      "figure": "grazing exceeds regrowth → bare soil"
     },
     {
       "id": "wd_artery",
@@ -6296,7 +7230,12 @@
       "inDiagnosticPool": true,
       "ipa": "ˈɑrtɚi",
       "breakdown": null,
-      "legacyDiagnosticIndex": 96
+      "legacyDiagnosticIndex": 96,
+      "context": "The pulmonary artery carries blood away from the heart to the lungs",
+      "figure": "heart → pulmonary artery → lungs",
+      "photo": {
+        "topic": "Artery"
+      }
     },
     {
       "id": "wd_ligament",
@@ -6329,7 +7268,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 97
+      "legacyDiagnosticIndex": 97,
+      "context": "The anterior cruciate ligament connects the femur and tibia at the knee",
+      "figure": "femur → ligament → tibia",
+      "photo": {
+        "topic": "Anterior cruciate ligament"
+      }
     },
     {
       "id": "wd_cartilage",
@@ -6346,7 +7290,12 @@
         "text": "Latin cartilago (gristle), through French",
         "parts": []
       },
-      "legacyDiagnosticIndex": 98
+      "legacyDiagnosticIndex": 98,
+      "context": "Articular cartilage covers the ends of bones and makes joint movements smoother",
+      "figure": "bone → cartilage → joint space → cartilage → bone",
+      "photo": {
+        "topic": "Cartilage"
+      }
     },
     {
       "id": "wd_inflammation",
@@ -6379,7 +7328,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 99
+      "legacyDiagnosticIndex": 99,
+      "context": "Heat, swelling and redness can accompany a local immune response",
+      "figure": "injury → immune response → signs"
     },
     {
       "id": "wd_antibody",
@@ -6396,7 +7347,12 @@
         "text": "anti- (against) + body (substance, in the historical formation)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 100
+      "legacyDiagnosticIndex": 100,
+      "context": "An antibody binds a particular feature of an antigen",
+      "figure": "antibody binding tip ↔ antigen site",
+      "photo": {
+        "topic": "Antibody"
+      }
     },
     {
       "id": "wd_vaccine",
@@ -6424,7 +7380,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 101
+      "legacyDiagnosticIndex": 101,
+      "context": "Vaccination can establish immune memory that helps protect against later infection or disease",
+      "figure": "vaccination → immune memory → later response",
+      "photo": {
+        "topic": "Vaccine"
+      }
     },
     {
       "id": "wd_benign",
@@ -6441,7 +7402,9 @@
         "text": "Latin bene (well) + historical element related to birth or origin",
         "parts": []
       },
-      "legacyDiagnosticIndex": 102
+      "legacyDiagnosticIndex": 102,
+      "context": "A benign tumour does not invade neighbouring tissues or spread to distant sites",
+      "figure": "localised growth within a boundary"
     },
     {
       "id": "wd_malignant",
@@ -6474,7 +7437,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 103
+      "legacyDiagnosticIndex": 103,
+      "context": "A malignant tumour can invade and may spread elsewhere in the body",
+      "figure": "local tumour → invasion → possible metastasis"
     },
     {
       "id": "wd_anesthetic",
@@ -6510,7 +7475,12 @@
       "legacyHeadwords": [
         "anaesthetic"
       ],
-      "legacyDiagnosticIndex": 104
+      "legacyDiagnosticIndex": 104,
+      "context": "A local anaesthetic can temporarily block sensation in a small area",
+      "figure": "local anaesthetic → reduced nerve signalling",
+      "photo": {
+        "topic": "Local anesthetic"
+      }
     },
     {
       "id": "wd_prognosis",
@@ -6543,7 +7513,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 105
+      "legacyDiagnosticIndex": 105,
+      "context": "A prognosis estimates the likely course and outcome of a diagnosed condition",
+      "figure": "diagnosis + evidence → likely course"
     },
     {
       "id": "wd_pulmonary",
@@ -6571,7 +7543,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 106
+      "legacyDiagnosticIndex": 106,
+      "context": "The pulmonary circulation carries blood between heart and lungs",
+      "figure": "heart → lungs → heart"
     },
     {
       "id": "wd_hemorrhage",
@@ -6612,7 +7586,9 @@
       "legacyHeadwords": [
         "haemorrhage"
       ],
-      "legacyDiagnosticIndex": 107
+      "legacyDiagnosticIndex": 107,
+      "context": "An injured vessel can cause blood loss inside or outside the body",
+      "figure": "vessel damage → escape of blood"
     },
     {
       "id": "wd_genome",
@@ -6640,7 +7616,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 108
+      "legacyDiagnosticIndex": 108,
+      "context": "A genome includes coding and noncoding sequences",
+      "figure": "genome → coding DNA + noncoding DNA",
+      "photo": {
+        "topic": "Human genome"
+      }
     },
     {
       "id": "wd_allele",
@@ -6657,7 +7638,12 @@
         "text": "shortening of allelomorph, Greek allēlōn (of one another) + morphē (form)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 109
+      "legacyDiagnosticIndex": 109,
+      "context": "An individual can inherit different alleles at the same gene locus",
+      "figure": "same locus → allele A or allele a",
+      "photo": {
+        "topic": "Allele"
+      }
     },
     {
       "id": "wd_heredity",
@@ -6685,7 +7671,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 110
+      "legacyDiagnosticIndex": 110,
+      "context": "Inherited variants help explain why relatives share some traits",
+      "figure": "parents → transmitted DNA → offspring"
     },
     {
       "id": "wd_dominant",
@@ -6713,7 +7701,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 111
+      "legacyDiagnosticIndex": 111,
+      "context": "In complete dominance, Aa and AA show the same phenotype for the trait",
+      "figure": "AA and Aa → same phenotype"
     },
     {
       "id": "wd_recessive",
@@ -6746,7 +7736,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 112
+      "legacyDiagnosticIndex": 112,
+      "context": "For a simple autosomal trait with complete dominance, the recessive phenotype appears in aa",
+      "figure": "AA, Aa → dominant phenotype · aa → recessive phenotype"
     },
     {
       "id": "wd_adaptation",
@@ -6779,7 +7771,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 113
+      "legacyDiagnosticIndex": 113,
+      "context": "Camouflage can increase survival and reproductive success in a particular environment",
+      "figure": "environment → differential survival → inherited trait spreads"
     },
     {
       "id": "wd_speciation",
@@ -6807,7 +7801,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 114
+      "legacyDiagnosticIndex": 114,
+      "context": "Over time, isolated populations can diverge until reproductive barriers arise",
+      "figure": "one population → isolation → two species"
     },
     {
       "id": "wd_genotype",
@@ -6840,7 +7836,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 115
+      "legacyDiagnosticIndex": 115,
+      "context": "Aa describes the genotype at a locus with alleles A and a",
+      "figure": "allele A + allele a → Aa"
     },
     {
       "id": "wd_phenotype",
@@ -6873,7 +7871,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 116
+      "legacyDiagnosticIndex": 116,
+      "context": "Phenotype can reflect both genotype and environment, as with height",
+      "figure": "genotype + environment → phenotype"
     },
     {
       "id": "wd_vestigial",
@@ -6906,7 +7906,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 117
+      "legacyDiagnosticIndex": 117,
+      "context": "A reduced structure can persist after losing much of its ancestral role",
+      "figure": "ancestral structure → reduced descendant structure"
     },
     {
       "id": "wd_lineage",
@@ -6939,7 +7941,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 118
+      "legacyDiagnosticIndex": 118,
+      "context": "An evolutionary lineage can be traced along one branch of a family tree",
+      "figure": "ancestor → descendants across generations"
     },
     {
       "id": "wd_hybrid",
@@ -6956,7 +7960,12 @@
         "text": "Latin hybrida (offspring of mixed parentage), borrowed as a whole",
         "parts": []
       },
-      "legacyDiagnosticIndex": 119
+      "legacyDiagnosticIndex": 119,
+      "context": "A mule is a hybrid offspring of a horse and a donkey",
+      "figure": "horse × donkey → mule",
+      "photo": {
+        "topic": "Mule"
+      }
     },
     {
       "id": "wd_heuristic",
@@ -6989,7 +7998,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 120
+      "legacyDiagnosticIndex": 120,
+      "context": "A clinician may use a rule of thumb to decide which possibilities to check first",
+      "figure": "complex decision → shortcut → tentative choice"
     },
     {
       "id": "wd_conditioning",
@@ -7006,7 +8017,9 @@
         "text": "condition (train through experience) + -ing (process)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 121
+      "legacyDiagnosticIndex": 121,
+      "context": "A dog can learn to anticipate food after hearing a tone repeatedly paired with feeding",
+      "figure": "tone + food → learned response to tone"
     },
     {
       "id": "wd_empathy",
@@ -7039,7 +8052,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 122
+      "legacyDiagnosticIndex": 122,
+      "context": "A listener can imagine how a friend feels after receiving bad news",
+      "figure": "friend's situation → perspective-taking"
     },
     {
       "id": "wd_subconscious",
@@ -7077,7 +8092,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 123
+      "legacyDiagnosticIndex": 123,
+      "context": "An unnoticed cue can influence a decision before a person becomes aware of the cue",
+      "figure": "unnoticed cue → behaviour"
     },
     {
       "id": "wd_phobia",
@@ -7105,7 +8122,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 124
+      "legacyDiagnosticIndex": 124,
+      "context": "A fear of enclosed spaces can cause someone to avoid lifts even when they are safe",
+      "figure": "enclosed space → intense fear → avoidance"
     },
     {
       "id": "wd_repression",
@@ -7138,7 +8157,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 125
+      "legacyDiagnosticIndex": 125,
+      "context": "In psychodynamic theory, a distressing memory may be kept outside awareness",
+      "figure": "distressing thought → outside awareness"
     },
     {
       "id": "wd_introvert",
@@ -7166,7 +8187,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 126
+      "legacyDiagnosticIndex": 126,
+      "context": "Introversion is commonly measured as the low end of the extraversion trait",
+      "figure": "introversion ← personality scale → extraversion",
+      "photo": {
+        "topic": "Introversion and extraversion"
+      }
     },
     {
       "id": "wd_trauma",
@@ -7180,7 +8206,9 @@
       "inDiagnosticPool": true,
       "ipa": "ˈtrɔmə",
       "breakdown": null,
-      "legacyDiagnosticIndex": 127
+      "legacyDiagnosticIndex": 127,
+      "context": "A serious accident can leave someone distressed long after the immediate danger ends",
+      "figure": "distressing event → possible lasting effects"
     },
     {
       "id": "wd_ego",
@@ -7197,7 +8225,9 @@
         "text": "Latin ego (I), borrowed as a whole",
         "parts": []
       },
-      "legacyDiagnosticIndex": 128
+      "legacyDiagnosticIndex": 128,
+      "context": "Freud's model uses ego for the part of the psyche that negotiates between drives and reality",
+      "figure": "drives ↔ ego ↔ external demands"
     },
     {
       "id": "wd_attachment",
@@ -7214,7 +8244,9 @@
         "text": "attach (connect) + -ment (state or result)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 129
+      "legacyDiagnosticIndex": 129,
+      "context": "A child may seek a familiar caregiver when distressed",
+      "figure": "distress → proximity to caregiver → comfort"
     },
     {
       "id": "wd_impulsive",
@@ -7247,7 +8279,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 130
+      "legacyDiagnosticIndex": 130,
+      "context": "Someone may make an expensive purchase before thinking through its consequences",
+      "figure": "urge → immediate action"
     },
     {
       "id": "wd_resilience",
@@ -7285,7 +8319,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 131
+      "legacyDiagnosticIndex": 131,
+      "context": "A student may recover after a setback with time and social support",
+      "figure": "setback → coping and support → recovery"
     },
     {
       "id": "wd_syntax",
@@ -7313,7 +8349,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 132
+      "legacyDiagnosticIndex": 132,
+      "context": "Changing word order can change who did what in a sentence",
+      "figure": "dog chased cat ↔ cat chased dog"
     },
     {
       "id": "wd_phoneme",
@@ -7341,7 +8379,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 133
+      "legacyDiagnosticIndex": 133,
+      "context": "The sounds /p/ and /b/ distinguish pat from bat in English",
+      "figure": "pat /p/ ↔ bat /b/"
     },
     {
       "id": "wd_morpheme",
@@ -7369,7 +8409,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 134
+      "legacyDiagnosticIndex": 134,
+      "context": "Dogs has two morphemes, dog and plural -s",
+      "figure": "dog + -s → dogs"
     },
     {
       "id": "wd_dialect",
@@ -7397,7 +8439,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 135
+      "legacyDiagnosticIndex": 135,
+      "context": "Two dialects can differ in grammar, vocabulary and pronunciation",
+      "figure": "one language → multiple dialects"
     },
     {
       "id": "wd_lexicon",
@@ -7425,7 +8469,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 136
+      "legacyDiagnosticIndex": 136,
+      "context": "A speaker's mental lexicon links word forms to information such as meanings and grammatical categories",
+      "figure": "word form ↔ meaning and grammar"
     },
     {
       "id": "wd_etymology",
@@ -7453,7 +8499,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 137
+      "legacyDiagnosticIndex": 137,
+      "context": "The history of tsunami leads back to two Japanese words",
+      "figure": "tsu (harbour) + nami (wave) → tsunami"
     },
     {
       "id": "wd_semantics",
@@ -7470,7 +8518,9 @@
         "text": "Greek sēma (sign) → sēmantikos (significant) + -ics (field of study)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 138
+      "legacyDiagnosticIndex": 138,
+      "context": "The word bank can denote a financial institution or the land beside a river",
+      "figure": "bank → financial institution · river edge"
     },
     {
       "id": "wd_pragmatics",
@@ -7498,7 +8548,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 139
+      "legacyDiagnosticIndex": 139,
+      "context": "At a dinner table, “Can you pass the salt?” is usually understood as a request",
+      "figure": "literal question → context → request"
     },
     {
       "id": "wd_inflection",
@@ -7531,7 +8583,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 140
+      "legacyDiagnosticIndex": 140,
+      "context": "The -s in cats marks plural number without creating a new dictionary word",
+      "figure": "cat + plural -s → cats"
     },
     {
       "id": "wd_idiom",
@@ -7548,7 +8602,9 @@
         "text": "Greek idios (one’s own) → idiōma (peculiar expression)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 141
+      "legacyDiagnosticIndex": 141,
+      "context": "“Spill the beans” can mean reveal a secret",
+      "figure": "spill the beans → reveal a secret"
     },
     {
       "id": "wd_syllable",
@@ -7581,7 +8637,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 142
+      "legacyDiagnosticIndex": 142,
+      "context": "The word cat has one syllable and banana has three",
+      "figure": "cat: 1 · ba-na-na: 3"
     },
     {
       "id": "wd_vernacular",
@@ -7598,7 +8656,9 @@
         "text": "Latin verna (home-born person) + historical adjective ending -acular",
         "parts": []
       },
-      "legacyDiagnosticIndex": 143
+      "legacyDiagnosticIndex": 143,
+      "context": "A writer can use local everyday speech in dialogue",
+      "figure": "community speech → natural dialogue"
     },
     {
       "id": "wd_stratification",
@@ -7636,7 +8696,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 144
+      "legacyDiagnosticIndex": 144,
+      "context": "A sociologist can examine how income and status are distributed across groups",
+      "figure": "higher access → unequal layers → lower access"
     },
     {
       "id": "wd_norm",
@@ -7650,7 +8712,9 @@
       "inDiagnosticPool": true,
       "ipa": "nɔrm",
       "breakdown": null,
-      "legacyDiagnosticIndex": 145
+      "legacyDiagnosticIndex": 145,
+      "context": "Queuing is an informal norm in many settings",
+      "figure": "shared expectation → typical behaviour"
     },
     {
       "id": "wd_cohort",
@@ -7678,7 +8742,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 146
+      "legacyDiagnosticIndex": 146,
+      "context": "Students entering university in the same year form a cohort",
+      "figure": "same entry year → group tracked over time",
+      "photo": {
+        "topic": "Cohort study"
+      }
     },
     {
       "id": "wd_pedagogy",
@@ -7711,7 +8780,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 147
+      "legacyDiagnosticIndex": 147,
+      "context": "A science teacher might design a lesson around hands-on experiments",
+      "figure": "learning objective → teaching method → evaluation"
     },
     {
       "id": "wd_mentor",
@@ -7725,7 +8796,12 @@
       "inDiagnosticPool": true,
       "ipa": "ˈmɛnˌtɔr",
       "breakdown": null,
-      "legacyDiagnosticIndex": 148
+      "legacyDiagnosticIndex": 148,
+      "context": "A senior researcher may mentor a student through their first project",
+      "figure": "experienced adviser → learner",
+      "photo": {
+        "topic": "Mentorship"
+      }
     },
     {
       "id": "wd_socialization",
@@ -7745,7 +8821,9 @@
       "legacyHeadwords": [
         "socialisation"
       ],
-      "legacyDiagnosticIndex": 149
+      "legacyDiagnosticIndex": 149,
+      "context": "Children learn how their community expects them to behave through interaction",
+      "figure": "family and peers → learned norms"
     },
     {
       "id": "wd_marginalize",
@@ -7781,7 +8859,9 @@
       "legacyHeadwords": [
         "marginalise"
       ],
-      "legacyDiagnosticIndex": 150
+      "legacyDiagnosticIndex": 150,
+      "context": "Barriers to participation can marginalise a group in local decision-making",
+      "figure": "barriers → less participation → less influence"
     },
     {
       "id": "wd_vocational",
@@ -7814,7 +8894,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 151
+      "legacyDiagnosticIndex": 151,
+      "context": "An apprenticeship provides training for a particular trade",
+      "figure": "training → trade qualification"
     },
     {
       "id": "wd_autonomy",
@@ -7847,7 +8929,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 152
+      "legacyDiagnosticIndex": 152,
+      "context": "A regional government with autonomy can make some decisions independently",
+      "figure": "central government → delegated decision-making"
     },
     {
       "id": "wd_welfare",
@@ -7864,7 +8948,9 @@
         "text": "well + fare (get on or prosper)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 153
+      "legacyDiagnosticIndex": 153,
+      "context": "A welfare programme may provide financial or practical support to eligible residents",
+      "figure": "public programme → support → eligible household"
     },
     {
       "id": "wd_pluralism",
@@ -7897,7 +8983,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 154
+      "legacyDiagnosticIndex": 154,
+      "context": "Pluralism allows diverse groups to participate while retaining distinct identities",
+      "figure": "multiple groups → shared institutions"
     },
     {
       "id": "wd_tuition",
@@ -7914,7 +9002,9 @@
         "text": "Latin tuērī (guard or look after) + -ition (action), from a noun meaning protection or guardianship",
         "parts": []
       },
-      "legacyDiagnosticIndex": 155
+      "legacyDiagnosticIndex": 155,
+      "context": "An institution may charge tuition fees for a course",
+      "figure": "teaching provided ↔ tuition fee"
     },
     {
       "id": "wd_equity",
@@ -7942,7 +9032,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 156
+      "legacyDiagnosticIndex": 156,
+      "context": "A company’s equity is the residual interest after liabilities are deducted from assets",
+      "figure": "assets − liabilities = equity"
     },
     {
       "id": "wd_dividend",
@@ -7959,7 +9051,9 @@
         "text": "Latin dīvidendum (thing to be divided), from dīvidere (divide)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 157
+      "legacyDiagnosticIndex": 157,
+      "context": "A company may distribute a dividend to shareholders instead of retaining all available earnings",
+      "figure": "company → dividend → shareholders"
     },
     {
       "id": "wd_liquidity",
@@ -7976,7 +9070,9 @@
         "text": "liquid (easily turned into cash) + -ity (quality)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 158
+      "legacyDiagnosticIndex": 158,
+      "context": "A widely traded asset can often be sold quickly with little effect on its price",
+      "figure": "asset → quick sale → cash"
     },
     {
       "id": "wd_deficit",
@@ -7993,7 +9089,9 @@
         "text": "Latin deficit (it is lacking), from dēficere (fail or run short)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 159
+      "legacyDiagnosticIndex": 159,
+      "context": "A government runs a budget deficit when its spending exceeds its revenue over a period",
+      "figure": "spending > revenue"
     },
     {
       "id": "wd_tariff",
@@ -8007,7 +9105,9 @@
       "inDiagnosticPool": true,
       "ipa": "ˈtɛrəf",
       "breakdown": null,
-      "legacyDiagnosticIndex": 160
+      "legacyDiagnosticIndex": 160,
+      "context": "An import tariff can raise the cost of an imported good",
+      "figure": "imported good → customs duty → domestic price"
     },
     {
       "id": "wd_monopoly",
@@ -8040,7 +9140,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 161
+      "legacyDiagnosticIndex": 161,
+      "context": "A single supplier without close substitutes has a monopoly in the relevant market",
+      "figure": "one seller → many buyers"
     },
     {
       "id": "wd_austerity",
@@ -8057,7 +9159,9 @@
         "text": "austere (severe or plain) + -ity (condition)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 162
+      "legacyDiagnosticIndex": 162,
+      "context": "A government may pursue austerity through spending cuts, tax rises or both",
+      "figure": "budget deficit → tighter fiscal policy"
     },
     {
       "id": "wd_depreciation",
@@ -8090,7 +9194,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 163
+      "legacyDiagnosticIndex": 163,
+      "context": "A vehicle can lose value as it ages; businesses also allocate its capital cost over its useful life",
+      "figure": "new asset → use and ageing → lower value"
     },
     {
       "id": "wd_collateral",
@@ -8123,7 +9229,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 164
+      "legacyDiagnosticIndex": 164,
+      "context": "A lender can take a pledged asset if the borrower defaults under the loan terms",
+      "figure": "loan ↔ pledged asset",
+      "photo": {
+        "topic": "Pledge (law)"
+      }
     },
     {
       "id": "wd_fiscal",
@@ -8151,7 +9262,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 165
+      "legacyDiagnosticIndex": 165,
+      "context": "A change in government spending or taxes is a fiscal policy decision",
+      "figure": "government → spending and taxation"
     },
     {
       "id": "wd_volatility",
@@ -8168,7 +9281,9 @@
         "text": "volatile (liable to change quickly) + -ity (quality)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 166
+      "legacyDiagnosticIndex": 166,
+      "context": "Large movements in a share price over short periods indicate high volatility",
+      "figure": "price over time → large fluctuations"
     },
     {
       "id": "wd_oligopoly",
@@ -8206,7 +9321,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 167
+      "legacyDiagnosticIndex": 167,
+      "context": "In an oligopoly, a price change by one major firm can affect the others’ decisions",
+      "figure": "firm A ↔ firm B ↔ firm C"
     },
     {
       "id": "wd_sovereignty",
@@ -8223,7 +9340,9 @@
         "text": "sovereign (supreme authority) + -ty (state)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 168
+      "legacyDiagnosticIndex": 168,
+      "context": "Sovereignty concerns a state’s authority to govern itself",
+      "figure": "state → authority over territory"
     },
     {
       "id": "wd_ballot",
@@ -8240,7 +9359,12 @@
         "text": "Italian ballotta (small ball), once used as a vote",
         "parts": []
       },
-      "legacyDiagnosticIndex": 169
+      "legacyDiagnosticIndex": 169,
+      "context": "A voter may mark a paper ballot in a polling booth",
+      "figure": "voter → marked ballot → count",
+      "photo": {
+        "topic": "Ballot"
+      }
     },
     {
       "id": "wd_coalition",
@@ -8257,7 +9381,9 @@
         "text": "coalesce (come together) + -ition (process or result)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 170
+      "legacyDiagnosticIndex": 170,
+      "context": "Several parties may agree to govern together when none can command a majority alone",
+      "figure": "party A + party B → joint government"
     },
     {
       "id": "wd_statute",
@@ -8285,7 +9411,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 171
+      "legacyDiagnosticIndex": 171,
+      "context": "A legislature may pass a statute setting out new rules",
+      "figure": "bill → legislative approval → statute",
+      "photo": {
+        "topic": "Statute"
+      }
     },
     {
       "id": "wd_plaintiff",
@@ -8302,7 +9433,12 @@
         "text": "Old French plaintif (complaining), related to plaint (complaint)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 172
+      "legacyDiagnosticIndex": 172,
+      "context": "In a civil lawsuit, the plaintiff brings the claim against the defendant",
+      "figure": "plaintiff → civil claim → defendant",
+      "photo": {
+        "topic": "Lawsuit"
+      }
     },
     {
       "id": "wd_verdict",
@@ -8330,7 +9466,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 173
+      "legacyDiagnosticIndex": 173,
+      "context": "In a jury trial, the verdict sets out the jury’s findings on the issues submitted to it",
+      "figure": "evidence → deliberation → verdict"
     },
     {
       "id": "wd_treaty",
@@ -8347,7 +9485,12 @@
         "text": "Old French traité (agreement), related to treat (negotiate)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 174
+      "legacyDiagnosticIndex": 174,
+      "context": "Two states can conclude a treaty defining their obligations to each other",
+      "figure": "state A ↔ formal agreement ↔ state B",
+      "photo": {
+        "topic": "Treaty of Versailles"
+      }
     },
     {
       "id": "wd_veto",
@@ -8364,7 +9507,9 @@
         "text": "Latin vetō (I forbid)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 175
+      "legacyDiagnosticIndex": 175,
+      "context": "A constitutional veto can block a bill unless the legislature can override it",
+      "figure": "bill → veto → blocked or overridden"
     },
     {
       "id": "wd_referendum",
@@ -8397,7 +9542,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 176
+      "legacyDiagnosticIndex": 176,
+      "context": "A referendum asks voters to decide a specific question directly",
+      "figure": "public question → direct vote → result"
     },
     {
       "id": "wd_amendment",
@@ -8430,7 +9577,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 177
+      "legacyDiagnosticIndex": 177,
+      "context": "An amendment may add or alter wording in a legal document",
+      "figure": "existing text → approved change → revised text"
     },
     {
       "id": "wd_bureaucracy",
@@ -8458,7 +9607,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 178
+      "legacyDiagnosticIndex": 178,
+      "context": "A bureaucracy administers policy through specialised offices and procedures",
+      "figure": "policy → departments → implementation"
     },
     {
       "id": "wd_lobby",
@@ -8475,7 +9626,9 @@
         "text": "Medieval Latin lobia (covered walk), via a noun for a hall where people could approach legislators",
         "parts": []
       },
-      "legacyDiagnosticIndex": 179
+      "legacyDiagnosticIndex": 179,
+      "context": "An interest group may lobby lawmakers to change a proposed policy",
+      "figure": "interest group → lawmakers → proposed policy"
     },
     {
       "id": "wd_premise",
@@ -8508,7 +9661,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 180
+      "legacyDiagnosticIndex": 180,
+      "context": "“All mammals are warm-blooded” can serve as a premise in an argument about whales",
+      "figure": "premises → inference → conclusion"
     },
     {
       "id": "wd_fallacy",
@@ -8525,7 +9680,9 @@
         "text": "Latin fallacia (deception), from fallere (deceive)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 181
+      "legacyDiagnosticIndex": 181,
+      "context": "Attacking the person making a claim instead of addressing the argument is an ad hominem fallacy",
+      "figure": "claim → personal attack → irrelevant objection"
     },
     {
       "id": "wd_axiom",
@@ -8542,7 +9699,9 @@
         "text": "Greek axiōma (something regarded as worthy), from axios (worthy)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 182
+      "legacyDiagnosticIndex": 182,
+      "context": "Euclid’s parallel postulate is an assumption used to derive results in Euclidean geometry",
+      "figure": "axioms → deductions → theorems"
     },
     {
       "id": "wd_dualism",
@@ -8575,7 +9734,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 183
+      "legacyDiagnosticIndex": 183,
+      "context": "Mind–body dualism treats the mental and physical as fundamentally distinct in some respect",
+      "figure": "mental domain ↔ physical domain"
     },
     {
       "id": "wd_empiricism",
@@ -8608,7 +9769,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 184
+      "legacyDiagnosticIndex": 184,
+      "context": "An empiricist stresses the role of observation and experience in acquiring knowledge",
+      "figure": "experience → evidence → knowledge"
     },
     {
       "id": "wd_ethics",
@@ -8636,7 +9799,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 185
+      "legacyDiagnosticIndex": 185,
+      "context": "An ethical analysis may ask who benefits from a policy and who bears its costs",
+      "figure": "action → harms and benefits → moral judgement"
     },
     {
       "id": "wd_metaphysics",
@@ -8669,7 +9834,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 186
+      "legacyDiagnosticIndex": 186,
+      "context": "Metaphysics asks questions such as what it means for an object to persist through change",
+      "figure": "object at time A ↔ identity ↔ object at time B"
     },
     {
       "id": "wd_paradox",
@@ -8697,7 +9864,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 187
+      "legacyDiagnosticIndex": 187,
+      "context": "The liar sentence “This sentence is false” presents a paradox",
+      "figure": "assume true → false · assume false → true"
     },
     {
       "id": "wd_syllogism",
@@ -8730,7 +9899,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 188
+      "legacyDiagnosticIndex": 188,
+      "context": "All mammals breathe air; whales are mammals; therefore whales breathe air",
+      "figure": "general premise + specific premise → conclusion"
     },
     {
       "id": "wd_utilitarian",
@@ -8747,7 +9918,9 @@
         "text": "utility (usefulness) + -arian (adherent or relating to)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 189
+      "legacyDiagnosticIndex": 189,
+      "context": "A utilitarian assessment evaluates choices by their consequences for overall well-being",
+      "figure": "options → effects on everyone → overall welfare"
     },
     {
       "id": "wd_deduce",
@@ -8780,7 +9953,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 190
+      "legacyDiagnosticIndex": 190,
+      "context": "From two premises about mammals and whales, one can deduce that whales breathe air",
+      "figure": "premises → logically necessary conclusion"
     },
     {
       "id": "wd_nihilism",
@@ -8808,7 +9983,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 191
+      "legacyDiagnosticIndex": 191,
+      "context": "Existential nihilism denies that life has inherent meaning",
+      "figure": "existence → question of inherent meaning"
     },
     {
       "id": "wd_integer",
@@ -8841,7 +10018,79 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 192
+      "legacyDiagnosticIndex": 192,
+      "context": "Integers can be placed at unit intervals on a number line",
+      "figure": "−2 · −1 · 0 · 1 · 2",
+      "plot": {
+        "caption": "Number line marked with the integers −2, −1, 0, 1 and 2",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M72 76H389M381 70L389 76L381 82"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M110 68v16"
+          },
+          {
+            "t": "text",
+            "x": 110,
+            "y": 105,
+            "text": "-2",
+            "anchor": "middle"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M170 68v16"
+          },
+          {
+            "t": "text",
+            "x": 170,
+            "y": 105,
+            "text": "-1",
+            "anchor": "middle"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M230 68v16"
+          },
+          {
+            "t": "text",
+            "x": 230,
+            "y": 105,
+            "text": "0",
+            "anchor": "middle"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M290 68v16"
+          },
+          {
+            "t": "text",
+            "x": 290,
+            "y": 105,
+            "text": "1",
+            "anchor": "middle"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M350 68v16"
+          },
+          {
+            "t": "text",
+            "x": 350,
+            "y": 105,
+            "text": "2",
+            "anchor": "middle"
+          }
+        ]
+      }
     },
     {
       "id": "wd_hypotenuse",
@@ -8874,7 +10123,42 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 193
+      "legacyDiagnosticIndex": 193,
+      "context": "A right triangle with perpendicular sides 3 and 4 has a hypotenuse of 5",
+      "figure": "3² + 4² → 5²",
+      "plot": {
+        "caption": "Right triangle with legs 3 and 4 and hypotenuse 5",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M150 133V34L282 133Z"
+          },
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M150 120H163V133"
+          },
+          {
+            "t": "text",
+            "x": 130,
+            "y": 87,
+            "text": "3"
+          },
+          {
+            "t": "text",
+            "x": 214,
+            "y": 152,
+            "text": "4"
+          },
+          {
+            "t": "text",
+            "x": 230,
+            "y": 73,
+            "text": "5"
+          }
+        ]
+      }
     },
     {
       "id": "wd_derivative",
@@ -8912,7 +10196,48 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 194
+      "legacyDiagnosticIndex": 194,
+      "context": "For position as a function of time, the derivative is instantaneous velocity",
+      "figure": "position → differentiate with respect to time → velocity",
+      "plot": {
+        "caption": "Parabola and tangent at x = 1; their slopes agree at the marked point",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M70 139H407M188 150V16"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M97 35Q188 227 279 35"
+          },
+          {
+            "t": "path",
+            "cls": "guide",
+            "d": "M211 139L288 36"
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 246,
+            "cy": 92,
+            "r": 4
+          },
+          {
+            "t": "text",
+            "x": 292,
+            "y": 34,
+            "text": "tangent"
+          },
+          {
+            "t": "text",
+            "x": 104,
+            "y": 60,
+            "text": "curve"
+          }
+        ]
+      }
     },
     {
       "id": "wd_variance",
@@ -8940,7 +10265,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 195
+      "legacyDiagnosticIndex": 195,
+      "context": "For equally likely values 0 and 2, the mean is 1 and the variance is 1",
+      "figure": "0 and 2 → deviations −1 and 1 → mean square 1"
     },
     {
       "id": "wd_median",
@@ -8968,7 +10295,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 196
+      "legacyDiagnosticIndex": 196,
+      "context": "With ordered values 1, 3, 5 and 9, the usual median is (3 + 5)/2 = 4",
+      "figure": "1 · 3 → 4 ← 5 · 9"
     },
     {
       "id": "wd_correlation",
@@ -8985,7 +10314,92 @@
         "text": "cor- (together) + relation (connection)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 197
+      "legacyDiagnosticIndex": 197,
+      "context": "When taller plants tend to have larger leaves, their heights and leaf sizes may be positively correlated",
+      "figure": "paired observations → scatterplot → association",
+      "plot": {
+        "caption": "Scatterplot with observations trending from the bottom left to the top right",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M90 25V138H370"
+          },
+          {
+            "t": "path",
+            "cls": "guide",
+            "d": "M110 125L345 43"
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 112,
+            "cy": 119,
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 144,
+            "cy": 127,
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 174,
+            "cy": 97,
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 209,
+            "cy": 102,
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 218,
+            "cy": 79,
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 269,
+            "cy": 82,
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 306,
+            "cy": 58,
+            "r": 4
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 328,
+            "cy": 40,
+            "r": 4
+          },
+          {
+            "t": "text",
+            "x": 234,
+            "y": 156,
+            "text": "plant height"
+          },
+          {
+            "t": "text",
+            "x": 98,
+            "y": 23,
+            "text": "leaf size"
+          }
+        ]
+      }
     },
     {
       "id": "wd_theorem",
@@ -9013,7 +10427,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 198
+      "legacyDiagnosticIndex": 198,
+      "context": "The Pythagorean theorem follows from geometric assumptions and a proof",
+      "figure": "axioms → proof → a² + b² = c²"
     },
     {
       "id": "wd_asymptote",
@@ -9046,7 +10462,42 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 199
+      "legacyDiagnosticIndex": 199,
+      "context": "For y = 1/x, y = 0 is a horizontal asymptote and x = 0 is a vertical asymptote",
+      "figure": "large x → y near 0 · x near 0 → unbounded y",
+      "plot": {
+        "caption": "Two branches of y = 1/x approaching the horizontal and vertical axes",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "guide",
+            "d": "M50 83H410M230 10V156"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M248 15 C251 52 280 71 400 76 M62 91 C190 96 208 115 211 154"
+          },
+          {
+            "t": "text",
+            "x": 303,
+            "y": 57,
+            "text": "y = 1/x"
+          },
+          {
+            "t": "text",
+            "x": 369,
+            "y": 103,
+            "text": "y = 0"
+          },
+          {
+            "t": "text",
+            "x": 239,
+            "y": 150,
+            "text": "x = 0"
+          }
+        ]
+      }
     },
     {
       "id": "wd_vector",
@@ -9074,7 +10525,47 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 200
+      "legacyDiagnosticIndex": 200,
+      "context": "A displacement vector can specify 3 units east and 2 north",
+      "figure": "origin → (3, 2)",
+      "plot": {
+        "caption": "Displacement vector from the origin to the point three east and two north",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M130 22V130H359"
+          },
+          {
+            "t": "path",
+            "cls": "guide",
+            "d": "M130 47H268V130"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M130 130L268 47M253 48L268 47L260 60"
+          },
+          {
+            "t": "text",
+            "x": 279,
+            "y": 45,
+            "text": "(3, 2)"
+          },
+          {
+            "t": "text",
+            "x": 264,
+            "y": 150,
+            "text": "3"
+          },
+          {
+            "t": "text",
+            "x": 114,
+            "y": 50,
+            "text": "2"
+          }
+        ]
+      }
     },
     {
       "id": "wd_logarithm",
@@ -9102,7 +10593,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 201
+      "legacyDiagnosticIndex": 201,
+      "context": "Since 2³ = 8, log₂ 8 = 3",
+      "figure": "2 raised to 3 → 8"
     },
     {
       "id": "wd_coefficient",
@@ -9145,7 +10638,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 202
+      "legacyDiagnosticIndex": 202,
+      "context": "The coefficient of x² in 7x² − 2x + 3 is 7",
+      "figure": "7 × x² → 7x²"
     },
     {
       "id": "wd_permutation",
@@ -9178,7 +10673,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 203
+      "legacyDiagnosticIndex": 203,
+      "context": "There are six possible orders of three distinct letters A, B and C",
+      "figure": "three choices → two choices → one choice"
     },
     {
       "id": "wd_firewall",
@@ -9195,7 +10692,9 @@
         "text": "fire + wall, named after a barrier that checks the spread of fire",
         "parts": []
       },
-      "legacyDiagnosticIndex": 204
+      "legacyDiagnosticIndex": 204,
+      "context": "A firewall inspects network traffic against a policy before letting it pass",
+      "figure": "incoming traffic → policy check → allow or block"
     },
     {
       "id": "wd_encryption",
@@ -9228,7 +10727,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 205
+      "legacyDiagnosticIndex": 205,
+      "context": "An encryption algorithm uses a key to turn readable input into ciphertext",
+      "figure": "plaintext + key → ciphertext"
     },
     {
       "id": "wd_malware",
@@ -9256,7 +10757,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 206
+      "legacyDiagnosticIndex": 206,
+      "context": "A malicious program may disrupt systems or disclose data without permission",
+      "figure": "malicious software → unwanted effects"
     },
     {
       "id": "wd_database",
@@ -9273,7 +10776,9 @@
         "text": "data + base",
         "parts": []
       },
-      "legacyDiagnosticIndex": 207
+      "legacyDiagnosticIndex": 207,
+      "context": "A school database can store and retrieve related student and enrolment records",
+      "figure": "students table ↔ enrolments table"
     },
     {
       "id": "wd_cache",
@@ -9290,7 +10795,9 @@
         "text": "French cacher (hide) → cache (hiding place), later a place for quick retrieval",
         "parts": []
       },
-      "legacyDiagnosticIndex": 208
+      "legacyDiagnosticIndex": 208,
+      "context": "A browser can retrieve a previously stored image from its cache to save time",
+      "figure": "requested image → local cached copy"
     },
     {
       "id": "wd_protocol",
@@ -9307,7 +10814,9 @@
         "text": "Greek prōtos (first) + kolla (glue), originally a first sheet attached to a document",
         "parts": []
       },
-      "legacyDiagnosticIndex": 209
+      "legacyDiagnosticIndex": 209,
+      "context": "A protocol defines formats and rules so communicating systems interpret messages consistently",
+      "figure": "sender → agreed message format → receiver"
     },
     {
       "id": "wd_processor",
@@ -9340,7 +10849,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 210
+      "legacyDiagnosticIndex": 210,
+      "context": "A processor fetches, decodes and executes machine instructions",
+      "figure": "fetch → decode → execute",
+      "photo": {
+        "topic": "Central processing unit"
+      }
     },
     {
       "id": "wd_semiconductor",
@@ -9378,7 +10892,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 211
+      "legacyDiagnosticIndex": 211,
+      "context": "Silicon conductivity can be adjusted by adding controlled quantities of impurities",
+      "figure": "silicon → doping → altered conductivity",
+      "photo": {
+        "topic": "Silicon"
+      }
     },
     {
       "id": "wd_binary",
@@ -9395,7 +10914,9 @@
         "text": "Latin bīnī (two at a time) + -ary (relating to)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 212
+      "legacyDiagnosticIndex": 212,
+      "context": "The binary number 101 equals five in decimal",
+      "figure": "1×4 + 0×2 + 1×1 → 5"
     },
     {
       "id": "wd_robotics",
@@ -9412,7 +10933,9 @@
         "text": "robot + -ics (field)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 213
+      "legacyDiagnosticIndex": 213,
+      "context": "A robot arm can use sensor feedback to correct its position",
+      "figure": "sensor → controller → actuator → sensor"
     },
     {
       "id": "wd_biometric",
@@ -9445,7 +10968,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 214
+      "legacyDiagnosticIndex": 214,
+      "context": "A fingerprint reader can compare features with an enrolled template",
+      "figure": "sample → feature extraction → comparison"
     },
     {
       "id": "wd_iteration",
@@ -9473,7 +10998,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 215
+      "legacyDiagnosticIndex": 215,
+      "context": "Each iteration can update an estimate until the change is small enough",
+      "figure": "estimate → update → new estimate"
     },
     {
       "id": "wd_annealing",
@@ -9490,7 +11017,9 @@
         "text": "anneal (apply a heat treatment) + -ing (process)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 216
+      "legacyDiagnosticIndex": 216,
+      "context": "Annealing can reduce work hardening and residual stresses in a metal",
+      "figure": "worked metal → heat and hold → controlled cooling"
     },
     {
       "id": "wd_fatigue",
@@ -9504,7 +11033,9 @@
       "inDiagnosticPool": true,
       "ipa": "fəˈtiɡ",
       "breakdown": null,
-      "legacyDiagnosticIndex": 217
+      "legacyDiagnosticIndex": 217,
+      "context": "A metal part can develop cracks under repeated loads smaller than those needed for immediate failure",
+      "figure": "cyclic loading → crack initiation → crack growth"
     },
     {
       "id": "wd_torque",
@@ -9521,7 +11052,44 @@
         "text": "Latin torquēre (twist) → torque (turning effect)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 218
+      "legacyDiagnosticIndex": 218,
+      "context": "A force perpendicular to a long wrench produces more torque than the same force on a short wrench",
+      "figure": "pivot → lever arm → perpendicular force",
+      "plot": {
+        "caption": "A perpendicular force at the end of a wrench produces a moment about the pivot",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M116 103H319V35M310 47L319 35L328 47"
+          },
+          {
+            "t": "circle",
+            "cls": "spot",
+            "cx": 116,
+            "cy": 103,
+            "r": 8
+          },
+          {
+            "t": "text",
+            "x": 88,
+            "y": 131,
+            "text": "pivot"
+          },
+          {
+            "t": "text",
+            "x": 186,
+            "y": 124,
+            "text": "lever arm"
+          },
+          {
+            "t": "text",
+            "x": 333,
+            "y": 51,
+            "text": "force"
+          }
+        ]
+      }
     },
     {
       "id": "wd_viscosity",
@@ -9538,7 +11106,9 @@
         "text": "viscous (resistant to flow) + -ity (property)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 219
+      "legacyDiagnosticIndex": 219,
+      "context": "In simple shear, a Newtonian fluid’s shear stress is viscosity times the velocity gradient",
+      "figure": "shear stress = viscosity × shear rate"
     },
     {
       "id": "wd_hydraulic",
@@ -9571,7 +11141,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 220
+      "legacyDiagnosticIndex": 220,
+      "context": "A hydraulic press transmits pressure through an enclosed fluid",
+      "figure": "small piston → confined liquid → large piston"
     },
     {
       "id": "wd_turbine",
@@ -9588,7 +11160,12 @@
         "text": "Latin turbo (whirl or spinning top), via French turbine",
         "parts": []
       },
-      "legacyDiagnosticIndex": 221
+      "legacyDiagnosticIndex": 221,
+      "context": "Steam or moving water can turn a turbine shaft connected to a generator",
+      "figure": "fluid flow → blades → rotating shaft",
+      "photo": {
+        "topic": "Steam turbine"
+      }
     },
     {
       "id": "wd_ductility",
@@ -9616,7 +11193,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 222
+      "legacyDiagnosticIndex": 222,
+      "context": "Ductile metal can undergo substantial permanent deformation before fracture",
+      "figure": "load → plastic deformation → fracture"
     },
     {
       "id": "wd_tolerance",
@@ -9644,7 +11223,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 223
+      "legacyDiagnosticIndex": 223,
+      "context": "A shaft specified as 10.00 ± 0.02 mm may be between 9.98 and 10.02 mm",
+      "figure": "9.98 mm ← 10.00 mm → 10.02 mm"
     },
     {
       "id": "wd_rivet",
@@ -9658,7 +11239,67 @@
       "inDiagnosticPool": true,
       "ipa": "ˈrɪvət",
       "breakdown": null,
-      "legacyDiagnosticIndex": 224
+      "legacyDiagnosticIndex": 224,
+      "context": "A rivet’s tail is deformed to hold joined layers together",
+      "figure": "head → stacked sheets → formed tail",
+      "plot": {
+        "caption": "Cross-section of two sheets secured by the head and formed tail of a rivet",
+        "shapes": [
+          {
+            "t": "rect",
+            "cls": "water",
+            "x": 105,
+            "y": 57,
+            "w": 246,
+            "h": 23
+          },
+          {
+            "t": "rect",
+            "cls": "reef",
+            "x": 105,
+            "y": 81,
+            "w": 246,
+            "h": 23
+          },
+          {
+            "t": "path",
+            "cls": "spot",
+            "d": "M217 54H203V49Q228 29 253 49V54H239V105Q255 108 254 116Q230 126 202 116Q201 108 217 105Z"
+          },
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M253 48L298 30H331M252 115L290 135H321"
+          },
+          {
+            "t": "text",
+            "x": 336,
+            "y": 34,
+            "text": "head"
+          },
+          {
+            "t": "text",
+            "x": 326,
+            "y": 139,
+            "text": "formed tail"
+          },
+          {
+            "t": "text",
+            "x": 120,
+            "y": 74,
+            "text": "sheet A"
+          },
+          {
+            "t": "text",
+            "x": 120,
+            "y": 98,
+            "text": "sheet B"
+          }
+        ]
+      },
+      "photo": {
+        "topic": "Rivet"
+      }
     },
     {
       "id": "wd_gasket",
@@ -9675,7 +11316,12 @@
         "text": "Borrowed as a technical whole word; its deeper origin is uncertain",
         "parts": []
       },
-      "legacyDiagnosticIndex": 225
+      "legacyDiagnosticIndex": 225,
+      "context": "A gasket between pipe flanges fills small gaps under compression",
+      "figure": "flange → compressed gasket → flange",
+      "photo": {
+        "topic": "Gasket"
+      }
     },
     {
       "id": "wd_composite",
@@ -9708,7 +11354,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 226
+      "legacyDiagnosticIndex": 226,
+      "context": "Carbon fibres embedded in resin form a composite",
+      "figure": "reinforcing fibres + resin matrix → composite",
+      "photo": {
+        "topic": "Carbon-fiber reinforced polymer"
+      }
     },
     {
       "id": "wd_brittle",
@@ -9725,7 +11376,9 @@
         "text": "Old English brytel (liable to break), from a root meaning break",
         "parts": []
       },
-      "legacyDiagnosticIndex": 227
+      "legacyDiagnosticIndex": 227,
+      "context": "Glass under tension can fracture with very little plastic deformation",
+      "figure": "load → little permanent strain → sudden break"
     },
     {
       "id": "wd_facade",
@@ -9742,7 +11395,12 @@
         "text": "French façade, from Italian facciata, related to faccia (face)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 228
+      "legacyDiagnosticIndex": 228,
+      "context": "An architect may design a building’s street-facing facade around a regular rhythm of windows",
+      "figure": "street view → front elevation",
+      "photo": {
+        "topic": "Facade"
+      }
     },
     {
       "id": "wd_cantilever",
@@ -9759,7 +11417,61 @@
         "text": "Historical cant- (projecting edge or angle) + lever (projecting bar), with an uncertain first element",
         "parts": []
       },
-      "legacyDiagnosticIndex": 229
+      "legacyDiagnosticIndex": 229,
+      "context": "A diving board projects from a support at one end",
+      "figure": "fixed support → projecting beam → free end",
+      "plot": {
+        "caption": "Cross-section of a beam fixed at its left end with a load at its unsupported end",
+        "shapes": [
+          {
+            "t": "rect",
+            "cls": "water",
+            "x": 60,
+            "y": 23,
+            "w": 62,
+            "h": 118
+          },
+          {
+            "t": "rect",
+            "cls": "spot",
+            "x": 122,
+            "y": 78,
+            "w": 254,
+            "h": 14
+          },
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M93 23V141M76 38L93 23M76 57L93 42M76 76L93 61M76 95L93 80M76 114L93 99M76 133L93 118"
+          },
+          {
+            "t": "path",
+            "cls": "plot",
+            "d": "M376 28V66M368 57L376 66L384 57"
+          },
+          {
+            "t": "text",
+            "x": 164,
+            "y": 70,
+            "text": "projecting beam"
+          },
+          {
+            "t": "text",
+            "x": 54,
+            "y": 153,
+            "text": "fixed end"
+          },
+          {
+            "t": "text",
+            "x": 338,
+            "y": 111,
+            "text": "free end"
+          }
+        ]
+      },
+      "photo": {
+        "topic": "Cantilever"
+      }
     },
     {
       "id": "wd_vault",
@@ -9773,7 +11485,12 @@
       "inDiagnosticPool": true,
       "ipa": "vɔlt",
       "breakdown": null,
-      "legacyDiagnosticIndex": 230
+      "legacyDiagnosticIndex": 230,
+      "context": "A barrel vault is formed by extending an arch along a length",
+      "figure": "arch → repeated along an axis → barrel vault",
+      "photo": {
+        "topic": "Barrel vault"
+      }
     },
     {
       "id": "wd_zoning",
@@ -9790,7 +11507,9 @@
         "text": "zone (designate a district) + -ing (process)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 231
+      "legacyDiagnosticIndex": 231,
+      "context": "A zoning map can designate areas for housing and commerce",
+      "figure": "city map → permitted uses by district"
     },
     {
       "id": "wd_gentrification",
@@ -9807,7 +11526,9 @@
         "text": "gentry (people of high social rank) + -fy (make) + -ation (process)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 232
+      "legacyDiagnosticIndex": 232,
+      "context": "Rising rents during reinvestment can displace current residents in a gentrifying area",
+      "figure": "reinvestment → higher costs → possible displacement"
     },
     {
       "id": "wd_atrium",
@@ -9824,7 +11545,12 @@
         "text": "Latin atrium (central hall), borrowed as a whole",
         "parts": []
       },
-      "legacyDiagnosticIndex": 233
+      "legacyDiagnosticIndex": 233,
+      "context": "A central atrium may bring daylight into the interior of a multistorey building",
+      "figure": "roof opening → tall central space → floors around it",
+      "photo": {
+        "topic": "Atrium (architecture)"
+      }
     },
     {
       "id": "wd_ornate",
@@ -9852,7 +11578,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 234
+      "legacyDiagnosticIndex": 234,
+      "context": "A highly carved doorway exemplifies ornate decoration",
+      "figure": "plain profile → carved and layered details"
     },
     {
       "id": "wd_colonnade",
@@ -9869,7 +11597,12 @@
         "text": "Italian colonna (column) + -ata (series)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 235
+      "legacyDiagnosticIndex": 235,
+      "context": "The repeated columns of a colonnade can define the edge of a covered walkway",
+      "figure": "column · column · column → walkway edge",
+      "photo": {
+        "topic": "Colonnade"
+      }
     },
     {
       "id": "wd_buttress",
@@ -9886,7 +11619,12 @@
         "text": "Old French bouter (push or thrust) underlies the borrowed word",
         "parts": []
       },
-      "legacyDiagnosticIndex": 236
+      "legacyDiagnosticIndex": 236,
+      "context": "A flying buttress transmits sideways thrust from a high wall to an external pier",
+      "figure": "vault thrust → arched support → pier",
+      "photo": {
+        "topic": "Flying buttress"
+      }
     },
     {
       "id": "wd_sprawl",
@@ -9900,7 +11638,9 @@
       "inDiagnosticPool": true,
       "ipa": "sprɔl",
       "breakdown": null,
-      "legacyDiagnosticIndex": 237
+      "legacyDiagnosticIndex": 237,
+      "context": "Low-density development can extend a city far beyond its established centre",
+      "figure": "urban core → dispersed development outward"
     },
     {
       "id": "wd_mezzanine",
@@ -9917,7 +11657,12 @@
         "text": "Italian mezzo (middle) + diminutive ending, an intermediate floor",
         "parts": []
       },
-      "legacyDiagnosticIndex": 238
+      "legacyDiagnosticIndex": 238,
+      "context": "A mezzanine occupies part of the height between main floors",
+      "figure": "main floor → intermediate platform → upper main floor",
+      "photo": {
+        "topic": "Mezzanine"
+      }
     },
     {
       "id": "wd_restoration",
@@ -9934,7 +11679,9 @@
         "text": "restore (return to an earlier state) + -ation (process)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 239
+      "legacyDiagnosticIndex": 239,
+      "context": "A conservation team may restore a damaged element using evidence of its earlier form",
+      "figure": "historical evidence → repair or reinstatement"
     },
     {
       "id": "wd_humidity",
@@ -9962,7 +11709,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 240
+      "legacyDiagnosticIndex": 240,
+      "context": "Relative humidity compares actual vapour pressure with saturation vapour pressure at the same temperature",
+      "figure": "actual vapour pressure ÷ saturation vapour pressure"
     },
     {
       "id": "wd_precipitation",
@@ -9995,7 +11744,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 241
+      "legacyDiagnosticIndex": 241,
+      "context": "Rain, snow and hail are all forms of precipitation that can reach the ground",
+      "figure": "cloud particles → fall → surface"
     },
     {
       "id": "wd_monsoon",
@@ -10012,7 +11763,9 @@
         "text": "Arabic mawsim (season), through Portuguese",
         "parts": []
       },
-      "legacyDiagnosticIndex": 242
+      "legacyDiagnosticIndex": 242,
+      "context": "A seasonal wind reversal helps bring wet summers to much of South Asia",
+      "figure": "winter circulation ↔ summer monsoon circulation"
     },
     {
       "id": "wd_cyclone",
@@ -10040,7 +11793,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 243
+      "legacyDiagnosticIndex": 243,
+      "context": "Air flows around a low-pressure centre in a cyclone",
+      "figure": "outer air → circulation around low pressure"
     },
     {
       "id": "wd_barometer",
@@ -10068,7 +11823,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 244
+      "legacyDiagnosticIndex": 244,
+      "context": "A barometer can track a pressure fall ahead of a weather front",
+      "figure": "falling pressure → barometer reading falls",
+      "photo": {
+        "topic": "Barometer"
+      }
     },
     {
       "id": "wd_atmosphere",
@@ -10096,7 +11856,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 245
+      "legacyDiagnosticIndex": 245,
+      "context": "Commercial airliners fly in the upper troposphere or near its boundary",
+      "figure": "surface → troposphere → stratosphere",
+      "photo": {
+        "topic": "Atmosphere of Earth"
+      }
     },
     {
       "id": "wd_frost",
@@ -10110,7 +11875,12 @@
       "inDiagnosticPool": true,
       "ipa": "frɔst",
       "breakdown": null,
-      "legacyDiagnosticIndex": 246
+      "legacyDiagnosticIndex": 246,
+      "context": "Frost can form when water vapour deposits directly as ice on a cold surface",
+      "figure": "water vapour → ice crystals on surface",
+      "photo": {
+        "topic": "Frost"
+      }
     },
     {
       "id": "wd_tornado",
@@ -10127,7 +11897,12 @@
         "text": "Spanish tronada (thunderstorm), probably influenced by tornar (turn)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 247
+      "legacyDiagnosticIndex": 247,
+      "context": "A tornado is a rapidly rotating column of air in contact with the ground and associated with a cloud",
+      "figure": "storm cloud → rotating column → ground",
+      "photo": {
+        "topic": "Tornado"
+      }
     },
     {
       "id": "wd_permafrost",
@@ -10144,7 +11919,12 @@
         "text": "perma- (permanent) + frost",
         "parts": []
       },
-      "legacyDiagnosticIndex": 248
+      "legacyDiagnosticIndex": 248,
+      "context": "Permafrost stays at or below 0 °C for at least two consecutive years, even if the surface thaws each summer",
+      "figure": "seasonally thawed surface → perennially frozen ground",
+      "photo": {
+        "topic": "Permafrost"
+      }
     },
     {
       "id": "wd_aerosol",
@@ -10172,7 +11952,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 249
+      "legacyDiagnosticIndex": 249,
+      "context": "Smoke particles and airborne sea-salt droplets are examples of aerosols",
+      "figure": "air + suspended particles or droplets",
+      "photo": {
+        "topic": "Sea spray"
+      }
     },
     {
       "id": "wd_turbulent",
@@ -10200,7 +11985,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 250
+      "legacyDiagnosticIndex": 250,
+      "context": "In turbulent flow, eddies of different sizes make velocities fluctuate",
+      "figure": "large eddy → smaller eddies"
     },
     {
       "id": "wd_sleet",
@@ -10214,7 +12001,12 @@
       "inDiagnosticPool": true,
       "ipa": "slit",
       "breakdown": null,
-      "legacyDiagnosticIndex": 251
+      "legacyDiagnosticIndex": 251,
+      "context": "In British usage, sleet usually means rain mixed with snow; in US weather reports it often means ice pellets",
+      "figure": "cloud → rain and snow or ice pellets → surface",
+      "photo": {
+        "topic": "Rain and snow mixed"
+      }
     },
     {
       "id": "wd_tide",
@@ -10228,7 +12020,12 @@
       "inDiagnosticPool": true,
       "ipa": "taɪd",
       "breakdown": null,
-      "legacyDiagnosticIndex": 252
+      "legacyDiagnosticIndex": 252,
+      "context": "At many coasts, the water level rises and falls roughly twice a day under lunar and solar gravitational forcing",
+      "figure": "low tide → high tide → low tide",
+      "photo": {
+        "topic": "Tide"
+      }
     },
     {
       "id": "wd_archipelago",
@@ -10266,7 +12063,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 253
+      "legacyDiagnosticIndex": 253,
+      "context": "The Hawaiian Islands form an archipelago in the Pacific",
+      "figure": "island · island · island",
+      "photo": {
+        "topic": "Hawaiian Islands"
+      }
     },
     {
       "id": "wd_salinity",
@@ -10294,7 +12096,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 254
+      "legacyDiagnosticIndex": 254,
+      "context": "River inflow often lowers the salinity of seawater in an estuary",
+      "figure": "river: lower salinity → mixed estuary → sea: higher salinity"
     },
     {
       "id": "wd_tsunami",
@@ -10311,7 +12115,12 @@
         "text": "Japanese tsu (harbour) + nami (wave)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 255
+      "legacyDiagnosticIndex": 255,
+      "context": "A submarine earthquake can displace the water column, sending long waves towards shore",
+      "figure": "seafloor displacement → long waves → coastal shoaling",
+      "photo": {
+        "topic": "Tsunami"
+      }
     },
     {
       "id": "wd_latitude",
@@ -10339,7 +12148,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 256
+      "legacyDiagnosticIndex": 256,
+      "context": "Tokyo is about 36 degrees north of the equator",
+      "figure": "equator 0° → northward angle → Tokyo"
     },
     {
       "id": "wd_longitude",
@@ -10356,7 +12167,9 @@
         "text": "Latin longitūdō (length), from longus (long)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 257
+      "legacyDiagnosticIndex": 257,
+      "context": "Longitude is an angle measured east or west from a reference meridian",
+      "figure": "prime meridian 0° → east or west angle"
     },
     {
       "id": "wd_isthmus",
@@ -10373,7 +12186,12 @@
         "text": "Greek isthmos (narrow passage), borrowed as a whole",
         "parts": []
       },
-      "legacyDiagnosticIndex": 258
+      "legacyDiagnosticIndex": 258,
+      "context": "The Isthmus of Panama links North and South America and separates two oceans",
+      "figure": "large landmass → narrow land bridge → large landmass",
+      "photo": {
+        "topic": "Isthmus of Panama"
+      }
     },
     {
       "id": "wd_fjord",
@@ -10390,7 +12208,44 @@
         "text": "Norwegian fjord (long sea inlet), related to English ford",
         "parts": []
       },
-      "legacyDiagnosticIndex": 259
+      "legacyDiagnosticIndex": 259,
+      "context": "A glacier can carve a deep valley that seawater later floods",
+      "figure": "glacial valley → inundation → fjord",
+      "plot": {
+        "caption": "Cross-section of steep mountain sides above a deep, flooded glacial valley",
+        "shapes": [
+          {
+            "t": "path",
+            "cls": "reef",
+            "d": "M10 146V100L103 20L173 98Q197 145 230 145Q261 145 287 98L352 22L450 96V146Z"
+          },
+          {
+            "t": "path",
+            "cls": "water",
+            "d": "M152 74H309L287 98Q261 145 230 145Q196 145 173 98Z"
+          },
+          {
+            "t": "path",
+            "cls": "axis",
+            "d": "M152 74H309"
+          },
+          {
+            "t": "text",
+            "x": 189,
+            "y": 96,
+            "text": "seawater"
+          },
+          {
+            "t": "text",
+            "x": 66,
+            "y": 58,
+            "text": "valley wall"
+          }
+        ]
+      },
+      "photo": {
+        "topic": "Geirangerfjord"
+      }
     },
     {
       "id": "wd_atoll",
@@ -10407,7 +12262,61 @@
         "text": "Dhivehi atoḷu (ring-shaped island or administrative district), borrowed as a whole",
         "parts": []
       },
-      "legacyDiagnosticIndex": 260
+      "legacyDiagnosticIndex": 260,
+      "context": "The coral rim of an atoll encloses a shallow lagoon",
+      "figure": "coral rim surrounds lagoon",
+      "plot": {
+        "caption": "A ring of reef around a central lagoon, surrounded by ocean",
+        "shapes": [
+          {
+            "t": "rect",
+            "cls": "water",
+            "x": 0,
+            "y": 0,
+            "w": 460,
+            "h": 160
+          },
+          {
+            "t": "ellipse",
+            "cls": "reef",
+            "cx": 227,
+            "cy": 81,
+            "rx": 119,
+            "ry": 58
+          },
+          {
+            "t": "ellipse",
+            "cls": "water",
+            "cx": 227,
+            "cy": 81,
+            "rx": 87,
+            "ry": 38
+          },
+          {
+            "t": "text",
+            "x": 204,
+            "y": 85,
+            "text": "lagoon"
+          },
+          {
+            "t": "text",
+            "x": 342,
+            "y": 46,
+            "text": "ocean"
+          },
+          {
+            "t": "text",
+            "x": 107,
+            "y": 134,
+            "text": "reef rim"
+          }
+        ]
+      },
+      "photo": {
+        "topic": "South Keeling Islands",
+        "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/152000/152930/iss070e074721_lrg.jpg",
+        "link": "https://science.nasa.gov/earth/earth-observatory/south-keeling-atoll-152930/"
+      }
     },
     {
       "id": "wd_tundra",
@@ -10424,7 +12333,12 @@
         "text": "Borrowed through Russian tundra from a Sámi word for treeless uplands",
         "parts": []
       },
-      "legacyDiagnosticIndex": 261
+      "legacyDiagnosticIndex": 261,
+      "context": "Tundra has low-growing vegetation and lacks trees, with permafrost common in Arctic tundra",
+      "figure": "low vegetation → no trees",
+      "photo": {
+        "topic": "Tundra"
+      }
     },
     {
       "id": "wd_savanna",
@@ -10438,7 +12352,12 @@
       "inDiagnosticPool": true,
       "ipa": "səˈvænə",
       "breakdown": null,
-      "legacyDiagnosticIndex": 262
+      "legacyDiagnosticIndex": 262,
+      "context": "A tropical savanna can have grasses with scattered trees and a pronounced dry season",
+      "figure": "grassland · scattered trees · seasonal rainfall",
+      "photo": {
+        "topic": "Savanna"
+      }
     },
     {
       "id": "wd_plankton",
@@ -10466,7 +12385,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 263
+      "legacyDiagnosticIndex": 263,
+      "context": "Many plankton drift with currents even though some can swim short distances",
+      "figure": "water current → drifting organisms",
+      "photo": {
+        "topic": "Plankton"
+      }
     },
     {
       "id": "wd_fallow",
@@ -10480,7 +12404,9 @@
       "inDiagnosticPool": true,
       "ipa": "ˈfæˌloʊ",
       "breakdown": null,
-      "legacyDiagnosticIndex": 264
+      "legacyDiagnosticIndex": 264,
+      "context": "A field can be left without a crop for a time to manage soil moisture or fertility",
+      "figure": "crop → fallow interval → next crop"
     },
     {
       "id": "wd_livestock",
@@ -10497,7 +12423,12 @@
         "text": "live (living) + stock (animals or property kept)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 265
+      "legacyDiagnosticIndex": 265,
+      "context": "Cattle, sheep and goats kept on farms are livestock",
+      "figure": "farm → cattle · sheep · goats",
+      "photo": {
+        "topic": "Livestock"
+      }
     },
     {
       "id": "wd_fertilizer",
@@ -10517,7 +12448,12 @@
       "legacyHeadwords": [
         "fertiliser"
       ],
-      "legacyDiagnosticIndex": 266
+      "legacyDiagnosticIndex": 266,
+      "context": "A fertiliser can supply nitrogen, phosphorus or potassium to crops",
+      "figure": "added nutrients → root uptake → growth",
+      "photo": {
+        "topic": "Fertilizer"
+      }
     },
     {
       "id": "wd_tillage",
@@ -10545,7 +12481,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 267
+      "legacyDiagnosticIndex": 267,
+      "context": "Ploughing and harrowing are tillage operations that mechanically work soil",
+      "figure": "soil → mechanical disturbance → prepared surface"
     },
     {
       "id": "wd_organic",
@@ -10573,7 +12511,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 268
+      "legacyDiagnosticIndex": 268,
+      "context": "Organic certification follows rules about permitted inputs and farming practices",
+      "figure": "farm practices → certification standard"
     },
     {
       "id": "wd_monoculture",
@@ -10606,7 +12546,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 269
+      "legacyDiagnosticIndex": 269,
+      "context": "A plantation of one crop species illustrates monoculture",
+      "figure": "one field → same crop across the field"
     },
     {
       "id": "wd_famine",
@@ -10623,7 +12565,9 @@
         "text": "Old French famine, from Latin famēs (hunger)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 270
+      "legacyDiagnosticIndex": 270,
+      "context": "Famine can occur when people lose access to food during conflict or crop failure",
+      "figure": "disruption → severe food insecurity → malnutrition"
     },
     {
       "id": "wd_ferment",
@@ -10640,7 +12584,9 @@
         "text": "Latin fermentum (leaven), related to a verb meaning boil or seethe",
         "parts": []
       },
-      "legacyDiagnosticIndex": 271
+      "legacyDiagnosticIndex": 271,
+      "context": "Yeast fermentation turns sugars into ethanol and carbon dioxide in bread dough",
+      "figure": "sugar → yeast fermentation → ethanol + CO₂"
     },
     {
       "id": "wd_preservative",
@@ -10678,7 +12624,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 272
+      "legacyDiagnosticIndex": 272,
+      "context": "A preservative can slow mould growth in some packaged foods",
+      "figure": "food + preservative → slower spoilage",
+      "photo": {
+        "topic": "Sodium benzoate"
+      }
     },
     {
       "id": "wd_malnutrition",
@@ -10711,7 +12662,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 273
+      "legacyDiagnosticIndex": 273,
+      "context": "Malnutrition includes deficiencies, excesses and imbalances in energy or nutrients",
+      "figure": "diet and absorption → nutrient balance"
     },
     {
       "id": "wd_arable",
@@ -10728,7 +12681,9 @@
         "text": "Latin arāre (plough) + -able (able to be)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 274
+      "legacyDiagnosticIndex": 274,
+      "context": "Arable land can support cultivation of crops such as wheat",
+      "figure": "suitable land → crop cultivation"
     },
     {
       "id": "wd_forage",
@@ -10745,7 +12700,12 @@
         "text": "Old French forre (fodder) + -age (collection)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 275
+      "legacyDiagnosticIndex": 275,
+      "context": "Hay and pasture grasses can both provide forage for livestock",
+      "figure": "grass → pasture or hay → livestock",
+      "photo": {
+        "topic": "Hay"
+      }
     },
     {
       "id": "wd_allegory",
@@ -10762,7 +12722,9 @@
         "text": "Greek allos (other) + agoreuein (speak publicly)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 276
+      "legacyDiagnosticIndex": 276,
+      "context": "In an allegory, fictional characters and events carry a sustained second meaning",
+      "figure": "literal narrative → symbolic interpretation"
     },
     {
       "id": "wd_satire",
@@ -10779,7 +12741,9 @@
         "text": "Latin satira (a mixed literary composition), borrowed as a whole",
         "parts": []
       },
-      "legacyDiagnosticIndex": 277
+      "legacyDiagnosticIndex": 277,
+      "context": "A satirical sketch can exaggerate a politician’s habits to expose hypocrisy",
+      "figure": "public behaviour → comic exaggeration → criticism"
     },
     {
       "id": "wd_protagonist",
@@ -10812,7 +12776,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 278
+      "legacyDiagnosticIndex": 278,
+      "context": "The protagonist is the central character whose actions drive the story",
+      "figure": "central character → choices → plot"
     },
     {
       "id": "wd_sonnet",
@@ -10829,7 +12795,9 @@
         "text": "Italian sonetto (little song), from suono (sound)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 279
+      "legacyDiagnosticIndex": 279,
+      "context": "A Shakespearean sonnet commonly has three quatrains and a final couplet",
+      "figure": "4 + 4 + 4 + 2 lines → 14"
     },
     {
       "id": "wd_irony",
@@ -10846,7 +12814,9 @@
         "text": "Greek eirōneia (pretence or dissimulation), through Latin and French",
         "parts": []
       },
-      "legacyDiagnosticIndex": 280
+      "legacyDiagnosticIndex": 280,
+      "context": "In dramatic irony, the audience understands a danger a character does not",
+      "figure": "audience knows ↔ character unaware"
     },
     {
       "id": "wd_motif",
@@ -10863,7 +12833,9 @@
         "text": "French motif (motive or recurring theme), borrowed as a whole",
         "parts": []
       },
-      "legacyDiagnosticIndex": 281
+      "legacyDiagnosticIndex": 281,
+      "context": "A recurring image of locked doors may become a motif of exclusion",
+      "figure": "image repeated → pattern → theme"
     },
     {
       "id": "wd_fresco",
@@ -10880,7 +12852,12 @@
         "text": "Italian fresco (fresh), referring to freshly laid plaster",
         "parts": []
       },
-      "legacyDiagnosticIndex": 282
+      "legacyDiagnosticIndex": 282,
+      "context": "In true fresco, pigments applied to wet plaster become fixed as it sets",
+      "figure": "wet plaster → pigment application → set surface",
+      "photo": {
+        "topic": "Fresco"
+      }
     },
     {
       "id": "wd_baroque",
@@ -10897,7 +12874,9 @@
         "text": "Probably Portuguese barroco (irregular pearl), through French",
         "parts": []
       },
-      "legacyDiagnosticIndex": 283
+      "legacyDiagnosticIndex": 283,
+      "context": "A Baroque church interior may use dramatic curves, strong contrasts and elaborate ornament",
+      "figure": "curved form + theatrical light + ornament"
     },
     {
       "id": "wd_aesthetic",
@@ -10925,7 +12904,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 284
+      "legacyDiagnosticIndex": 284,
+      "context": "An aesthetic judgement concerns how something looks, sounds or otherwise strikes the senses",
+      "figure": "form and perception → judgement of taste"
     },
     {
       "id": "wd_anthology",
@@ -10942,7 +12923,12 @@
         "text": "Greek anthos (flower) + -logia (gathering), originally a collection of flowers",
         "parts": []
       },
-      "legacyDiagnosticIndex": 285
+      "legacyDiagnosticIndex": 285,
+      "context": "An editor may select poems by several authors for a single anthology",
+      "figure": "selected poems → edited volume",
+      "photo": {
+        "topic": "Anthology"
+      }
     },
     {
       "id": "wd_elegy",
@@ -10959,7 +12945,9 @@
         "text": "Greek elegeia (elegiac verse), through Latin and French",
         "parts": []
       },
-      "legacyDiagnosticIndex": 286
+      "legacyDiagnosticIndex": 286,
+      "context": "An elegy may reflect on the death of a particular person",
+      "figure": "loss → reflective poem"
     },
     {
       "id": "wd_pastiche",
@@ -10976,7 +12964,9 @@
         "text": "French pastiche, from Italian pasticcio (pie or mixture)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 287
+      "legacyDiagnosticIndex": 287,
+      "context": "A pastiche imitates distinctive features of an earlier artist’s style",
+      "figure": "existing style → deliberate imitation → new work"
     },
     {
       "id": "wd_feudalism",
@@ -10993,7 +12983,9 @@
         "text": "feudal (relating to fiefs) + -ism (system)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 288
+      "legacyDiagnosticIndex": 288,
+      "context": "Feudalism is a debated historical model for relationships such as lords granting fiefs in exchange for service",
+      "figure": "lord → fief → vassal → service"
     },
     {
       "id": "wd_pilgrim",
@@ -11010,7 +13002,12 @@
         "text": "Latin peregrinus (foreigner or traveller), through French",
         "parts": []
       },
-      "legacyDiagnosticIndex": 289
+      "legacyDiagnosticIndex": 289,
+      "context": "A traveller on the Camino de Santiago may be a pilgrim",
+      "figure": "home → pilgrimage route → sacred destination",
+      "photo": {
+        "topic": "Camino de Santiago"
+      }
     },
     {
       "id": "wd_monastery",
@@ -11027,7 +13024,12 @@
         "text": "Greek monazein (live alone), from monos (alone), plus a place ending",
         "parts": []
       },
-      "legacyDiagnosticIndex": 290
+      "legacyDiagnosticIndex": 290,
+      "context": "A monastery can house members of a religious community who live under a shared rule",
+      "figure": "religious community → residence and worship",
+      "photo": {
+        "topic": "Monastery"
+      }
     },
     {
       "id": "wd_schism",
@@ -11044,7 +13046,9 @@
         "text": "Greek skhizein (split) → skhisma (a split)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 291
+      "legacyDiagnosticIndex": 291,
+      "context": "A schism can divide one religious institution into separate bodies",
+      "figure": "single institution → formal split → two institutions"
     },
     {
       "id": "wd_heresy",
@@ -11061,7 +13065,9 @@
         "text": "Greek hairesis (choice or school of thought)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 292
+      "legacyDiagnosticIndex": 292,
+      "context": "What counts as heresy depends on the doctrine recognised by a religious authority",
+      "figure": "established doctrine → conflicting teaching"
     },
     {
       "id": "wd_scripture",
@@ -11089,7 +13095,12 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 293
+      "legacyDiagnosticIndex": 293,
+      "context": "Scripture may be read aloud during worship or studied with commentaries",
+      "figure": "sacred text → worship or study",
+      "photo": {
+        "topic": "Gutenberg Bible"
+      }
     },
     {
       "id": "wd_secular",
@@ -11106,7 +13117,9 @@
         "text": "Latin saeculum (age or world) + -ar (relating to)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 294
+      "legacyDiagnosticIndex": 294,
+      "context": "A secular public institution is organised without a religious affiliation",
+      "figure": "public institution → civil authority"
     },
     {
       "id": "wd_colonialism",
@@ -11123,7 +13136,9 @@
         "text": "colony + -al (relating to) + -ism (system)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 295
+      "legacyDiagnosticIndex": 295,
+      "context": "Colonial rule can involve settlement, administration and extraction in a territory under outside control",
+      "figure": "imperial power → colonial control → local consequences"
     },
     {
       "id": "wd_armistice",
@@ -11140,7 +13155,9 @@
         "text": "Latin arma (arms) + a form of sistere (cause to stand still)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 296
+      "legacyDiagnosticIndex": 296,
+      "context": "The 1918 Armistice halted fighting on the Western Front",
+      "figure": "ongoing fighting → agreement → ceasefire"
     },
     {
       "id": "wd_propaganda",
@@ -11157,7 +13174,12 @@
         "text": "Latin propaganda (things to be propagated), from propagare (spread or extend)",
         "parts": []
       },
-      "legacyDiagnosticIndex": 297
+      "legacyDiagnosticIndex": 297,
+      "context": "A government may use posters that selectively present information to shape public attitudes",
+      "figure": "selective message → media → audience",
+      "photo": {
+        "topic": "Propaganda poster"
+      }
     },
     {
       "id": "wd_emancipation",
@@ -11195,7 +13217,9 @@
           }
         ]
       },
-      "legacyDiagnosticIndex": 298
+      "legacyDiagnosticIndex": 298,
+      "context": "Legal emancipation ended the status of slavery for many people in the nineteenth century",
+      "figure": "legal restrictions → emancipation → legal freedom"
     },
     {
       "id": "wd_crusade",
@@ -11212,7 +13236,9 @@
         "text": "historical root meaning cross + action ending -ade",
         "parts": []
       },
-      "legacyDiagnosticIndex": 299
+      "legacyDiagnosticIndex": 299,
+      "context": "The First Crusade was one of the medieval campaigns sanctioned by the Latin Church",
+      "figure": "religious sanction → medieval campaign"
     },
     {
       "id": "wd_ritual",

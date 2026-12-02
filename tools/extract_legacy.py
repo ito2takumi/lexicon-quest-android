@@ -263,11 +263,18 @@ def build_components(src: str) -> dict:
             })
     import ipa  # tools/ipa.py (SPEC 5.7)
 
+    import legacy_media  # SPEC 5.8
+
     def with_ipa(ex: dict) -> dict:
         value, _src = ipa.lookup(ex["word"])
         if value is None:
             raise ValueError(f"no IPA for {ex['word']!r}; add it to tools/ipa_manual.json")
-        return {**ex, "ipa": value}
+        out = {**ex, "ipa": value}
+        if (photo := legacy_media.photo_for(ex["word"].lower())):
+            out["photo"] = photo
+        if (plot := legacy_media.plot_for(ex["word"].lower())):
+            out["plot"] = plot
+        return out
 
     elements = [{
         "id": m["id"], "forms": m["forms"], "meaning": m["meaning"], "kind": m["kind"],

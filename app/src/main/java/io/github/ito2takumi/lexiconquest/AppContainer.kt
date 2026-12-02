@@ -16,5 +16,6 @@ class AppContainer(context: Context) {
     val progress by lazy { ProgressRepository(db) }
     val vocab by lazy { VocabRepository(db) }
     val vocabDeps by lazy { VocabDeps(content, progress, vocab) }
+    val photos by lazy { io.github.ito2takumi.lexiconquest.data.PhotoRepository() }
     val backup by lazy { BackupRepository(db, File(context.filesDir, "backups")) }
 }

@@ -214,7 +214,7 @@ azure.speech.region=<リージョン。例: japaneast>
   "legacyDiagnosticIndex": 0,                   // Web版の診断の添字(0〜299。8.1 の lqd2 の対応づけに使う)。Web版の診断の語のみ
   "context": "A researcher maps how ...",       // 場面を説明する一文(In context)。なければ省略
   "figure": "parents → child ← extended family",// 流れ図の元の文(→ ← ↔ で区切る)。なければ省略
-  "plot": { "caption": "...", "svg": "<path .../>" }, // 概念図(5.8)。なければ省略
+  "plot": { "caption": "...", "shapes": [ { "t": "path|circle|rect|ellipse|text", "cls": "plot|axis|guide|spot|water|reef|sun", ... } ] }, // 概念図(5.8、座標は 460×160)。なければ省略
   "photo": { "topic": "Atoll", "url": "...", "link": "..." } } // 写真(5.8)。url/link は固定の画像がある語のみ
 ```
 - `vocab_words.json` は `{ schemaVersion, domains: [{id, name}], words: [...] }`(分野の表示名も持つ)。

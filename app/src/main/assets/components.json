@@ -667,13 +667,19 @@
           "bracket": "[sub]way",
           "word": "subway",
           "gloss": "underground railway",
-          "ipa": "ˈsʌbˌweɪ"
+          "ipa": "ˈsʌbˌweɪ",
+          "photo": {
+            "topic": "Rapid transit"
+          }
         },
         {
           "bracket": "[sub]marine",
           "word": "submarine",
           "gloss": "undersea vessel",
-          "ipa": "ˈsʌbmɚˌin"
+          "ipa": "ˈsʌbmɚˌin",
+          "photo": {
+            "topic": "Submarine"
+          }
         },
         {
           "bracket": "[subter]fuge",
@@ -764,7 +770,10 @@
           "bracket": "[bi]cycle",
           "word": "bicycle",
           "gloss": "two-wheeled vehicle",
-          "ipa": "ˈbaɪsɪkəl"
+          "ipa": "ˈbaɪsɪkəl",
+          "photo": {
+            "topic": "Bicycle"
+          }
         },
         {
           "bracket": "[bi]lingual",
@@ -792,13 +801,19 @@
           "bracket": "[mega]phone",
           "word": "megaphone",
           "gloss": "device that makes voices louder",
-          "ipa": "ˈmɛɡəˌfoʊn"
+          "ipa": "ˈmɛɡəˌfoʊn",
+          "photo": {
+            "topic": "Megaphone"
+          }
         },
         {
           "bracket": "[mega]city",
           "word": "megacity",
           "gloss": "huge city",
-          "ipa": "ˈmɛɡəˌsɪti"
+          "ipa": "ˈmɛɡəˌsɪti",
+          "photo": {
+            "topic": "Tokyo"
+          }
         }
       ],
       "legacyKeys": [
@@ -820,13 +835,52 @@
           "bracket": "[micro]scope",
           "word": "microscope",
           "gloss": "tool for seeing tiny things",
-          "ipa": "ˈmaɪkrəˌskoʊp"
+          "ipa": "ˈmaɪkrəˌskoʊp",
+          "photo": {
+            "topic": "Optical microscope"
+          },
+          "plot": {
+            "caption": "Optical microscope showing the eyepiece, objective lens and stage",
+            "shapes": [
+              {
+                "t": "path",
+                "cls": "plot",
+                "d": "M213 21L173 63L185 74L225 32Z M220 37Q279 41 279 103Q279 133 244 139H156 M164 95H243 M184 73L175 86"
+              },
+              {
+                "t": "path",
+                "cls": "axis",
+                "d": "M221 24H309M182 76H123M236 96H309"
+              },
+              {
+                "t": "text",
+                "x": 317,
+                "y": 28,
+                "text": "eyepiece"
+              },
+              {
+                "t": "text",
+                "x": 42,
+                "y": 81,
+                "text": "objective"
+              },
+              {
+                "t": "text",
+                "x": 317,
+                "y": 101,
+                "text": "stage"
+              }
+            ]
+          }
         },
         {
           "bracket": "[micro]wave",
           "word": "microwave",
           "gloss": "very short radio wave",
-          "ipa": "ˈmaɪkrəˌweɪv"
+          "ipa": "ˈmaɪkrəˌweɪv",
+          "photo": {
+            "topic": "Microwave oven"
+          }
         }
       ],
       "legacyKeys": [
@@ -904,13 +958,19 @@
           "bracket": "[poly]gon",
           "word": "polygon",
           "gloss": "closed plane figure bounded by straight sides",
-          "ipa": "ˈpɑlɪˌɡɑn"
+          "ipa": "ˈpɑlɪˌɡɑn",
+          "photo": {
+            "topic": "Polygon"
+          }
         },
         {
           "bracket": "[poly]glot",
           "word": "polyglot",
           "gloss": "person who knows many languages",
-          "ipa": "ˌpɑˌliɡlɑt"
+          "ipa": "ˌpɑˌliɡlɑt",
+          "photo": {
+            "topic": "Multilingualism"
+          }
         }
       ],
       "legacyKeys": [
@@ -932,7 +992,10 @@
           "bracket": "[semi]circle",
           "word": "semicircle",
           "gloss": "half of a disc cut along a diameter",
-          "ipa": "ˈsɛmiˌsɜrkəl"
+          "ipa": "ˈsɛmiˌsɜrkəl",
+          "photo": {
+            "topic": "Semicircle"
+          }
         },
         {
           "bracket": "[semi]final",
@@ -960,7 +1023,10 @@
           "bracket": "[super]market",
           "word": "supermarket",
           "gloss": "large store",
-          "ipa": "ˈsupɚˌmɑrkɪt"
+          "ipa": "ˈsupɚˌmɑrkɪt",
+          "photo": {
+            "topic": "Supermarket"
+          }
         },
         {
           "bracket": "[super]natural",
@@ -989,7 +1055,10 @@
           "bracket": "[tri]angle",
           "word": "triangle",
           "gloss": "polygon with three sides",
-          "ipa": "ˈtraɪˌæŋɡəl"
+          "ipa": "ˈtraɪˌæŋɡəl",
+          "photo": {
+            "topic": "Triangle"
+          }
         },
         {
           "bracket": "[tri]ple",
@@ -1017,13 +1086,19 @@
           "bracket": "[uni]form",
           "word": "uniform",
           "gloss": "the same throughout",
-          "ipa": "ˈjunəˌfɔrm"
+          "ipa": "ˈjunəˌfɔrm",
+          "photo": {
+            "topic": "Uniform"
+          }
         },
         {
           "bracket": "[uni]verse",
           "word": "universe",
           "gloss": "everything as one whole",
-          "ipa": "ˈjunəˌvɝs"
+          "ipa": "ˈjunəˌvɝs",
+          "photo": {
+            "topic": "Observable universe"
+          }
         }
       ],
       "legacyKeys": [
@@ -1076,13 +1151,19 @@
           "bracket": "teach[er]",
           "word": "teacher",
           "gloss": "one who teaches",
-          "ipa": "ˈtitʃɚ"
+          "ipa": "ˈtitʃɚ",
+          "photo": {
+            "topic": "Teacher"
+          }
         },
         {
           "bracket": "act[or]",
           "word": "actor",
           "gloss": "one who acts",
-          "ipa": "ˈæktɚ"
+          "ipa": "ˈæktɚ",
+          "photo": {
+            "topic": "Actor"
+          }
         }
       ],
       "legacyKeys": [
@@ -1160,13 +1241,19 @@
           "bracket": "art[ist]",
           "word": "artist",
           "gloss": "person who makes art",
-          "ipa": "ˈɑrtəst"
+          "ipa": "ˈɑrtəst",
+          "photo": {
+            "topic": "Artist"
+          }
         },
         {
           "bracket": "scient[ist]",
           "word": "scientist",
           "gloss": "person who studies science",
-          "ipa": "ˈsaɪəntɪst"
+          "ipa": "ˈsaɪəntɪst",
+          "photo": {
+            "topic": "Scientist"
+          }
         }
       ],
       "legacyKeys": [
@@ -1329,7 +1416,10 @@
           "bracket": "[aud]ience",
           "word": "audience",
           "gloss": "those who hear",
-          "ipa": "ˈɑdiəns"
+          "ipa": "ˈɑdiəns",
+          "photo": {
+            "topic": "Audience"
+          }
         },
         {
           "bracket": "[aud]io",
@@ -1363,7 +1453,10 @@
           "bracket": "[bio]graphy",
           "word": "biography",
           "gloss": "life story",
-          "ipa": "baɪˈɑɡrəfi"
+          "ipa": "baɪˈɑɡrəfi",
+          "photo": {
+            "topic": "Biography"
+          }
         }
       ],
       "legacyKeys": [
@@ -1385,7 +1478,10 @@
           "bracket": "[dict]ionary",
           "word": "dictionary",
           "gloss": "book of words",
-          "ipa": "ˈdɪkʃəˌnɛri"
+          "ipa": "ˈdɪkʃəˌnɛri",
+          "photo": {
+            "topic": "Dictionary"
+          }
         },
         {
           "bracket": "pre[dict]",
@@ -1441,13 +1537,19 @@
           "bracket": "auto[graph]",
           "word": "autograph",
           "gloss": "signature",
-          "ipa": "ˈɔtəˌɡræf"
+          "ipa": "ˈɔtəˌɡræf",
+          "photo": {
+            "topic": "Autograph"
+          }
         },
         {
           "bracket": "photo[graph]",
           "word": "photograph",
           "gloss": "picture made by light",
-          "ipa": "ˈfoʊtəˌɡræf"
+          "ipa": "ˈfoʊtəˌɡræf",
+          "photo": {
+            "topic": "Photograph"
+          }
         }
       ],
       "legacyKeys": [
@@ -1469,7 +1571,10 @@
           "bracket": "tele[phon]e",
           "word": "telephone",
           "gloss": "device for sound over distance",
-          "ipa": "ˈtɛləˌfoʊn"
+          "ipa": "ˈtɛləˌfoʊn",
+          "photo": {
+            "topic": "Telephone"
+          }
         },
         {
           "bracket": "sym[phon]y",
@@ -1503,7 +1608,10 @@
           "bracket": "re[port]",
           "word": "report",
           "gloss": "carry back news",
-          "ipa": "riˈpɔrt"
+          "ipa": "riˈpɔrt",
+          "photo": {
+            "topic": "Report"
+          }
         }
       ],
       "legacyKeys": [
@@ -1532,7 +1640,10 @@
           "bracket": "[script]",
           "word": "script",
           "gloss": "written text of a play",
-          "ipa": "skrɪpt"
+          "ipa": "skrɪpt",
+          "photo": {
+            "topic": "Screenplay"
+          }
         }
       ],
       "legacyKeys": [
@@ -1554,7 +1665,10 @@
           "bracket": "[spect]ator",
           "word": "spectator",
           "gloss": "onlooker",
-          "ipa": "ˈspɛkteɪtɚ"
+          "ipa": "ˈspɛkteɪtɚ",
+          "photo": {
+            "topic": "Audience"
+          }
         },
         {
           "bracket": "in[spect]",
@@ -1588,7 +1702,10 @@
           "bracket": "[struct]ure",
           "word": "structure",
           "gloss": "something built",
-          "ipa": "ˈstrʌktʃɚ"
+          "ipa": "ˈstrʌktʃɚ",
+          "photo": {
+            "topic": "Structure"
+          }
         }
       ],
       "legacyKeys": [
@@ -1629,7 +1746,10 @@
           "bracket": "[ant]agonist",
           "word": "antagonist",
           "gloss": "adversary",
-          "ipa": "ænˈtæɡənəst"
+          "ipa": "ænˈtæɡənəst",
+          "photo": {
+            "topic": "Antagonist"
+          }
         }
       ],
       "legacyKeys": [
@@ -1652,13 +1772,19 @@
           "bracket": "[auto]graph",
           "word": "autograph",
           "gloss": "a person's own signature",
-          "ipa": "ˈɔtəˌɡræf"
+          "ipa": "ˈɔtəˌɡræf",
+          "photo": {
+            "topic": "Autograph"
+          }
         },
         {
           "bracket": "[auto]biography",
           "word": "autobiography",
           "gloss": "life story written by oneself",
-          "ipa": "ˌɔtəbaɪˈɑɡrəfi"
+          "ipa": "ˌɔtəbaɪˈɑɡrəfi",
+          "photo": {
+            "topic": "Autobiography"
+          }
         }
       ],
       "legacyKeys": [
@@ -1771,7 +1897,10 @@
           "bracket": "[fore]head",
           "word": "forehead",
           "gloss": "front of the head",
-          "ipa": "ˈfɔrhɛd"
+          "ipa": "ˈfɔrhɛd",
+          "photo": {
+            "topic": "Forehead"
+          }
         },
         {
           "bracket": "[fore]bode",
@@ -1890,13 +2019,19 @@
           "bracket": "[tele]phone",
           "word": "telephone",
           "gloss": "far sound",
-          "ipa": "ˈtɛləˌfoʊn"
+          "ipa": "ˈtɛləˌfoʊn",
+          "photo": {
+            "topic": "Telephone"
+          }
         },
         {
           "bracket": "[tele]scope",
           "word": "telescope",
           "gloss": "far-seeing instrument",
-          "ipa": "ˈtɛləˌskoʊp"
+          "ipa": "ˈtɛləˌskoʊp",
+          "photo": {
+            "topic": "Telescope"
+          }
         }
       ],
       "legacyKeys": [
@@ -2022,7 +2157,10 @@
           "bracket": "neighbor[hood]",
           "word": "neighborhood",
           "gloss": "local area",
-          "ipa": "ˈneɪbɚˌhʊd"
+          "ipa": "ˈneɪbɚˌhʊd",
+          "photo": {
+            "topic": "Neighbourhood"
+          }
         }
       ],
       "legacyKeys": [
@@ -2539,7 +2677,10 @@
           "bracket": "[aero]plane",
           "word": "aeroplane",
           "gloss": "air vehicle",
-          "ipa": "ˈɛrəˌpleɪn"
+          "ipa": "ˈɛrəˌpleɪn",
+          "photo": {
+            "topic": "Airplane"
+          }
         },
         {
           "bracket": "[aero]dynamics",
@@ -2567,7 +2708,10 @@
           "bracket": "[astro]naut",
           "word": "astronaut",
           "gloss": "star traveler",
-          "ipa": "ˈæstrəˌnɑt"
+          "ipa": "ˈæstrəˌnɑt",
+          "photo": {
+            "topic": "Astronaut"
+          }
         },
         {
           "bracket": "[astro]nomy",
@@ -2623,7 +2767,10 @@
           "bracket": "bi[cycl]e",
           "word": "bicycle",
           "gloss": "two-wheeler",
-          "ipa": "ˈbaɪsɪkəl"
+          "ipa": "ˈbaɪsɪkəl",
+          "photo": {
+            "topic": "Bicycle"
+          }
         },
         {
           "bracket": "[cycl]one",
@@ -2651,7 +2798,10 @@
           "bracket": "[hydro]gen",
           "word": "hydrogen",
           "gloss": "water-forming element",
-          "ipa": "ˈhaɪdrədʒən"
+          "ipa": "ˈhaɪdrədʒən",
+          "photo": {
+            "topic": "Hydrogen"
+          }
         },
         {
           "bracket": "[hydro]power",
@@ -2679,7 +2829,10 @@
           "bracket": "thermo[meter]",
           "word": "thermometer",
           "gloss": "heat gauge",
-          "ipa": "θɚˈmɑmətɚ"
+          "ipa": "θɚˈmɑmətɚ",
+          "photo": {
+            "topic": "Thermometer"
+          }
         },
         {
           "bracket": "kilo[meter]",
@@ -2713,7 +2866,10 @@
           "bracket": "[photo]copy",
           "word": "photocopy",
           "gloss": "copy made by light",
-          "ipa": "ˈfoʊtoʊˌkɑpi"
+          "ipa": "ˈfoʊtoʊˌkɑpi",
+          "photo": {
+            "topic": "Photocopier"
+          }
         }
       ],
       "legacyKeys": [
@@ -2741,7 +2897,10 @@
           "bracket": "[psych]iatrist",
           "word": "psychiatrist",
           "gloss": "doctor of the mind",
-          "ipa": "səˈkaɪətrəst"
+          "ipa": "səˈkaɪətrəst",
+          "photo": {
+            "topic": "Psychiatrist"
+          }
         }
       ],
       "legacyKeys": [
@@ -2763,13 +2922,52 @@
           "bracket": "micro[scop]e",
           "word": "microscope",
           "gloss": "views tiny things",
-          "ipa": "ˈmaɪkrəˌskoʊp"
+          "ipa": "ˈmaɪkrəˌskoʊp",
+          "photo": {
+            "topic": "Optical microscope"
+          },
+          "plot": {
+            "caption": "Optical microscope showing the eyepiece, objective lens and stage",
+            "shapes": [
+              {
+                "t": "path",
+                "cls": "plot",
+                "d": "M213 21L173 63L185 74L225 32Z M220 37Q279 41 279 103Q279 133 244 139H156 M164 95H243 M184 73L175 86"
+              },
+              {
+                "t": "path",
+                "cls": "axis",
+                "d": "M221 24H309M182 76H123M236 96H309"
+              },
+              {
+                "t": "text",
+                "x": 317,
+                "y": 28,
+                "text": "eyepiece"
+              },
+              {
+                "t": "text",
+                "x": 42,
+                "y": 81,
+                "text": "objective"
+              },
+              {
+                "t": "text",
+                "x": 317,
+                "y": 101,
+                "text": "stage"
+              }
+            ]
+          }
         },
         {
           "bracket": "tele[scop]e",
           "word": "telescope",
           "gloss": "views far things",
-          "ipa": "ˈtɛləˌskoʊp"
+          "ipa": "ˈtɛləˌskoʊp",
+          "photo": {
+            "topic": "Telescope"
+          }
         }
       ],
       "legacyKeys": [
@@ -2791,7 +2989,10 @@
           "bracket": "[therm]ometer",
           "word": "thermometer",
           "gloss": "gauge of heat",
-          "ipa": "θɚˈmɑmətɚ"
+          "ipa": "θɚˈmɑmətɚ",
+          "photo": {
+            "topic": "Thermometer"
+          }
         },
         {
           "bracket": "[therm]al",
@@ -3520,13 +3721,19 @@
           "bracket": "tele[gram]",
           "word": "telegram",
           "gloss": "far message",
-          "ipa": "ˈtɛləˌɡræm"
+          "ipa": "ˈtɛləˌɡræm",
+          "photo": {
+            "topic": "Telegraphy"
+          }
         },
         {
           "bracket": "dia[gram]",
           "word": "diagram",
           "gloss": "drawn figure",
-          "ipa": "ˈdaɪəˌɡræm"
+          "ipa": "ˈdaɪəˌɡræm",
+          "photo": {
+            "topic": "Diagram"
+          }
         },
         {
           "bracket": "pro[gram]",
@@ -3566,7 +3773,10 @@
           "bracket": "[cardi]ogram",
           "word": "cardiogram",
           "gloss": "record of the heart",
-          "ipa": "ˈkɑrdiəˌɡræm"
+          "ipa": "ˈkɑrdiəˌɡræm",
+          "photo": {
+            "topic": "Electrocardiography"
+          }
         }
       ],
       "legacyKeys": [
@@ -3594,7 +3804,10 @@
           "bracket": "epi[derm]is",
           "word": "epidermis",
           "gloss": "outer skin",
-          "ipa": "ˌɛpəˈdɝməs"
+          "ipa": "ˌɛpəˈdɝməs",
+          "photo": {
+            "topic": "Epidermis (skin)"
+          }
         },
         {
           "bracket": "hypo[derm]ic",
@@ -3657,7 +3870,10 @@
           "bracket": "[hemo]globin",
           "word": "hemoglobin",
           "gloss": "blood protein",
-          "ipa": "ˌhiməˈɡloʊbən"
+          "ipa": "ˌhiməˈɡloʊbən",
+          "photo": {
+            "topic": "Hemoglobin"
+          }
         },
         {
           "bracket": "[hem]orrhage",
@@ -3703,7 +3919,10 @@
           "bracket": "[neo]phyte",
           "word": "neophyte",
           "gloss": "new convert",
-          "ipa": "ˈniəˌfaɪt"
+          "ipa": "ˈniəˌfaɪt",
+          "photo": {
+            "topic": "Novice"
+          }
         }
       ],
       "legacyKeys": [
@@ -3731,7 +3950,10 @@
           "bracket": "[neur]on",
           "word": "neuron",
           "gloss": "nerve cell",
-          "ipa": "ˈnʊrɑn"
+          "ipa": "ˈnʊrɑn",
+          "photo": {
+            "topic": "Neuron"
+          }
         },
         {
           "bracket": "[neur]al",
@@ -3765,7 +3987,10 @@
           "bracket": "[ortho]dontist",
           "word": "orthodontist",
           "gloss": "tooth straightener",
-          "ipa": "ˌɔrθəˈdɑntəst"
+          "ipa": "ˌɔrθəˈdɑntəst",
+          "photo": {
+            "topic": "Orthodontics"
+          }
         },
         {
           "bracket": "[ortho]gonal",
@@ -3799,7 +4024,10 @@
           "bracket": "[osteo]path",
           "word": "osteopath",
           "gloss": "bone therapist",
-          "ipa": "ˈɑstiəˌpæθ"
+          "ipa": "ˈɑstiəˌpæθ",
+          "photo": {
+            "topic": "Osteopathy"
+          }
         },
         {
           "bracket": "[osteo]logy",
@@ -3827,7 +4055,10 @@
           "bracket": "[pan]orama",
           "word": "panorama",
           "gloss": "view of all",
-          "ipa": "ˌpænɚˈæmə"
+          "ipa": "ˌpænɚˈæmə",
+          "photo": {
+            "topic": "Panorama"
+          }
         },
         {
           "bracket": "[pan]acea",
@@ -3861,7 +4092,10 @@
           "bracket": "pack[age]",
           "word": "package",
           "gloss": "wrapped items",
-          "ipa": "ˈpækədʒ"
+          "ipa": "ˈpækədʒ",
+          "photo": {
+            "topic": "Packaging"
+          }
         },
         {
           "bracket": "mile[age]",
@@ -3931,19 +4165,28 @@
           "bracket": "assist[ant]",
           "word": "assistant",
           "gloss": "one who helps",
-          "ipa": "əˈsɪstənt"
+          "ipa": "əˈsɪstənt",
+          "photo": {
+            "topic": "Administrative assistant"
+          }
         },
         {
           "bracket": "resid[ent]",
           "word": "resident",
           "gloss": "one who dwells",
-          "ipa": "ˈrɛzɪdənt"
+          "ipa": "ˈrɛzɪdənt",
+          "photo": {
+            "topic": "Human settlement"
+          }
         },
         {
           "bracket": "stud[ent]",
           "word": "student",
           "gloss": "one who studies",
-          "ipa": "ˈstudənt"
+          "ipa": "ˈstudənt",
+          "photo": {
+            "topic": "Student"
+          }
         }
       ],
       "legacyKeys": [
@@ -3966,7 +4209,10 @@
           "bracket": "libr[ary]",
           "word": "library",
           "gloss": "place for books",
-          "ipa": "ˈlaɪbrɛˌri"
+          "ipa": "ˈlaɪbrɛˌri",
+          "photo": {
+            "topic": "Library"
+          }
         },
         {
           "bracket": "element[ary]",
@@ -3978,7 +4224,10 @@
           "bracket": "brew[ery]",
           "word": "brewery",
           "gloss": "place for brewing",
-          "ipa": "ˈbruɚi"
+          "ipa": "ˈbruɚi",
+          "photo": {
+            "topic": "Brewery"
+          }
         }
       ],
       "legacyKeys": [
@@ -4034,19 +4283,28 @@
           "bracket": "employ[ee]",
           "word": "employee",
           "gloss": "one who is hired",
-          "ipa": "ɛmˈplɔɪi"
+          "ipa": "ɛmˈplɔɪi",
+          "photo": {
+            "topic": "Employment"
+          }
         },
         {
           "bracket": "trust[ee]",
           "word": "trustee",
           "gloss": "one entrusted",
-          "ipa": "ˌtrʌˈsti"
+          "ipa": "ˌtrʌˈsti",
+          "photo": {
+            "topic": "Trustee"
+          }
         },
         {
           "bracket": "refug[ee]",
           "word": "refugee",
           "gloss": "one who flees",
-          "ipa": "ˈrɛfjudʒi"
+          "ipa": "ˈrɛfjudʒi",
+          "photo": {
+            "topic": "Refugee"
+          }
         }
       ],
       "legacyKeys": [
@@ -4068,13 +4326,19 @@
           "bracket": "music[ian]",
           "word": "musician",
           "gloss": "person skilled in music",
-          "ipa": "mjuˈzɪʃən"
+          "ipa": "mjuˈzɪʃən",
+          "photo": {
+            "topic": "Musician"
+          }
         },
         {
           "bracket": "histor[ian]",
           "word": "historian",
           "gloss": "scholar of history",
-          "ipa": "hɪˈstɔriən"
+          "ipa": "hɪˈstɔriən",
+          "photo": {
+            "topic": "Historian"
+          }
         },
         {
           "bracket": "Ital[ian]",
@@ -4139,19 +4403,28 @@
           "bracket": "book[let]",
           "word": "booklet",
           "gloss": "small book",
-          "ipa": "ˈbʊklɪt"
+          "ipa": "ˈbʊklɪt",
+          "photo": {
+            "topic": "Pamphlet"
+          }
         },
         {
           "bracket": "drop[let]",
           "word": "droplet",
           "gloss": "small drop",
-          "ipa": "ˈdrɑplət"
+          "ipa": "ˈdrɑplət",
+          "photo": {
+            "topic": "Droplet"
+          }
         },
         {
           "bracket": "cigar[ette]",
           "word": "cigarette",
           "gloss": "small cigar",
-          "ipa": "ˌsɪɡɚˈɛt"
+          "ipa": "ˌsɪɡɚˈɛt",
+          "photo": {
+            "topic": "Cigarette"
+          }
         }
       ],
       "legacyKeys": [
@@ -4361,7 +4634,10 @@
           "bracket": "[contra]band",
           "word": "contraband",
           "gloss": "smuggled goods",
-          "ipa": "ˈkɑntrəˌbænd"
+          "ipa": "ˈkɑntrəˌbænd",
+          "photo": {
+            "topic": "Contraband"
+          }
         }
       ],
       "legacyKeys": [
@@ -4502,7 +4778,10 @@
           "bracket": "[an]odyne",
           "word": "anodyne",
           "gloss": "pain-relieving",
-          "ipa": "ˈænəˌdaɪn"
+          "ipa": "ˈænəˌdaɪn",
+          "photo": {
+            "topic": "Analgesic"
+          }
         }
       ],
       "legacyKeys": [
@@ -4580,7 +4859,10 @@
           "bracket": "[epi]taph",
           "word": "epitaph",
           "gloss": "tomb inscription",
-          "ipa": "ˈɛpəˌtæf"
+          "ipa": "ˈɛpəˌtæf",
+          "photo": {
+            "topic": "Epitaph"
+          }
         },
         {
           "bracket": "[epi]gram",
@@ -5060,7 +5342,10 @@
           "bracket": "mis[anthrop]e",
           "word": "misanthrope",
           "gloss": "hater of humankind",
-          "ipa": "ˈmɪsənˌθroʊp"
+          "ipa": "ˈmɪsənˌθroʊp",
+          "photo": {
+            "topic": "Misanthropy"
+          }
         },
         {
           "bracket": "[anthrop]ology",
@@ -5172,7 +5457,10 @@
           "bracket": "auto[crat]",
           "word": "autocrat",
           "gloss": "absolute ruler",
-          "ipa": "ˈɔtəˌkræt"
+          "ipa": "ˈɔtəˌkræt",
+          "photo": {
+            "topic": "Autocracy"
+          }
         },
         {
           "bracket": "pluto[crat]",
@@ -5396,13 +5684,19 @@
           "bracket": "hire[ling]",
           "word": "hireling",
           "gloss": "mercenary",
-          "ipa": "ˈhaɪərlɪŋ"
+          "ipa": "ˈhaɪərlɪŋ",
+          "photo": {
+            "topic": "Wage labour"
+          }
         },
         {
           "bracket": "found[ling]",
           "word": "foundling",
           "gloss": "abandoned child",
-          "ipa": "ˈfaʊndlɪŋ"
+          "ipa": "ˈfaʊndlɪŋ",
+          "photo": {
+            "topic": "Child abandonment"
+          }
         }
       ],
       "legacyKeys": [
@@ -5430,7 +5724,10 @@
           "bracket": "fore[lock]",
           "word": "forelock",
           "gloss": "tuft of hair",
-          "ipa": "ˈfɔrˌlɑk"
+          "ipa": "ˈfɔrˌlɑk",
+          "photo": {
+            "topic": "Forelock"
+          }
         }
       ],
       "legacyKeys": [
@@ -5508,13 +5805,19 @@
           "bracket": "ship[wright]",
           "word": "shipwright",
           "gloss": "boat builder",
-          "ipa": "ˈʃɪˌpraɪt"
+          "ipa": "ˈʃɪˌpraɪt",
+          "photo": {
+            "topic": "Shipbuilding"
+          }
         },
         {
           "bracket": "play[wright]",
           "word": "playwright",
           "gloss": "dramatist",
-          "ipa": "ˈpleɪˌraɪt"
+          "ipa": "ˈpleɪˌraɪt",
+          "photo": {
+            "topic": "Playwright"
+          }
         }
       ],
       "legacyKeys": [
@@ -5763,7 +6066,10 @@
           "bracket": "[magn]ate",
           "word": "magnate",
           "gloss": "powerful person",
-          "ipa": "ˈmæɡnət"
+          "ipa": "ˈmæɡnət",
+          "photo": {
+            "topic": "Business magnate"
+          }
         },
         {
           "bracket": "[magn]iloquent",
@@ -5826,7 +6132,10 @@
           "bracket": "[mort]uary",
           "word": "mortuary",
           "gloss": "place for the dead",
-          "ipa": "ˈmɔrtʃuˌɛri"
+          "ipa": "ˈmɔrtʃuˌɛri",
+          "photo": {
+            "topic": "Morgue"
+          }
         }
       ],
       "legacyKeys": [
@@ -5970,7 +6279,10 @@
           "bracket": "[sanct]um",
           "word": "sanctum",
           "gloss": "sacred place",
-          "ipa": "ˈsæŋktəm"
+          "ipa": "ˈsæŋktəm",
+          "photo": {
+            "topic": "Sanctuary"
+          }
         }
       ],
       "legacyKeys": [
@@ -6276,13 +6588,19 @@
           "bracket": "mono[lith]",
           "word": "monolith",
           "gloss": "single block of stone",
-          "ipa": "ˈmɑnəˌlɪθ"
+          "ipa": "ˈmɑnəˌlɪθ",
+          "photo": {
+            "topic": "Monolith"
+          }
         },
         {
           "bracket": "[lith]ograph",
           "word": "lithograph",
           "gloss": "print from stone",
-          "ipa": "ˈlɪθəˌɡræf"
+          "ipa": "ˈlɪθəˌɡræf",
+          "photo": {
+            "topic": "Lithography"
+          }
         }
       ],
       "legacyKeys": [
@@ -6366,7 +6684,10 @@
           "bracket": "biblio[phil]e",
           "word": "bibliophile",
           "gloss": "book lover",
-          "ipa": "ˈbɪbliəˌfaɪl"
+          "ipa": "ˈbɪbliəˌfaɪl",
+          "photo": {
+            "topic": "Bibliophilia"
+          }
         }
       ],
       "legacyKeys": [
@@ -6846,7 +7167,10 @@
           "bracket": "pesti[cide]",
           "word": "pesticide",
           "gloss": "pest killer",
-          "ipa": "ˈpɛstəˌsaɪd"
+          "ipa": "ˈpɛstəˌsaɪd",
+          "photo": {
+            "topic": "Pesticide"
+          }
         }
       ],
       "legacyKeys": [
@@ -7009,7 +7333,10 @@
           "bracket": "glob[ule]",
           "word": "globule",
           "gloss": "tiny globe",
-          "ipa": "ˈɡlɑbjul"
+          "ipa": "ˈɡlɑbjul",
+          "photo": {
+            "topic": "Droplet"
+          }
         },
         {
           "bracket": "minus[cule]",

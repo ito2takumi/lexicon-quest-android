@@ -47,6 +47,11 @@ data class VocabWord(
     val breakdown: Breakdown? = null,
     val legacyHeadwords: List<String> = emptyList(),
     val legacyDiagnosticIndex: Int? = null,
+    /** SPEC 5.8: In context sentence, flow-diagram text, concept figure, photo */
+    val context: String? = null,
+    val figure: String? = null,
+    val plot: io.github.ito2takumi.lexiconquest.core.media.Plot? = null,
+    val photo: io.github.ito2takumi.lexiconquest.core.media.Photo? = null,
 ) {
     val reviewKey: String get() = "wd:$id"
 }

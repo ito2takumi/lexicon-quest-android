@@ -211,6 +211,8 @@ fun WordCard(word: VocabWord, modifier: Modifier = Modifier, stage: Int? = null)
         word.example?.let { Text(bracketBold(it), style = MaterialTheme.typography.bodyMedium, color = lq.muted) }
         word.breakdown?.let { Text("Word structure: ${it.display}", style = MaterialTheme.typography.bodySmall) }
         word.etymology?.let { Text("Origin: $it", style = MaterialTheme.typography.bodySmall, color = lq.muted) }
+        word.context?.let { Text("In context: $it.", style = MaterialTheme.typography.bodySmall) }
+        WordMedia(word.photo, word.plot, word.figure)
         if (stage != null) LqDots(stage, 5)
     }
 }

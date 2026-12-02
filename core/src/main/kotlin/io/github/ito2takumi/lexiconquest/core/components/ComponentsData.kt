@@ -70,6 +70,9 @@ data class Example(
     val gloss: String,
     /** IPA (SPEC 5.7). Shown without slashes */
     val ipa: String? = null,
+    /** SPEC 5.8: photo and concept figure (only some example words) */
+    val photo: io.github.ito2takumi.lexiconquest.core.media.Photo? = null,
+    val plot: io.github.ito2takumi.lexiconquest.core.media.Plot? = null,
 ) {
     /** The element part blanked out, e.g. "＿＿＿biotic" */
     val blanked: String get() = bracket.replaceFirst(Regex("\\[.+?]"), "＿＿＿")

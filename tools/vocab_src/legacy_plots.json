@@ -1,0 +1,79 @@
+{
+  "_note": "Expanded once from the Web version's plotted (legacy/index.html) with Node.js. Source data for concept figures (SPEC 5.8). Elements: path/circle/rect/ellipse/text; class: plot/axis/guide/spot/water/reef/sun. viewBox 0 0 460 160",
+  "hypotenuse": {
+    "caption": "Right triangle with legs 3 and 4 and hypotenuse 5",
+    "svg": "<path class=\"plot\" d=\"M150 133V34L282 133Z\"/><path class=\"axis\" d=\"M150 120H163V133\"/><text x=\"130\" y=\"87\">3</text><text x=\"214\" y=\"152\">4</text><text x=\"230\" y=\"73\">5</text>"
+  },
+  "derivative": {
+    "caption": "Parabola and tangent at x = 1; their slopes agree at the marked point",
+    "svg": "<path class=\"axis\" d=\"M70 139H407M188 150V16\"/><path class=\"plot\" d=\"M97 35Q188 227 279 35\"/><path class=\"guide\" d=\"M211 139L288 36\"/><circle class=\"spot\" cx=\"246\" cy=\"92\" r=\"4\"/><text x=\"292\" y=\"34\">tangent</text><text x=\"104\" y=\"60\">curve</text>"
+  },
+  "asymptote": {
+    "caption": "Two branches of y = 1/x approaching the horizontal and vertical axes",
+    "svg": "<path class=\"guide\" d=\"M50 83H410M230 10V156\"/><path class=\"plot\" d=\"M248 15 C251 52 280 71 400 76 M62 91 C190 96 208 115 211 154\"/><text x=\"303\" y=\"57\">y = 1/x</text><text x=\"369\" y=\"103\">y = 0</text><text x=\"239\" y=\"150\">x = 0</text>"
+  },
+  "correlation": {
+    "caption": "Scatterplot with observations trending from the bottom left to the top right",
+    "svg": "<path class=\"axis\" d=\"M90 25V138H370\"/><path class=\"guide\" d=\"M110 125L345 43\"/><circle class=\"spot\" cx=\"112\" cy=\"119\" r=\"4\"/><circle class=\"spot\" cx=\"144\" cy=\"127\" r=\"4\"/><circle class=\"spot\" cx=\"174\" cy=\"97\" r=\"4\"/><circle class=\"spot\" cx=\"209\" cy=\"102\" r=\"4\"/><circle class=\"spot\" cx=\"218\" cy=\"79\" r=\"4\"/><circle class=\"spot\" cx=\"269\" cy=\"82\" r=\"4\"/><circle class=\"spot\" cx=\"306\" cy=\"58\" r=\"4\"/><circle class=\"spot\" cx=\"328\" cy=\"40\" r=\"4\"/><text x=\"234\" y=\"156\">plant height</text><text x=\"98\" y=\"23\">leaf size</text>"
+  },
+  "vector": {
+    "caption": "Displacement vector from the origin to the point three east and two north",
+    "svg": "<path class=\"axis\" d=\"M130 22V130H359\"/><path class=\"guide\" d=\"M130 47H268V130\"/><path class=\"plot\" d=\"M130 130L268 47M253 48L268 47L260 60\"/><text x=\"279\" y=\"45\">(3, 2)</text><text x=\"264\" y=\"150\">3</text><text x=\"114\" y=\"50\">2</text>"
+  },
+  "wavelength": {
+    "caption": "A wave with one wavelength marked between neighbouring crests",
+    "svg": "<path class=\"axis\" d=\"M40 94H420\"/><path class=\"plot\" d=\"M40 94Q76 20 112 94T184 94T256 94T328 94T400 94\"/><path class=\"guide\" d=\"M76 49V36H220V49\"/><text x=\"105\" y=\"29\">wavelength λ</text>"
+  },
+  "amplitude": {
+    "caption": "Vertical displacement from the equilibrium line to the first crest",
+    "svg": "<path class=\"axis\" d=\"M42 94H418\"/><path class=\"plot\" d=\"M40 94Q76 20 112 94T184 94T256 94T328 94T400 94\"/><path class=\"guide\" d=\"M76 57V94\"/><circle class=\"spot\" cx=\"76\" cy=\"57\" r=\"3\"/><text x=\"86\" y=\"71\">amplitude A</text><text x=\"323\" y=\"87\">equilibrium</text>"
+  },
+  "refraction": {
+    "caption": "A ray crossing the air–water interface bends towards the normal",
+    "svg": "<path class=\"water\" d=\"M5 80H455V160H5Z\"/><path class=\"axis\" d=\"M5 80H455\"/><path class=\"guide\" d=\"M230 14V151\"/><path class=\"plot\" d=\"M112 25L230 80L290 149 M211 62L230 80L207 79 M276 144L290 149L285 134\"/><text x=\"307\" y=\"57\">air</text><text x=\"307\" y=\"118\">water</text>"
+  },
+  "torque": {
+    "caption": "A perpendicular force at the end of a wrench produces a moment about the pivot",
+    "svg": "<path class=\"plot\" d=\"M116 103H319V35M310 47L319 35L328 47\"/><circle class=\"spot\" cx=\"116\" cy=\"103\" r=\"8\"/><text x=\"88\" y=\"131\">pivot</text><text x=\"186\" y=\"124\">lever arm</text><text x=\"333\" y=\"51\">force</text>"
+  },
+  "atoll": {
+    "caption": "A ring of reef around a central lagoon, surrounded by ocean",
+    "svg": "<rect class=\"water\" x=\"0\" y=\"0\" width=\"460\" height=\"160\"/><ellipse class=\"reef\" cx=\"227\" cy=\"81\" rx=\"119\" ry=\"58\"/><ellipse class=\"water\" cx=\"227\" cy=\"81\" rx=\"87\" ry=\"38\"/><text x=\"204\" y=\"85\">lagoon</text><text x=\"342\" y=\"46\">ocean</text><text x=\"107\" y=\"134\">reef rim</text>"
+  },
+  "molecule": {
+    "caption": "Water molecule shown as two hydrogen atoms bonded to oxygen",
+    "svg": "<path class=\"plot\" d=\"M230 61L167 111M230 61L293 111\"/><circle class=\"spot\" cx=\"230\" cy=\"61\" r=\"23\"/><circle class=\"water\" cx=\"167\" cy=\"111\" r=\"18\"/><circle class=\"water\" cx=\"293\" cy=\"111\" r=\"18\"/><text x=\"225\" y=\"66\">O</text><text x=\"162\" y=\"116\">H</text><text x=\"288\" y=\"116\">H</text>"
+  },
+  "eclipse": {
+    "caption": "Sun, Moon and Earth aligned during a solar eclipse; the Moon casts a shadow toward Earth",
+    "svg": "<circle class=\"sun\" cx=\"97\" cy=\"81\" r=\"48\"/><path class=\"guide\" d=\"M143 50L377 87M143 112L377 75\"/><circle class=\"spot\" cx=\"239\" cy=\"81\" r=\"13\"/><circle class=\"water\" cx=\"374\" cy=\"81\" r=\"31\"/><text x=\"83\" y=\"149\">Sun</text><text x=\"218\" y=\"111\">Moon</text><text x=\"353\" y=\"128\">Earth</text>"
+  },
+  "osmosis": {
+    "caption": "Selective membrane between dilute and concentrated solutions, with net water movement to the right",
+    "svg": "<path class=\"water\" d=\"M78 62H380V126H78Z\"/><path class=\"axis\" d=\"M78 35V126H380V35\"/><path class=\"guide\" d=\"M229 44V126\"/><path class=\"plot\" d=\"M177 76H279M269 68L279 76L269 84\"/><text x=\"189\" y=\"65\">net water</text><text x=\"113\" y=\"149\">dilute</text><text x=\"294\" y=\"149\">concentrated</text><circle class=\"spot\" cx=\"105\" cy=\"82\" r=\"3\"/><circle class=\"spot\" cx=\"145\" cy=\"104\" r=\"3\"/><circle class=\"spot\" cx=\"299\" cy=\"72\" r=\"3\"/><circle class=\"spot\" cx=\"329\" cy=\"80\" r=\"3\"/><circle class=\"spot\" cx=\"362\" cy=\"64\" r=\"3\"/><circle class=\"spot\" cx=\"282\" cy=\"104\" r=\"3\"/><circle class=\"spot\" cx=\"308\" cy=\"115\" r=\"3\"/><circle class=\"spot\" cx=\"347\" cy=\"102\" r=\"3\"/><circle class=\"spot\" cx=\"365\" cy=\"114\" r=\"3\"/>"
+  },
+  "crucible": {
+    "caption": "Cross-section of a heat-resistant crucible holding molten material",
+    "svg": "<path class=\"plot\" d=\"M145 48L165 128Q230 145 293 128L314 48M160 48L177 118Q230 130 281 118L300 48\"/><path class=\"sun\" d=\"M169 82H292L281 118Q230 130 177 118Z\"/><path class=\"axis\" d=\"M248 90L327 63H391M291 125L343 131H398\"/><text x=\"326\" y=\"56\">molten metal</text><text x=\"329\" y=\"150\">vessel wall</text>"
+  },
+  "cantilever": {
+    "caption": "Cross-section of a beam fixed at its left end with a load at its unsupported end",
+    "svg": "<rect class=\"water\" x=\"60\" y=\"23\" width=\"62\" height=\"118\"/><rect class=\"spot\" x=\"122\" y=\"78\" width=\"254\" height=\"14\"/><path class=\"axis\" d=\"M93 23V141M76 38L93 23M76 57L93 42M76 76L93 61M76 95L93 80M76 114L93 99M76 133L93 118\"/><path class=\"plot\" d=\"M376 28V66M368 57L376 66L384 57\"/><text x=\"164\" y=\"70\">projecting beam</text><text x=\"54\" y=\"153\">fixed end</text><text x=\"338\" y=\"111\">free end</text>"
+  },
+  "rivet": {
+    "caption": "Cross-section of two sheets secured by the head and formed tail of a rivet",
+    "svg": "<rect class=\"water\" x=\"105\" y=\"57\" width=\"246\" height=\"23\"/><rect class=\"reef\" x=\"105\" y=\"81\" width=\"246\" height=\"23\"/><path class=\"spot\" d=\"M217 54H203V49Q228 29 253 49V54H239V105Q255 108 254 116Q230 126 202 116Q201 108 217 105Z\"/><path class=\"axis\" d=\"M253 48L298 30H331M252 115L290 135H321\"/><text x=\"336\" y=\"34\">head</text><text x=\"326\" y=\"139\">formed tail</text><text x=\"120\" y=\"74\">sheet A</text><text x=\"120\" y=\"98\">sheet B</text>"
+  },
+  "fjord": {
+    "caption": "Cross-section of steep mountain sides above a deep, flooded glacial valley",
+    "svg": "<path class=\"reef\" d=\"M10 146V100L103 20L173 98Q197 145 230 145Q261 145 287 98L352 22L450 96V146Z\"/><path class=\"water\" d=\"M152 74H309L287 98Q261 145 230 145Q196 145 173 98Z\"/><path class=\"axis\" d=\"M152 74H309\"/><text x=\"189\" y=\"96\">seawater</text><text x=\"66\" y=\"58\">valley wall</text>"
+  },
+  "microscope": {
+    "caption": "Optical microscope showing the eyepiece, objective lens and stage",
+    "svg": "<path class=\"plot\" d=\"M213 21L173 63L185 74L225 32Z M220 37Q279 41 279 103Q279 133 244 139H156 M164 95H243 M184 73L175 86\"/><path class=\"axis\" d=\"M221 24H309M182 76H123M236 96H309\"/><text x=\"317\" y=\"28\">eyepiece</text><text x=\"42\" y=\"81\">objective</text><text x=\"317\" y=\"101\">stage</text>"
+  },
+  "integer": {
+    "caption": "Number line marked with the integers −2, −1, 0, 1 and 2",
+    "svg": "<path class=\"axis\" d=\"M72 76H389M381 70L389 76L381 82\"/><path class=\"plot\" d=\"M110 68v16\"/><text x=\"110\" y=\"105\" text-anchor=\"middle\">-2</text><path class=\"plot\" d=\"M170 68v16\"/><text x=\"170\" y=\"105\" text-anchor=\"middle\">-1</text><path class=\"plot\" d=\"M230 68v16\"/><text x=\"230\" y=\"105\" text-anchor=\"middle\">0</text><path class=\"plot\" d=\"M290 68v16\"/><text x=\"290\" y=\"105\" text-anchor=\"middle\">1</text><path class=\"plot\" d=\"M350 68v16\"/><text x=\"350\" y=\"105\" text-anchor=\"middle\">2</text>"
+  }
+}

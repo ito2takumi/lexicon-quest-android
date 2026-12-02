@@ -21,6 +21,7 @@ from pathlib import Path
 import extract_legacy
 import extract_vocab
 import ipa
+import legacy_media
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = Path(__file__).resolve().parent / "vocab_src"
@@ -268,6 +269,16 @@ def build(src: str) -> tuple[dict, dict, dict]:
             entry["legacyHeadwords"] = [hw_legacy]
         if w["diagnosticIndex"] is not None:
             entry["legacyDiagnosticIndex"] = w["diagnosticIndex"]
+        # SPEC 5.8: In context sentence, flow diagram, concept figure, photo
+        ctx = w.get("context")
+        if ctx and ctx[0]:
+            entry["context"] = ctx[0]
+        if ctx and len(ctx) > 1 and ctx[1]:
+            entry["figure"] = ctx[1]
+        if (plot := legacy_media.plot_for(hw_legacy)):
+            entry["plot"] = plot
+        if (photo := legacy_media.photo_for(hw_legacy)):
+            entry["photo"] = photo
         words.append(entry)
 
     packs = []

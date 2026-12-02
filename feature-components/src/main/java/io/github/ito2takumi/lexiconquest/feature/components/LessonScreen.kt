@@ -141,6 +141,7 @@ private fun Footer(l: LessonState<Question>, q: Question, vm: LessonViewModel) {
             FeedbackTitle(checked, fg)
             if (!checked) Text("Answer: ${q.correct}", color = fg, style = MaterialTheme.typography.bodyLarge)
             Text(infoText(q), style = MaterialTheme.typography.bodyMedium)
+            WordMedia(q.example.photo, q.example.plot, null)
             PrimaryButton(
                 "Continue", onClick = vm::next,
                 color = if (checked) LqPalette.Green else LqPalette.Red,
