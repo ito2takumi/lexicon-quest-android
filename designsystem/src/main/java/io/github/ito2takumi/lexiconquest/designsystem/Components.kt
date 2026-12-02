@@ -7,6 +7,7 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
@@ -58,7 +59,8 @@ fun RaisedSurface(
     Box(modifier) {
         // Bottom edge: the same shape as the content, shifted down by edge
         Box(Modifier.matchParentSize().padding(top = edge).clip(Shape).background(edgeColor))
-        val base = Modifier.padding(bottom = edge).offset(y = drop).fillMaxWidth().clip(Shape).background(color)
+        // fillMaxSize: fills a fixed-size box (e.g. the icon square). With unbounded height it only spans the content height
+        val base = Modifier.padding(bottom = edge).offset(y = drop).fillMaxSize().clip(Shape).background(color)
             .let { if (borderColor != null) it.border(2.dp, borderColor, Shape) else it }
             .let {
                 if (onClick != null) {
