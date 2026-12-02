@@ -2,6 +2,7 @@ package io.github.ito2takumi.lexiconquest.pronunciation
 
 import io.github.ito2takumi.lexiconquest.pronunciation.db.AttemptEntity
 import io.github.ito2takumi.lexiconquest.pronunciation.db.PhonemeResultEntity
+import io.github.ito2takumi.lexiconquest.pronunciation.db.PracticeItemEntity
 import io.github.ito2takumi.lexiconquest.pronunciation.db.PronSettingEntity
 import io.github.ito2takumi.lexiconquest.pronunciation.db.PronunciationDao
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -50,6 +51,30 @@ class PronunciationStore(
         },
     )
 
+    /** Practice items (words got wrong) for phoneme practice (SPEC 7.5) */
+    suspend fun practiceItems(): List<PracticeItem> = dao.practiceItems().map { it.toItem() }
+
+    /** Words already offered in phoneme practice, to prefer new ones (SPEC 7.5.1) */
+    suspend fun drilledWords(): Set<String> = dao.referenceTexts(KIND_DRILL).map { it.lowercase() }.toSet()
+
+    /** Track the recent mistakes of a weak phoneme as practice items, unless already tracked (SPEC 7.5.1) */
+    suspend fun seedMistakes(stat: PhonemeStat) {
+        for (e in stat.recentErrors) {
+            if (dao.practiceItem(e.word) == null) {
+                dao.putPracticeItem(PracticeItem(e.word, stat.arpabet, 0, ItemState.LEARNING, 0, now()).toEntity())
+            }
+        }
+    }
+
+    /** Apply one scored practice try (SPEC 7.5). Returns the item after it, or null when it is not tracked */
+    suspend fun applyPractice(word: String, arpabet: String, score: Double): PracticeItem? {
+        val key = word.lowercase()
+        val before = dao.practiceItem(key)?.toItem()
+        val after = Mastery.apply(before, key, before?.arpabet ?: arpabet, score, now())
+        if (after != null) dao.putPracticeItem(after.toEntity())
+        return after
+    }
+
     suspend fun setResetDay(day: Int) {
         dao.putSetting(PronSettingEntity(KEY_RESET_DAY, Usage.clampResetDay(day).toString()))
     }
@@ -78,6 +103,13 @@ class PronunciationStore(
     companion object {
         const val KIND_WORD = "word"
         const val KIND_PASSAGE = "passage"
+        const val KIND_DRILL = "drill"
+
+        private fun PracticeItemEntity.toItem() =
+            PracticeItem(word, arpabet, passes, ItemState.valueOf(state.uppercase()), dueAt, updatedAt)
+
+        private fun PracticeItem.toEntity() =
+            PracticeItemEntity(word, arpabet, passes, state.name.lowercase(), dueAt, updatedAt)
         private const val KEY_RESET_DAY = "quotaResetDay"
 
         /** Phoneme rows of one result. Inserted words (not in the reference text) are skipped */

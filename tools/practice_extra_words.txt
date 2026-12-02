@@ -1,0 +1,40 @@
+# Everyday words added to the phoneme-practice word list so that minimal pairs exist (SPEC 7.5.1).
+# One word per line. Lines starting with # are comments. Every word must be in CMUdict.
+
+# IH - IY
+ship sheep sit seat live leave fill feel hit heat bit beat chip cheap still steal fit feet slip sleep
+rich reach pick peak will wheel list least
+
+# R - L
+right light read lead road load rock lock rice lice red led grass glass fry fly pray play crime climb
+arrive alive collect correct wrong long berry belly rake lake room loom free flee grow glow
+
+# TH - S
+think sink thick sick thing sing thumb sum path pass mouth mouse faith face worth worse thank sank theme seem
+
+# DH - Z
+breathe breeze clothing closing bathe bays
+
+# V - B
+very vote boat vest best van ban curve curb vet bet
+
+# F - HH
+food hood fall hall fat hat heel fold hold fair hair fear hear fire hire
+
+# AE - AH
+cat cut bag bug cap cup ran run hut match much bat but lack luck fan fun track truck
+
+# AE - EH
+bad bed man men pan pen sad said sand send gas guess
+
+# UH - UW
+full fool pull pool look luke soot suit
+
+# ER - AA
+bird bard heard hard firm farm hurt heart burn barn stir star fur far
+
+# SH - S
+she see sheet shell sell shine sign sock shock sort short save shave sip same shame mesh mess
+
+# OW - AO
+coat caught bought low law so saw bowl ball woke walk row raw

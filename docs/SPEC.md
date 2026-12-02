@@ -450,9 +450,10 @@ azure.speech.region=<リージョン。例: japaneast>
   - 「月」は Azure の請求の区切り日で区切る。区切り日(1〜28、既定 1)は発音画面で設定できる。期間は「直近の区切り日(その日を含む)から次の区切り日の前日まで」。日付は端末のローカル日付。
 
 ### 7.2.1 保存(発音専用の Room、`pronunciation.db`)
-- `Attempt`: id、at(エポックミリ秒)、referenceText、kind(`word` / `passage`)、recordedSec、scored(採点できたか)、pronScore、accuracy
+- `Attempt`: id、at(エポックミリ秒)、referenceText、kind(`word` / `passage` / `drill`)、recordedSec、scored(採点できたか)、pronScore、accuracy
 - `PhonemeResult`: attemptId、word(参照テキスト中の語、小文字)、index(語の中の位置、0始まり)、azure(Azure の記号)、arpabet(7.3 の対応。表にない記号なら空)、accuracy、heard(N-best の1位が期待の音素と違うときのその記号。同じなら空)、at
 - `PronSetting`: key、value(区切り日など)
+- `PracticeItem`(DB 版2で追加): word(主キー、小文字)、arpabet(対象の音素)、passes(合格回数)、state(`learning` / `check7` / `check30` / `done`)、dueAt(再確認の期限。エポックミリ秒。練習中は 0)、updatedAt
 - 他のDBとは共有しない。バックアップ(8.4)の対象外(必要になれば別途仕様を追加する)。
 
 ### 7.2.2 無音の切り取り(端末内)
@@ -506,7 +507,14 @@ CMUdict(ARPAbet)と Azure の IPA 出力を対応づける表を `tools/` と `p
 - 出題: 弱点の音素を含む語を CMUdict(同梱の一部)から選ぶ。同じ音素でも位置(語頭・語中・語末)を変えて出す。混同先がある場合は、対になる語(最小対立)も出題する。
 - 習得(クリア)条件: 練習対象の**その間違えた単語**で、語の厳しい点が **90点以上を通算2回**(連続を要求しない。設定値 `requiredPasses = 2`、`consecutive = false`)。
 - 習得後: 7日後と30日後に再確認し、90点未満なら弱点に戻す。
-- 段階: 単語単体 → 短い句 → 練習文(7.4-1)で確認。
+- 段階: 単語単体 → 短い句 → 練習文(7.4-1)で確認。(現在は単語単体のみ。短い句は未実装)
+
+### 7.5.1 音素練習の出題(7.4-3)
+- 出題する語の一覧 `pronunciation/src/main/assets/practice_words.json` は `tools/build_practice_words.py` が作る。元は、Vocabulary Lab の見出し語、Word Components の例語、練習文の語、`tools/practice_extra_words.txt`(最小対立のための日常語。手書き)。1語で、英字だけで、CMUdict にあるものに限る。各語の音素(ARPAbet、強勢の数字なし)を持つ。発音モジュールの独立(7.1)のため、他のモジュールの assets を実行時には読まない。
+- 紛らわしい音の組(日本語話者向け、手書き): IH–IY、R–L、TH–S、DH–Z、V–B、F–HH、AE–AH、AE–EH、UH–UW、ER–AA、SH–S、OW–AO。最小対立(1つの音素だけが違う語の組)は、この組について一覧の中から tools が探して `practice_words.json` に入れる。
+- 1回分(セット)の作り方: 対象の音素は弱点のうち最も点の低いもの(画面で他の弱点に切り替えられる)。並びは、① 再確認の期限が来た語(音素を問わず、3語まで) → ② 対象の音素の練習中の語(3語まで) → ③ 対象の音素を語頭・語中・語末に含む語を1語ずつ(未出題のものから無作為) → ④ 最小対立の組1つ(よく聞き間違える相手の音との組を優先)。重複を除いて最大8語。
+- 練習中の語(その間違えた単語): 音素練習で語の厳しい点が90未満だった語と、弱点一覧の「最近の誤り」の語。厳しい点90以上で1回の合格。通算2回で習得とし、7日後に再確認、合格なら30日後に再確認、合格で完了。再確認で90未満なら練習中に戻し、合格回数を0にする。
+- 音素練習の採点も Attempt(kind `drill`)と PhonemeResult に保存する(弱点の計算と録音時間に含む)。
 
 ### 7.6 練習文の選び方
 - 弱点の音素(7.5)を多く含む練習文を優先して出す(`phonemeCoverage` の弱点の音素の合計が多い順)。同じなら採点回数の少ないものを、それも同じならファイルの順に。

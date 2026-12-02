@@ -1,6 +1,7 @@
 package io.github.ito2takumi.lexiconquest.pronunciation.db
 
 import android.content.Context
+import androidx.room.AutoMigration
 import androidx.room.Dao
 import androidx.room.Database
 import androidx.room.Entity
@@ -48,6 +49,18 @@ data class PhonemeResultEntity(
 
 data class TextCount(val referenceText: String, val n: Int)
 
+/** A word the learner got wrong in phoneme practice, and its mastery progress (SPEC 7.2.1, 7.5) */
+@Entity(tableName = "practice_item")
+data class PracticeItemEntity(
+    @PrimaryKey val word: String,
+    val arpabet: String,
+    val passes: Int,
+    /** learning / check7 / check30 / done */
+    val state: String,
+    val dueAt: Long,
+    val updatedAt: Long,
+)
+
 @Entity(tableName = "pron_setting")
 data class PronSettingEntity(@PrimaryKey val key: String, val value: String)
 
@@ -75,6 +88,18 @@ interface PronunciationDao {
     @Query("SELECT * FROM phoneme_result WHERE arpabet = :arpabet ORDER BY at DESC, id DESC LIMIT :limit")
     suspend fun latestPhonemes(arpabet: String, limit: Int): List<PhonemeResultEntity>
 
+    @Query("SELECT * FROM practice_item")
+    suspend fun practiceItems(): List<PracticeItemEntity>
+
+    @Query("SELECT * FROM practice_item WHERE word = :word")
+    suspend fun practiceItem(word: String): PracticeItemEntity?
+
+    @Upsert
+    suspend fun putPracticeItem(item: PracticeItemEntity)
+
+    @Query("SELECT DISTINCT referenceText FROM attempt WHERE kind = :kind")
+    suspend fun referenceTexts(kind: String): List<String>
+
     @Query("SELECT value FROM pron_setting WHERE `key` = :key")
     fun setting(key: String): Flow<String?>
 
@@ -86,11 +111,13 @@ interface PronunciationDao {
  * The pronunciation module's own database (SPEC 7.1). Shares nothing with the app's database.
  * Version history:
  *  1: Attempt, PhonemeResult, PronSetting
+ *  2: + PracticeItem (phoneme practice, added by auto-migration)
  */
 @Database(
-    entities = [AttemptEntity::class, PhonemeResultEntity::class, PronSettingEntity::class],
-    version = 1,
+    entities = [AttemptEntity::class, PhonemeResultEntity::class, PronSettingEntity::class, PracticeItemEntity::class],
+    version = 2,
     exportSchema = true,
+    autoMigrations = [AutoMigration(from = 1, to = 2)],
 )
 abstract class PronunciationDatabase : RoomDatabase() {
     abstract fun dao(): PronunciationDao
