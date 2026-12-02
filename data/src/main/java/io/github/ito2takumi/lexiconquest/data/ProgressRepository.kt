@@ -26,6 +26,8 @@ data class ProgressSnapshot(
     val unitCompletions: Map<String, Int>,
     val passedCheckpoints: Set<Int>,
     val reviews: Map<String, ReviewState>,
+    val theme: String = "meadow",
+    val avatar: String = "whale",
 )
 
 /** What a completed lesson gave, for the result screen. */
@@ -56,10 +58,21 @@ class ProgressRepository(private val db: AppDatabase, private val today: Today =
             unitCompletions = units.associate { it.unitId to it.completions },
             passedCheckpoints = cps.filter { it.passed }.map { it.level }.toSet(),
             reviews = reviews.associate { it.key to ReviewState(it.exposedDay, it.stage, it.dueDay) },
+            theme = s.theme,
+            avatar = s.avatar,
         )
     }
 
     fun today(): Int = today.day()
+
+    /** Change the theme (SPEC 6.5). Whether it is unlocked is checked by the caller (the screen) */
+    suspend fun setTheme(id: String) = db.withTransaction {
+        dao.upsertStats((dao.getStats() ?: UserStatsEntity()).copy(theme = id))
+    }
+
+    suspend fun setAvatar(id: String) = db.withTransaction {
+        dao.upsertStats((dao.getStats() ?: UserStatsEntity()).copy(avatar = id))
+    }
 
     /** Apply the review change caused by answering a question. */
     suspend fun applyReviewEffect(effect: ReviewEffect) {
