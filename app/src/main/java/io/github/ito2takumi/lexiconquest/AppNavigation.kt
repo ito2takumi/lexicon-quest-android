@@ -24,6 +24,10 @@ import io.github.ito2takumi.lexiconquest.feature.components.GlossaryViewModel
 import io.github.ito2takumi.lexiconquest.feature.components.LessonRequest
 import io.github.ito2takumi.lexiconquest.feature.components.LessonScreen
 import io.github.ito2takumi.lexiconquest.feature.components.LessonViewModel
+import io.github.ito2takumi.lexiconquest.feature.rewards.BackupScreen
+import io.github.ito2takumi.lexiconquest.feature.rewards.BackupViewModel
+import io.github.ito2takumi.lexiconquest.feature.rewards.RewardsScreen
+import io.github.ito2takumi.lexiconquest.feature.rewards.RewardsViewModel
 import io.github.ito2takumi.lexiconquest.feature.vocab.DiagnosticImportScreen
 import io.github.ito2takumi.lexiconquest.feature.vocab.DiagnosticImportViewModel
 import io.github.ito2takumi.lexiconquest.feature.vocab.PackScreen
@@ -53,6 +57,8 @@ sealed interface Route {
     data object WordBank : Route
     data object Diagnostic : Route
     data object Licenses : Route
+    data object Rewards : Route
+    data object Backup : Route
 }
 
 @Composable
@@ -78,10 +84,12 @@ fun AppNavigation(container: AppContainer) {
                     progress = container.progress,
                     onOpenComponents = { push(Route.Components) },
                     onOpenVocab = { push(Route.Vocab) },
+                    onOpenRewards = { push(Route.Rewards) },
+                    onOpenBackup = { push(Route.Backup) },
                     onOpenLicenses = { push(Route.Licenses) },
                 )
                 Route.Components -> Column {
-                    HubHeader(container.progress, onTitleClick = { pop() })
+                    HubHeader(container.progress, onTitleClick = { pop() }, onRewards = { push(Route.Rewards) })
                     ComponentsHomeScreen(
                         viewModel = viewModel(
                             key = "components",
@@ -108,7 +116,7 @@ fun AppNavigation(container: AppContainer) {
                     onOpenGlossary = { push(Route.Glossary) },
                 )
                 Route.Vocab -> Column {
-                    HubHeader(container.progress, onTitleClick = { pop() })
+                    HubHeader(container.progress, onTitleClick = { pop() }, onRewards = { push(Route.Rewards) })
                     VocabHomeScreen(
                         viewModel = vocabHome,
                         onOpenPack = { push(Route.VocabPack(it)) },
@@ -150,6 +158,14 @@ fun AppNavigation(container: AppContainer) {
                     onBack = { pop() },
                 )
                 Route.Licenses -> LicensesScreen(container.content, onBack = { pop() })
+                Route.Rewards -> RewardsScreen(
+                    viewModel = viewModel(key = "rewards", factory = RewardsViewModel.factory(container.progress)),
+                    onBack = { pop() },
+                )
+                Route.Backup -> BackupScreen(
+                    viewModel = viewModel(key = "backup", factory = BackupViewModel.factory(container.content, container.backup)),
+                    onBack = { pop() },
+                )
             }
         }
     }

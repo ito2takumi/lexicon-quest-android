@@ -99,7 +99,7 @@ fun GlossaryScreen(viewModel: GlossaryViewModel, onBack: () -> Unit, modifier: M
                                 .background(LqTheme.colors.surfaceRaised).padding(12.dp),
                         ) {
                             Row {
-                                Text(el.label, fontWeight = FontWeight.ExtraBold, color = LqPalette.GreenDark)
+                                Text(el.label, fontWeight = FontWeight.ExtraBold, color = LqTheme.colors.accentDark)
                                 Text("  ${el.meaning}")
                             }
                             Text(

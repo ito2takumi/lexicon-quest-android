@@ -78,8 +78,8 @@ fun PrimaryButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     enabled: Boolean = true,
-    color: Color = LqPalette.Green,
-    edgeColor: Color = LqPalette.GreenDark,
+    color: Color = LqTheme.colors.accent,
+    edgeColor: Color = LqTheme.colors.accentDark,
 ) {
     val c = if (enabled) color else LqTheme.colors.border
     val e = if (enabled) edgeColor else LqTheme.colors.border.copy(alpha = 0.6f)
@@ -131,7 +131,7 @@ fun OptionButton(text: String, state: OptionState, onClick: () -> Unit, modifier
 
 /** Progress bar. */
 @Composable
-fun LqProgressBar(fraction: Float, modifier: Modifier = Modifier, color: Color = LqPalette.Green) {
+fun LqProgressBar(fraction: Float, modifier: Modifier = Modifier, color: Color = LqTheme.colors.accent) {
     Box(modifier.height(16.dp).clip(RoundedCornerShape(8.dp)).background(LqTheme.colors.border)) {
         Box(
             Modifier.fillMaxWidth(fraction.coerceIn(0f, 1f)).height(16.dp)
@@ -235,5 +235,28 @@ fun IconValue(icon: LqIcon, value: String, color: Color, description: String, mo
         LqIconImage(icon, null, tint = color, size = 20.dp)
         androidx.compose.foundation.layout.Spacer(Modifier.width(3.dp))
         Text(value, color = color, style = MaterialTheme.typography.titleMedium)
+    }
+}
+
+/** Avatar drawable for each ID (SPEC 6.5). Unknown IDs use whale */
+fun avatarRes(id: String): Int = when (id) {
+    "dolphin" -> R.drawable.avatar_dolphin
+    "owl" -> R.drawable.avatar_owl
+    "fox" -> R.drawable.avatar_fox
+    "dragon" -> R.drawable.avatar_dragon
+    "eagle" -> R.drawable.avatar_eagle
+    "butterfly" -> R.drawable.avatar_butterfly
+    else -> R.drawable.avatar_whale
+}
+
+/** Avatar: a white silhouette on a circle of the main color. Locked avatars are gray */
+@Composable
+fun Avatar(id: String, modifier: Modifier = Modifier, size: androidx.compose.ui.unit.Dp = 40.dp, locked: Boolean = false) {
+    val bg = if (locked) LqTheme.colors.border else LqTheme.colors.accent
+    Box(modifier.size(size).clip(androidx.compose.foundation.shape.CircleShape).background(bg), contentAlignment = Alignment.Center) {
+        androidx.compose.material3.Icon(
+            androidx.compose.ui.res.painterResource(avatarRes(id)), contentDescription = "Avatar: $id",
+            tint = if (locked) LqTheme.colors.muted else Color.White, modifier = Modifier.size(size * 0.68f),
+        )
     }
 }

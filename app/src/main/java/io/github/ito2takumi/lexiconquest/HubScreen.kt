@@ -28,6 +28,7 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import io.github.ito2takumi.lexiconquest.core.rewards.Streak
 import io.github.ito2takumi.lexiconquest.data.ProgressRepository
+import io.github.ito2takumi.lexiconquest.designsystem.Avatar
 import io.github.ito2takumi.lexiconquest.designsystem.IconValue
 import io.github.ito2takumi.lexiconquest.designsystem.LqIcon
 import io.github.ito2takumi.lexiconquest.designsystem.LqIconImage
@@ -47,7 +48,7 @@ fun AppMark(size: androidx.compose.ui.unit.Dp = 32.dp) {
 
 /** Header: app mark and name + streak + XP (SPEC 6.1). The Rewards screen comes in milestone 4 */
 @Composable
-fun HubHeader(progress: ProgressRepository, onTitleClick: () -> Unit) {
+fun HubHeader(progress: ProgressRepository, onTitleClick: () -> Unit, onRewards: () -> Unit) {
     val snap by progress.progress.collectAsStateWithLifecycle(initialValue = null)
     val streak = snap?.let { Streak.display(it.streak, progress.today()) } ?: 0
     Row(
@@ -57,19 +58,31 @@ fun HubHeader(progress: ProgressRepository, onTitleClick: () -> Unit) {
         Row(Modifier.weight(1f).clickable(onClick = onTitleClick), verticalAlignment = Alignment.CenterVertically) {
             AppMark()
             Spacer(Modifier.width(10.dp))
-            Text("Lexicon Quest", style = MaterialTheme.typography.titleLarge, color = LqPalette.GreenDark)
+            Text("Lexicon Quest", style = MaterialTheme.typography.titleLarge, color = LqTheme.colors.accentDark)
         }
-        IconValue(LqIcon.Streak, "$streak", LqPalette.Orange, "Streak")
-        Spacer(Modifier.width(14.dp))
-        IconValue(LqIcon.Xp, "${snap?.xp ?: 0}", LqPalette.YellowDark, "XP")
+        // Tap streak, XP or the avatar to open Rewards (SPEC 6.1)
+        Row(Modifier.clickable(onClick = onRewards), verticalAlignment = Alignment.CenterVertically) {
+            IconValue(LqIcon.Streak, "$streak", LqPalette.Orange, "Streak")
+            Spacer(Modifier.width(12.dp))
+            IconValue(LqIcon.Xp, "${snap?.xp ?: 0}", LqPalette.YellowDark, "XP")
+            Spacer(Modifier.width(12.dp))
+            Avatar(snap?.avatar ?: "whale", size = 34.dp)
+        }
     }
 }
 
 /** Home: module cards (SPEC 6.1). Modules other than Word Components and Vocabulary Lab come in later milestones. */
 @Composable
-fun HubScreen(progress: ProgressRepository, onOpenComponents: () -> Unit, onOpenVocab: () -> Unit, onOpenLicenses: () -> Unit) {
+fun HubScreen(
+    progress: ProgressRepository,
+    onOpenComponents: () -> Unit,
+    onOpenVocab: () -> Unit,
+    onOpenRewards: () -> Unit,
+    onOpenBackup: () -> Unit,
+    onOpenLicenses: () -> Unit,
+) {
     Column(Modifier.fillMaxSize()) {
-        HubHeader(progress, onTitleClick = {})
+        HubHeader(progress, onTitleClick = {}, onRewards = onOpenRewards)
         Column(
             Modifier.verticalScroll(rememberScrollState()).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
@@ -80,8 +93,10 @@ fun HubScreen(progress: ProgressRepository, onOpenComponents: () -> Unit, onOpen
                 onOpenVocab, iconColor = LqPalette.Blue, iconEdge = LqPalette.BlueDark)
             LqTile(TileBadge.Symbol(LqIcon.Pronunciation), "Pronunciation", "Coming in milestone 5", {},
                 iconColor = LqPalette.Red, iconEdge = LqPalette.RedDark, enabled = false)
-            LqTile(TileBadge.Symbol(LqIcon.Rewards), "Rewards", "Coming in milestone 4", {},
-                iconColor = LqPalette.Gold, iconEdge = LqPalette.GoldDark, enabled = false)
+            LqTile(TileBadge.Symbol(LqIcon.Rewards), "Rewards", "Rank, themes, avatars and streak", onOpenRewards,
+                iconColor = LqPalette.Gold, iconEdge = LqPalette.GoldDark)
+            LqTile(TileBadge.Symbol(LqIcon.Backup), "Backup & transfer", "Save a backup, restore, or carry over from the Web version",
+                onOpenBackup, iconColor = LqPalette.Teal, iconEdge = LqPalette.TealDark)
             TextButton(onClick = onOpenLicenses) { Text("Licenses", color = LqTheme.colors.muted) }
         }
     }

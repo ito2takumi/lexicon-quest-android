@@ -94,14 +94,21 @@ private val LqTypography = Typography().let { t ->
     )
 }
 
+/**
+ * App theme. [accent] / [accentDark] are the main color chosen in Rewards (SPEC 6.5).
+ * Main buttons, progress bars and headings use the main color. Correct/wrong colors and kind colors do not change.
+ */
 @Composable
-fun LexiconQuestTheme(darkTheme: Boolean = isSystemInDarkTheme(), content: @Composable () -> Unit) {
-    CompositionLocalProvider(LocalLqColors provides if (darkTheme) DarkLq else LightLq) {
-        MaterialTheme(
-            colorScheme = if (darkTheme) DarkScheme else LightScheme,
-            typography = LqTypography,
-            content = content,
-        )
+fun LexiconQuestTheme(
+    accent: Color = LqPalette.Green,
+    accentDark: Color = LqPalette.GreenDark,
+    darkTheme: Boolean = isSystemInDarkTheme(),
+    content: @Composable () -> Unit,
+) {
+    val lq = (if (darkTheme) DarkLq else LightLq).copy(accent = accent, accentDark = accentDark)
+    val scheme = (if (darkTheme) DarkScheme else LightScheme).copy(primary = accent)
+    CompositionLocalProvider(LocalLqColors provides lq) {
+        MaterialTheme(colorScheme = scheme, typography = LqTypography, content = content)
     }
 }
 

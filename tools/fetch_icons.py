@@ -30,7 +30,7 @@ ICONS = {
     "task_alt": False, "celebration": True,
     # Actions and sections
     "close": False, "arrow_back": False, "history": False, "library_books": True, "quiz": True,
-    "bookmarks": True, "target": False, "replay": False, "info": True, "list": False,
+    "bookmarks": True, "target": False, "replay": False, "info": True, "list": False, "backup": True,
 }
 
 

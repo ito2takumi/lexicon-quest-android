@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Avatar "eagle" (self-made silhouette, SPEC 6.5). Single color; eyes are holes (evenOdd). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M12,6.5 C10.6,6.5 9.4,7.4 9.2,8.8 L1.5,6.5 L4.6,11 L9,11.6 L10.2,16.4 L12,20.5 L13.8,16.4 L15,11.6 L19.4,11 L22.5,6.5 L14.8,8.8 C14.6,7.4 13.4,6.5 12,6.5 Z" />
+</vector>

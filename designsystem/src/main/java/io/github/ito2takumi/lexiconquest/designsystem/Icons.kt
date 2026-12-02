@@ -49,6 +49,7 @@ enum class LqIcon(@param:DrawableRes val res: Int) {
     Retry(R.drawable.ic_replay),
     Info(R.drawable.ic_info),
     List(R.drawable.ic_list),
+    Backup(R.drawable.ic_backup),
 }
 
 @Composable

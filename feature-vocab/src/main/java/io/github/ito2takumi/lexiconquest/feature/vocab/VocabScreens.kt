@@ -203,7 +203,7 @@ fun WordCard(word: VocabWord, modifier: Modifier = Modifier, stage: Int? = null)
         verticalArrangement = Arrangement.spacedBy(4.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(word.headword, style = MaterialTheme.typography.titleLarge, color = LqPalette.GreenDark)
+            Text(word.headword, style = MaterialTheme.typography.titleLarge, color = LqTheme.colors.accentDark)
             word.ipa?.let { Text("  /$it/", color = lq.muted) }
             Text("  ${word.pos}", color = lq.muted, style = MaterialTheme.typography.labelMedium)
         }

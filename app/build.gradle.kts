@@ -66,6 +66,7 @@ dependencies {
   implementation(project(":designsystem"))
   implementation(project(":feature-components"))
   implementation(project(":feature-vocab"))
+  implementation(project(":feature-rewards"))
   implementation(libs.androidx.lifecycle.viewmodel.compose)
   implementation(libs.androidx.lifecycle.runtime.compose)
 

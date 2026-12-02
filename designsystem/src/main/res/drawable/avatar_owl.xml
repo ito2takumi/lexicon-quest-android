@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Avatar "owl" (self-made silhouette, SPEC 6.5). Single color; eyes are holes (evenOdd). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FF000000"
+        android:fillType="evenOdd"
+        android:pathData="M5.5,3.5 L9,7 L15,7 L18.5,3.5 L18.5,14 C18.5,18.2 15.6,21 12,21 C8.4,21 5.5,18.2 5.5,14 Z M7.4,11 a2.1,2.1 0 1,0 4.2,0 a2.1,2.1 0 1,0 -4.2,0 Z M12.4,11 a2.1,2.1 0 1,0 4.2,0 a2.1,2.1 0 1,0 -4.2,0 Z M11,14 L13,14 L12,16 Z" />
+</vector>

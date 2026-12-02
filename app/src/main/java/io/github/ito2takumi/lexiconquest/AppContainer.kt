@@ -1,6 +1,8 @@
 package io.github.ito2takumi.lexiconquest
 
 import android.content.Context
+import java.io.File
+import io.github.ito2takumi.lexiconquest.data.BackupRepository
 import io.github.ito2takumi.lexiconquest.data.ContentRepository
 import io.github.ito2takumi.lexiconquest.data.ProgressRepository
 import io.github.ito2takumi.lexiconquest.data.VocabRepository
@@ -14,4 +16,5 @@ class AppContainer(context: Context) {
     val progress by lazy { ProgressRepository(db) }
     val vocab by lazy { VocabRepository(db) }
     val vocabDeps by lazy { VocabDeps(content, progress, vocab) }
+    val backup by lazy { BackupRepository(db, File(context.filesDir, "backups")) }
 }
