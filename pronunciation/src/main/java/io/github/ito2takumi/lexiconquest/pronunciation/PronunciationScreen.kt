@@ -104,7 +104,8 @@ class PronunciationViewModel(
                 if (e.countsTowardLimit) store.saveUnscored(ref, PronunciationStore.KIND_WORD, e.recordedSec)
                 PracticeState.Error(e.kind, e.message ?: "")
             } catch (e: Exception) {
-                PracticeState.Error(AssessmentException.Kind.OTHER, e.message ?: e.toString())
+                android.util.Log.w("LQPron", "Scoring failed", e)
+                PracticeState.Error(AssessmentException.Kind.OTHER, e.toString())
             }
         }
     }

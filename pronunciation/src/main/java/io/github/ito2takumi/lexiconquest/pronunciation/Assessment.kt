@@ -72,9 +72,10 @@ class PronunciationAssessor(private val config: AzureConfig) {
             setProperty(PropertyId.Speech_SegmentationSilenceTimeoutMs, "1500")
         }
         val push = AudioInputStream.createPushStream() // default format: 16 kHz, 16-bit, mono PCM
+        // The stream must be attached before it is closed; closing marks the end of the audio
+        val audio = AudioConfig.fromStreamInput(push)
         push.write(toLittleEndian(pcm))
         push.close()
-        val audio = AudioConfig.fromStreamInput(push)
         val recognizer = SpeechRecognizer(speechConfig, audio)
         val pa = PronunciationAssessmentConfig(
             referenceText,
@@ -97,7 +98,10 @@ class PronunciationAssessor(private val config: AzureConfig) {
                     throw AssessmentException(AssessmentException.Kind.NO_SPEECH, "No speech was recognized", recorded)
                 ResultReason.Canceled -> {
                     val d = CancellationDetails.fromResult(result)
-                    throw AssessmentException(kindOf(d.errorCode), d.errorDetails ?: d.reason.toString(), recorded)
+                    // Reason and code are shown even when Azure gives no details (never the key)
+                    val why = "${d.reason} / ${d.errorCode}" + (d.errorDetails?.takeIf { it.isNotBlank() }?.let { ": $it" } ?: "")
+                    android.util.Log.w("LQPron", "Canceled: $why (sent ${"%.2f".format(recorded)} s)")
+                    throw AssessmentException(kindOf(d.errorCode), why, recorded)
                 }
                 else -> throw AssessmentException(AssessmentException.Kind.OTHER, result.reason.toString(), recorded)
             }
