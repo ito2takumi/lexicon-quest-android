@@ -3,4 +3,11 @@
     <!-- Pronunciation scoring (SPEC 7): microphone input and sending to Azure. Audio is not saved -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- The model pronunciation uses the device's text-to-speech engine (SPEC 7.4-3) -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
 </manifest>

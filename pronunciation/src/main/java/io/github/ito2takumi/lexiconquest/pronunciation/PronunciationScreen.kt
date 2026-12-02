@@ -64,6 +64,8 @@ import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.async
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
@@ -90,7 +92,48 @@ class PronunciationViewModel(
     private val store: PronunciationStore,
     private val loadPassages: () -> List<Passage>,
     private val loadPracticeWords: () -> PracticeWordList,
+    makeModelVoice: () -> ModelVoice,
 ) : ViewModel() {
+    // Playback (SPEC 7.4-3): the last practice recording is kept in memory only, until the next word
+    private val player = PcmPlayer()
+    private val modelVoice: ModelVoice by lazy(makeModelVoice)
+    private var lastRecording: ShortArray? = null
+    private val _hasRecording = MutableStateFlow(false)
+    val hasRecording: StateFlow<Boolean> = _hasRecording.asStateFlow()
+    private val _notice = MutableStateFlow<String?>(null)
+    val notice: StateFlow<String?> = _notice.asStateFlow()
+
+    private fun forgetRecording() {
+        player.stop()
+        if (_mode.value == PracticeMode.DRILL || lastRecording != null) runCatching { modelVoice.stop() }
+        lastRecording = null
+        _hasRecording.value = false
+        _notice.value = null
+    }
+
+    /** "My voice": play the last recording again */
+    fun playMine() {
+        val pcm = lastRecording ?: return
+        modelVoice.stop()
+        viewModelScope.launch { player.play(pcm) }
+    }
+
+    /** "Model": the word read by the device's text-to-speech */
+    fun playModel() {
+        val card = _drillCards.value?.getOrNull(_drillIndex.value) ?: return
+        player.stop()
+        _notice.value = when (modelVoice.ready) {
+            null -> "The voice is still starting. Try again in a moment."
+            false -> "No US English voice found. Install one in the phone's text-to-speech settings."
+            true -> if (modelVoice.speak(card.word.word)) null else "Could not play the model voice."
+        }
+    }
+
+    override fun onCleared() {
+        player.stop()
+        runCatching { modelVoice.shutdown() }
+    }
+
     private val _state = MutableStateFlow<PracticeState>(PracticeState.Idle)
     val state: StateFlow<PracticeState> = _state.asStateFlow()
 
@@ -153,7 +196,12 @@ class PronunciationViewModel(
         _mode.value = m
         _state.value = PracticeState.Idle
         if (m == PracticeMode.WEAK) viewModelScope.launch { refreshStats() }
-        if (m == PracticeMode.DRILL) startDrill(_drillTarget.value)
+        if (m == PracticeMode.DRILL) {
+            modelVoice // start the engine early so that Model is ready after the first try
+            startDrill(_drillTarget.value)
+        } else {
+            forgetRecording()
+        }
     }
 
     /** The sound to practice, chosen on the weak-sound list */
@@ -179,6 +227,7 @@ class PronunciationViewModel(
         if (busy) return
         _drillCards.value = null
         _drillOutcome.value = null
+        forgetRecording()
         _state.value = PracticeState.Idle
         viewModelScope.launch {
             val list = practiceWords ?: withContext(Dispatchers.IO) { loadPracticeWords() }.also { practiceWords = it }
@@ -197,7 +246,9 @@ class PronunciationViewModel(
     fun assessDrill() {
         val card = _drillCards.value?.getOrNull(_drillIndex.value) ?: return
         _drillOutcome.value = null
-        record(card.word.word, PronunciationStore.KIND_DRILL, SpeechTrimmer.forWord(), { pcm -> assessor.assess(card.word.word, pcm) }) { r ->
+        forgetRecording()
+        record(card.word.word, PronunciationStore.KIND_DRILL, SpeechTrimmer.forWord(), { pcm -> assessor.assess(card.word.word, pcm) },
+            playBack = true) { r ->
             val w = r.words.firstOrNull { it.errorType != "Insertion" }
             val score = if (w != null) StrictScore.word(w) else StrictScore.overall(r)
             _drillOutcome.value = DrillOutcome(score, store.applyPractice(card.word.word, card.target, score))
@@ -213,6 +264,7 @@ class PronunciationViewModel(
         } else {
             _drillIndex.value += 1
             _drillOutcome.value = null
+            forgetRecording()
             _state.value = PracticeState.Idle
         }
     }
@@ -242,6 +294,7 @@ class PronunciationViewModel(
         kind: String,
         t: SpeechTrimmer,
         score: suspend (ShortArray) -> AssessmentResult,
+        playBack: Boolean = false,
         onScored: suspend (AssessmentResult) -> Unit = {},
     ) {
         if (busy) return
@@ -259,7 +312,21 @@ class PronunciationViewModel(
                     ?: throw AssessmentException(AssessmentException.Kind.NO_SPEECH, "No speech was heard")
                 trimmer = null
                 _state.value = PracticeState.Scoring
-                val r = score(pcm)
+                val r = if (playBack) {
+                    // SPEC 7.4-3: play the recording back while it is being scored; show the result after both
+                    lastRecording = pcm
+                    _hasRecording.value = true
+                    coroutineScope {
+                        val playing = async { player.play(pcm) }
+                        try {
+                            score(pcm)
+                        } finally {
+                            playing.await()
+                        }
+                    }
+                } else {
+                    score(pcm)
+                }
                 store.saveScored(ref, kind, r)
                 onScored(r)
                 refreshStats()
@@ -287,6 +354,7 @@ class PronunciationViewModel(
                         PronunciationAssessor(config), PronunciationStore(db.dao()),
                         loadPassages = { Passages.load(app) },
                         loadPracticeWords = { PracticeWordList.load(app) },
+                        makeModelVoice = { ModelVoice(app) },
                     )
                 }
             }
@@ -318,6 +386,8 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
     val drillOutcome by viewModel.drillOutcome.collectAsStateWithLifecycle()
     val drillCard = drillCards?.getOrNull(drillIndex)
     val practiceAvailable by viewModel.practiceAvailable.collectAsStateWithLifecycle()
+    val hasRecording by viewModel.hasRecording.collectAsStateWithLifecycle()
+    val notice by viewModel.notice.collectAsStateWithLifecycle()
     var micGranted by remember {
         mutableStateOf(ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED)
     }
@@ -404,7 +474,7 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
                 }
                 PracticeState.Scoring -> Row(verticalAlignment = Alignment.CenterVertically) {
                     CircularProgressIndicator(Modifier.padding(end = 12.dp))
-                    Text("Scoring…")
+                    Text(if (mode == PracticeMode.DRILL) "Playing back your voice… scoring" else "Scoring…")
                 }
                 is PracticeState.Error -> Text(
                     when (s.kind) {
@@ -424,6 +494,19 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
                     PracticeMode.WEAK -> Unit
                     PracticeMode.DRILL -> {
                         drillOutcome?.let { DrillOutcomeView(it) }
+                        // SPEC 7.4-3: compare your own voice with the model
+                        drillCard?.let { c ->
+                            if (c.word.ipa.isNotEmpty()) {
+                                Text("Model: ${c.word.word}  /${c.word.ipa}/", style = MaterialTheme.typography.titleMedium)
+                            }
+                        }
+                        Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                            PrimaryButton("My voice", onClick = viewModel::playMine, enabled = hasRecording,
+                                modifier = Modifier.weight(1f), color = LqPalette.Blue, edgeColor = LqPalette.BlueDark)
+                            PrimaryButton("Model", onClick = viewModel::playModel, modifier = Modifier.weight(1f),
+                                color = LqPalette.Green, edgeColor = LqPalette.GreenDark)
+                        }
+                        notice?.let { Text(it, color = lq.wrongFg, style = MaterialTheme.typography.bodySmall) }
                         ResultView(s.result)
                     }
                 }
