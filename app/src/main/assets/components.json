@@ -38,6 +38,7 @@
       "level": 1,
       "kind": "p",
       "title": "Everyday Prefixes",
+      "legacyIndex": 10,
       "elementIds": [
         "el_un",
         "el_re",
@@ -56,6 +57,7 @@
       "level": 1,
       "kind": "p",
       "title": "Number & Size Prefixes",
+      "legacyIndex": 11,
       "elementIds": [
         "el_uni",
         "el_bi",
@@ -74,6 +76,7 @@
       "level": 1,
       "kind": "s",
       "title": "Everyday Suffixes",
+      "legacyIndex": 12,
       "elementIds": [
         "el_er",
         "el_ist",
@@ -92,6 +95,7 @@
       "level": 1,
       "kind": "r",
       "title": "Common Roots",
+      "legacyIndex": 13,
       "elementIds": [
         "el_port",
         "el_dict",
@@ -110,6 +114,7 @@
       "level": 2,
       "kind": "p",
       "title": "Direction & Relation Prefixes",
+      "legacyIndex": 14,
       "elementIds": [
         "el_anti",
         "el_auto",
@@ -129,6 +134,7 @@
       "level": 2,
       "kind": "s",
       "title": "Noun, Adjective & Verb Suffixes",
+      "legacyIndex": 15,
       "elementIds": [
         "el_ship",
         "el_hood",
@@ -147,6 +153,7 @@
       "level": 2,
       "kind": "r",
       "title": "Latin Roots",
+      "legacyIndex": 16,
       "elementIds": [
         "el_press",
         "el_mit",
@@ -165,6 +172,7 @@
       "level": 2,
       "kind": "r",
       "title": "Greek & Science Roots",
+      "legacyIndex": 17,
       "elementIds": [
         "el_therm",
         "el_hydro",
@@ -183,6 +191,7 @@
       "level": 3,
       "kind": "p",
       "title": "Assimilated Prefixes",
+      "legacyIndex": 18,
       "elementIds": [
         "el_ad",
         "el_in_into",
@@ -201,6 +210,7 @@
       "level": 3,
       "kind": "r",
       "title": "Frequent Latin Roots",
+      "legacyIndex": 19,
       "elementIds": [
         "el_ject",
         "el_rupt",
@@ -219,6 +229,7 @@
       "level": 3,
       "kind": "s",
       "title": "Workhorse Suffixes",
+      "legacyIndex": 21,
       "elementIds": [
         "el_ance",
         "el_ant",
@@ -238,6 +249,7 @@
       "level": 3,
       "kind": "r",
       "title": "Science & Medical Roots",
+      "legacyIndex": 20,
       "elementIds": [
         "el_gram",
         "el_neo",
@@ -256,6 +268,7 @@
       "level": 4,
       "kind": "p",
       "title": "Latin Prefixes",
+      "legacyIndex": 0,
       "elementIds": [
         "el_ab",
         "el_ambi",
@@ -273,6 +286,7 @@
       "level": 4,
       "kind": "p",
       "title": "Greek Prefixes",
+      "legacyIndex": 1,
       "elementIds": [
         "el_a",
         "el_cata",
@@ -291,6 +305,7 @@
       "level": 4,
       "kind": "r",
       "title": "Latin Roots I",
+      "legacyIndex": 3,
       "elementIds": [
         "el_ambul",
         "el_anim",
@@ -309,6 +324,7 @@
       "level": 4,
       "kind": "r",
       "title": "Greek Roots I",
+      "legacyIndex": 6,
       "elementIds": [
         "el_anthrop",
         "el_arch",
@@ -328,6 +344,7 @@
       "level": 5,
       "kind": "r",
       "title": "Latin Roots II",
+      "legacyIndex": 4,
       "elementIds": [
         "el_fid",
         "el_flu",
@@ -346,6 +363,7 @@
       "level": 5,
       "kind": "r",
       "title": "Latin Roots III",
+      "legacyIndex": 5,
       "elementIds": [
         "el_sanct",
         "el_solv",
@@ -364,6 +382,7 @@
       "level": 5,
       "kind": "r",
       "title": "Greek Roots II",
+      "legacyIndex": 7,
       "elementIds": [
         "el_path",
         "el_phil",
@@ -383,6 +402,7 @@
       "level": 5,
       "kind": "o",
       "title": "Old English Elements",
+      "legacyIndex": 2,
       "elementIds": [
         "el_be",
         "el_for",
@@ -400,6 +420,7 @@
       "level": 6,
       "kind": "s",
       "title": "Adjective Suffixes",
+      "legacyIndex": 8,
       "elementIds": [
         "el_acious",
         "el_ose",
@@ -418,6 +439,7 @@
       "level": 6,
       "kind": "s",
       "title": "Noun Suffixes",
+      "legacyIndex": 9,
       "elementIds": [
         "el_cide",
         "el_archy",

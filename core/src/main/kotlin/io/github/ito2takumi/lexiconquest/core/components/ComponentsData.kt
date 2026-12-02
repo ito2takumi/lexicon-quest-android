@@ -42,6 +42,8 @@ data class ComponentUnit(
     val kind: String,
     val title: String,
     val elementIds: List<String>,
+    /** Unit number in the Web version (index into RAW). Used for carrying over progress (SPEC 8.3) */
+    val legacyIndex: Int? = null,
 )
 
 @Serializable
