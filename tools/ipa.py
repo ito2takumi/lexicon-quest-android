@@ -20,7 +20,8 @@ CMUDICT = ROOT / "third_party" / "cmudict" / "cmudict.dict"
 MANUAL = Path(__file__).resolve().parent / "ipa_manual.json"
 LEGACY = ROOT / "legacy" / "index.html"
 
-# SPEC 7.3 (R is written r for display; AH and ER depend on stress)
+# SPEC 5.7 / 7.3: IPA for display (R is written r; AH and ER depend on stress).
+# Azure returns R as ɹ; matching Azure's output uses pronunciation/.../Phonemes.kt, not this table.
 CONSONANTS = {
     "B": "b", "CH": "tʃ", "D": "d", "DH": "ð", "F": "f", "G": "ɡ", "HH": "h", "JH": "dʒ", "K": "k",
     "L": "l", "M": "m", "N": "n", "NG": "ŋ", "P": "p", "R": "r", "S": "s", "SH": "ʃ", "T": "t",
