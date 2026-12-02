@@ -1,0 +1,72 @@
+[
+ {
+  "id": "ps_001",
+  "title": "The Morning Bus",
+  "topic": "daily",
+  "genre": "narrative",
+  "text": "Every weekday morning, Laura waits for the bus at the corner near her usual coffee shop. She enjoys the quiet moment before work, watching the city slowly wake up. Today the bus was late again, so she called her brother and asked whether he could pick her up. He laughed and said he would, but only if she bought him a large cup of hot chocolate with extra cream."
+ },
+ {
+  "id": "ps_002",
+  "title": "Weekend Plans",
+  "topic": "daily",
+  "genre": "dialogue",
+  "text": "Are you free this Saturday? I thought we could visit the new garden by the river. They say the roses are beautiful this year. That sounds lovely, but I promised to help my sister move her furniture. Maybe we can go on Sunday instead? Sure, Sunday works for me. Let's meet at the station around ten, and we can have lunch at that small Thai place afterward."
+ },
+ {
+  "id": "ps_003",
+  "title": "A Simple Soup",
+  "topic": "daily",
+  "genre": "procedure",
+  "text": "To make a simple vegetable soup, first wash and chop three carrots, two potatoes, and one large onion. Heat a little oil in a deep pot and cook the onion until it turns soft and golden. At this point, add the other vegetables, pour in enough water to cover them, and season with salt and pepper. Let everything boil gently for about thirty minutes, then taste it and serve it warm."
+ },
+ {
+  "id": "ps_004",
+  "title": "A Quiet Decision",
+  "topic": "daily",
+  "genre": "narrative",
+  "text": "After years of careful thought, my neighbor made the decision to leave his job and open a small bookshop. His friends thought the idea was unusual, but the choice brought him real pleasure. Now he spends his leisure hours choosing old novels and talking with visitors. The noise of the busy office is gone, and his voice sounds calmer. He says the measure of a good life is joy, not money."
+ },
+ {
+  "id": "ps_005",
+  "title": "Why We Sleep Badly",
+  "topic": "daily",
+  "genre": "explanation",
+  "text": "Many people find it hard to fall asleep after a long day. One common reason is the bright light from phones and television screens, which tells the brain it is still daytime. Drinking coffee in the late afternoon can also keep you awake. Experts suggest a regular routine: put away your devices an hour before bed, keep the room cool and dark, and avoid heavy meals late at night."
+ },
+ {
+  "id": "ps_006",
+  "title": "Ancient Ice",
+  "topic": "science",
+  "genre": "news",
+  "text": "Scientists drilling deep into the Antarctic ice have recovered a core that may be more than one million years old. Each thin layer holds tiny bubbles of air trapped when the snow first fell. By measuring the gases inside these bubbles, researchers hope to learn how the climate changed over long periods. The team says the results could help explain why ice ages began to occur less often in the distant past."
+ },
+ {
+  "id": "ps_007",
+  "title": "Quiet Whales",
+  "topic": "science",
+  "genre": "news",
+  "text": "Marine biologists have discovered that some whales lower their voices when ships pass nearby. Using underwater microphones, the team recorded thousands of calls along a busy shipping route. When the noise from engines grew louder, the whales either called less often or switched to shorter sounds. The researchers worry that this change may make it harder for mothers to find their young, and they are asking for slower ships in the area."
+ },
+ {
+  "id": "ps_008",
+  "title": "Bacteria That Eat Plastic",
+  "topic": "science",
+  "genre": "news",
+  "text": "A group of researchers has identified bacteria that can slowly break down a common type of plastic. The tiny organisms produce a special enzyme that cuts long chains of material into smaller pieces they can use as food. The process is still too slow for everyday use, but the scientists believe they can improve it. If they succeed, the discovery could reduce the waste that fills our oceans and landfills."
+ },
+ {
+  "id": "ps_009",
+  "title": "A Faster Battery",
+  "topic": "science",
+  "genre": "news",
+  "text": "Engineers at a university laboratory have built a new kind of battery that charges in less than ten minutes. Instead of the usual liquid inside, it uses a solid layer that is less likely to catch fire. The team tested the device thousands of times and found that it kept most of its power. Car makers are showing strong interest, although the researchers caution that mass production may take several more years."
+ },
+ {
+  "id": "ps_010",
+  "title": "Vision in the Dark",
+  "topic": "science",
+  "genre": "explanation",
+  "text": "Why can cats see so well at night? A new study offers a clearer explanation of their unusual vision. Behind the retina, cats have a shiny layer that reflects light back through the eye, giving the cells a second chance to detect it. The researchers used detailed images to measure how this layer changes with age. They hope the findings will inspire better cameras for television, cars, and other everyday devices."
+ }
+]

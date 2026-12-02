@@ -271,12 +271,15 @@ azure.speech.region=<リージョン。例: japaneast>
 ### 5.4 練習文(`passages.json`)
 ```
 { "id": "ps_001", "title": "...", "text": "…約70語…", "wordCount": 68,
+  "topic": "daily|science",
   "genre": "narrative|news|dialogue|explanation|procedure",
   "phonemeCoverage": { "TH": 5, "DH": 7, ... } }   // tools が生成する
 ```
 - 約70語(65〜80語)。英語は米音を前提にし、語彙は一般的なものにする。
 - 話題は、日常の話題と科学ニュース風の話題をおよそ半々にする。文章は自作する(既存の教材を写さない)。
 - `tools/check_passage_coverage.py` が CMUdict で音素出現数を数え、`phonemeCoverage` を生成する。39音素すべてが、全練習文の合計で十分に(各音素が少なくとも10回以上)出るようにする。
+- 原文は `tools/passages_src.json`(手書き)。`tools/check_passage_coverage.py` が検査(ID の重複、語数 65〜80、全語が CMUdict にあること、音素の合計)をして、`pronunciation/src/main/assets/passages.json` を書き出す。発音モジュールの独立(7.1)のため、このファイルは発音モジュールの assets に置く。
+- `wordCount` と `phonemeCoverage` は、語を英字とアポストロフィの並びで区切って数える(ハイフンは区切り)。音素は ARPAbet の強勢の数字を除いた記号。
 
 ### 5.5 保存する状態(Room)
 - `UserStats`: xp, streak, bestStreak, lastActiveDate, freezeCount, grantedFreezeKeys, theme, avatar
