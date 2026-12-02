@@ -10,6 +10,7 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
@@ -75,8 +76,11 @@ sealed interface PracticeState {
     data class Error(val kind: AssessmentException.Kind, val message: String) : PracticeState
 }
 
-/** Word practice, passage practice (SPEC 7.4-1), the weak-sound list (7.4-2), or phoneme practice (7.4-3) */
-enum class PracticeMode { WORD, PASSAGE, WEAK, DRILL }
+/**
+ * The screens (SPEC 7.4): passage practice is the default; Practice opens the weak-sound list,
+ * and its Start button opens phoneme practice
+ */
+enum class PracticeMode { PASSAGE, WEAK, DRILL }
 
 /** The result of one phoneme-practice try: the word's strict score and the item after it (null: not tracked) */
 data class DrillOutcome(val score: Double, val item: PracticeItem?)
@@ -90,7 +94,7 @@ class PronunciationViewModel(
     private val _state = MutableStateFlow<PracticeState>(PracticeState.Idle)
     val state: StateFlow<PracticeState> = _state.asStateFlow()
 
-    private val _mode = MutableStateFlow(PracticeMode.WORD)
+    private val _mode = MutableStateFlow(PracticeMode.PASSAGE)
     val mode: StateFlow<PracticeMode> = _mode.asStateFlow()
 
     private val _passage = MutableStateFlow<Passage?>(null)
@@ -101,7 +105,17 @@ class PronunciationViewModel(
     private val _stats = MutableStateFlow<List<PhonemeStat>?>(null)
     val stats: StateFlow<List<PhonemeStat>?> = _stats.asStateFlow()
 
-    private suspend fun refreshStats(): List<PhonemeStat> = store.phonemeStats().also { _stats.value = it }
+    /** Whether Practice has anything to offer: a weak sound or a check that is due (SPEC 7.4) */
+    private val _practiceAvailable = MutableStateFlow(false)
+    val practiceAvailable: StateFlow<Boolean> = _practiceAvailable.asStateFlow()
+
+    private suspend fun refreshStats(): List<PhonemeStat> = store.phonemeStats().also { st ->
+        _stats.value = st
+        val now = System.currentTimeMillis()
+        _practiceAvailable.value = st.any { it.isWeak } || store.practiceItems().any {
+            (it.state == ItemState.CHECK7 || it.state == ItemState.CHECK30) && it.dueAt <= now
+        }
+    }
 
     // Phoneme practice (SPEC 7.4-3, 7.5.1)
     private var practiceWords: PracticeWordList? = null
@@ -140,6 +154,21 @@ class PronunciationViewModel(
         _state.value = PracticeState.Idle
         if (m == PracticeMode.WEAK) viewModelScope.launch { refreshStats() }
         if (m == PracticeMode.DRILL) startDrill(_drillTarget.value)
+    }
+
+    /** The sound to practice, chosen on the weak-sound list */
+    fun selectTarget(arpabet: String) {
+        if (!busy) _drillTarget.value = arpabet
+    }
+
+    /** Back inside the module: practice -> weak sounds -> passage. False when the module should close */
+    fun back(): Boolean {
+        if (busy) return true
+        return when (_mode.value) {
+            PracticeMode.DRILL -> { setMode(PracticeMode.WEAK); true }
+            PracticeMode.WEAK -> { setMode(PracticeMode.PASSAGE); true }
+            PracticeMode.PASSAGE -> false
+        }
     }
 
     /**
@@ -201,12 +230,6 @@ class PronunciationViewModel(
     /** The Stop button: end the recording now and score what was said */
     fun stop() {
         trimmer?.requestStop()
-    }
-
-    fun assess(text: String) {
-        val ref = text.trim()
-        if (ref.isEmpty()) return
-        record(ref, PronunciationStore.KIND_WORD, SpeechTrimmer.forWord(), score = { pcm -> assessor.assess(ref, pcm) })
     }
 
     fun assessPassage() {
@@ -278,12 +301,11 @@ private fun scoreColor(s: Double): Color = when {
     else -> LqPalette.Red
 }
 
-private val SAMPLES = listOf("think", "this", "world", "rarely", "measure", "thirty-three", "very", "light and right")
-
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, modifier: Modifier = Modifier) {
-    BackHandler(onBack = onBack)
+    val goBack: () -> Unit = { if (!viewModel.back()) onBack() }
+    BackHandler(onBack = goBack)
     val context = LocalContext.current
     val state by viewModel.state.collectAsStateWithLifecycle()
     val usage by viewModel.usage.collectAsStateWithLifecycle()
@@ -295,14 +317,13 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
     val drillTarget by viewModel.drillTarget.collectAsStateWithLifecycle()
     val drillOutcome by viewModel.drillOutcome.collectAsStateWithLifecycle()
     val drillCard = drillCards?.getOrNull(drillIndex)
-    var text by remember { mutableStateOf("think") }
+    val practiceAvailable by viewModel.practiceAvailable.collectAsStateWithLifecycle()
     var micGranted by remember {
         mutableStateOf(ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED)
     }
     var micDenied by remember { mutableStateOf(false) }
     val start: () -> Unit = {
         when (mode) {
-            PracticeMode.WORD -> viewModel.assess(text)
             PracticeMode.PASSAGE -> viewModel.assessPassage()
             PracticeMode.DRILL -> viewModel.assessDrill()
             PracticeMode.WEAK -> Unit
@@ -317,28 +338,21 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
     val busy = state == PracticeState.Listening || state == PracticeState.Scoring
 
     Column(modifier.fillMaxSize()) {
-        BackBar("Pronunciation", onBack)
+        BackBar(
+            when (mode) {
+                PracticeMode.PASSAGE -> "Pronunciation"
+                PracticeMode.WEAK -> "Weak sounds"
+                PracticeMode.DRILL -> "Practice"
+            },
+            goBack,
+        )
         Column(Modifier.verticalScroll(rememberScrollState()).padding(16.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            usage?.let { UsageView(it, viewModel::setResetDay) }
-            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                FilterChip(selected = mode == PracticeMode.WORD, onClick = { viewModel.setMode(PracticeMode.WORD) },
-                    enabled = !busy, label = { Text("Word") })
-                FilterChip(selected = mode == PracticeMode.PASSAGE, onClick = { viewModel.setMode(PracticeMode.PASSAGE) },
-                    enabled = !busy, label = { Text("Passage") })
-                FilterChip(selected = mode == PracticeMode.WEAK, onClick = { viewModel.setMode(PracticeMode.WEAK) },
-                    enabled = !busy, label = { Text("Weak sounds") })
-                FilterChip(selected = mode == PracticeMode.DRILL, onClick = { viewModel.setMode(PracticeMode.DRILL) },
-                    enabled = !busy, label = { Text("Practice") })
+            if (mode == PracticeMode.PASSAGE) usage?.let { UsageView(it, viewModel::setResetDay) }
+            // Practice appears only when there is something to practice (SPEC 7.4)
+            if (mode == PracticeMode.PASSAGE && practiceAvailable) {
+                PrimaryButton("Practice weak sounds", enabled = !busy, onClick = { viewModel.setMode(PracticeMode.WEAK) })
             }
             when (mode) {
-                PracticeMode.WORD -> {
-                    Text("Say the word or phrase after pressing the button. Only the part with your voice is sent to Azure; nothing is saved.",
-                        color = lq.muted)
-                    OutlinedTextField(text, { text = it }, label = { Text("Word or phrase") }, singleLine = true, modifier = Modifier.fillMaxWidth())
-                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                        SAMPLES.forEach { w -> FilterChip(selected = text == w, onClick = { text = w }, label = { Text(w) }) }
-                    }
-                }
                 PracticeMode.PASSAGE -> passage?.let { p ->
                     Column(
                         Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(lq.surfaceRaised).padding(12.dp),
@@ -353,8 +367,10 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
                     Text("Read it aloud at a natural pace. Press Stop when you finish (it also stops after 3 seconds of silence).",
                         style = MaterialTheme.typography.bodySmall, color = lq.muted)
                 }
-                PracticeMode.WEAK -> WeakSoundsView(stats)
-                PracticeMode.DRILL -> DrillHeader(stats, drillTarget, drillCards, drillIndex, busy, viewModel::startDrill)
+                PracticeMode.WEAK -> WeakSoundsView(stats, drillTarget, viewModel::selectTarget) {
+                    viewModel.setMode(PracticeMode.DRILL)
+                }
+                PracticeMode.DRILL -> DrillHeader(drillTarget, drillCards, drillIndex)
             }
             if (mode == PracticeMode.WEAK || (mode == PracticeMode.DRILL && drillCard == null)) {
                 // The list only; practice of weak sounds comes with the phoneme practice screen (SPEC 7.4-3)
@@ -362,11 +378,7 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
                 PrimaryButton("Stop", onClick = viewModel::stop)
             } else {
                 PrimaryButton(if (busy) "Listening…" else "Record and score",
-                    enabled = !busy && when (mode) {
-                        PracticeMode.WORD -> text.isNotBlank()
-                        PracticeMode.PASSAGE -> passage != null
-                        else -> true
-                    }, onClick = {
+                    enabled = !busy && (mode != PracticeMode.PASSAGE || passage != null), onClick = {
                         if (micGranted) start() else permission.launch(Manifest.permission.RECORD_AUDIO)
                     })
             }
@@ -388,7 +400,7 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
             when (val s = state) {
                 PracticeState.Listening -> Row(verticalAlignment = Alignment.CenterVertically) {
                     CircularProgressIndicator(Modifier.padding(end = 12.dp))
-                    Text(if (mode == PracticeMode.WORD) "Speak now… (stops by itself when you finish)" else "Reading… press Stop when you finish")
+                    Text(if (mode == PracticeMode.DRILL) "Speak now… (stops by itself when you finish)" else "Reading… press Stop when you finish")
                 }
                 PracticeState.Scoring -> Row(verticalAlignment = Alignment.CenterVertically) {
                     CircularProgressIndicator(Modifier.padding(end = 12.dp))
@@ -408,7 +420,6 @@ fun PronunciationScreen(viewModel: PronunciationViewModel, onBack: () -> Unit, m
                     color = lq.wrongFg,
                 )
                 is PracticeState.Done -> when (mode) {
-                    PracticeMode.WORD -> ResultView(s.result)
                     PracticeMode.PASSAGE -> PassageResultView(s.result)
                     PracticeMode.WEAK -> Unit
                     PracticeMode.DRILL -> {
@@ -555,36 +566,41 @@ private fun UsageView(u: UsageSummary, onResetDay: (Int) -> Unit) {
 }
 
 /**
- * Weak-sound list (SPEC 7.4-2): each phoneme's mean strict score over its latest 10 samples, the change from
- * the 10 before, what it was heard as, and recent mistakes. Worst first; below 75 is a weak sound (SPEC 7.5).
+ * Weak-sound list (SPEC 7.4-2), opened by Practice: only the weak sounds (mean strict score of the latest 10
+ * below 90), worst first, with the change from the 10 before, what they were heard as and recent mistakes.
+ * Tap one to choose it; Start opens phoneme practice for it.
  */
 @Composable
-private fun WeakSoundsView(stats: List<PhonemeStat>?) {
+private fun WeakSoundsView(stats: List<PhonemeStat>?, target: String?, onSelect: (String) -> Unit, onStart: () -> Unit) {
     val lq = LqTheme.colors
     if (stats == null) {
         CircularProgressIndicator()
         return
     }
-    if (stats.isEmpty()) {
-        Text("No records yet. Practice some words or a passage first.", color = lq.muted)
-        return
-    }
-    val weak = stats.count { it.isWeak }
-    Text(
-        if (weak == 0) "No weak sounds right now (every sound averages ${WeakPhonemes.THRESHOLD.toInt()} or more)."
-        else "Weak sounds: $weak (average below ${WeakPhonemes.THRESHOLD.toInt()} over the last ${WeakPhonemes.WINDOW} times)",
-        color = if (weak == 0) lq.muted else lq.wrongFg,
+    val weak = stats.filter { it.isWeak }
+    val chosen = target?.takeIf { t -> weak.any { it.arpabet == t } } ?: weak.firstOrNull()?.arpabet
+    PrimaryButton(
+        if (chosen != null) "Start practice: /${Phonemes.ARPABET_TO_AZURE[chosen] ?: chosen}/" else "Start practice (checks due)",
+        onClick = { if (chosen != null) onSelect(chosen); onStart() },
     )
-    stats.forEach { st ->
+    Text(
+        if (weak.isEmpty()) "No weak sounds right now. Only the words due for a check will come up."
+        else "Sounds averaging below ${WeakPhonemes.THRESHOLD.toInt()} over the last ${WeakPhonemes.WINDOW} times. Tap one to choose it.",
+        style = MaterialTheme.typography.bodySmall, color = lq.muted,
+    )
+    weak.forEach { st ->
+        val selected = st.arpabet == chosen
         Column(
-            Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp)).background(lq.surfaceRaised).padding(12.dp),
+            Modifier.fillMaxWidth().clip(RoundedCornerShape(12.dp))
+                .background(if (selected) lq.accent.copy(alpha = 0.15f) else lq.surfaceRaised)
+                .clickable { onSelect(st.arpabet) }.padding(12.dp),
             verticalArrangement = Arrangement.spacedBy(4.dp),
         ) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Text("/${st.ipa}/", style = MaterialTheme.typography.titleLarge, color = scoreColor(st.recentAvg),
                     modifier = Modifier.padding(end = 8.dp))
-                // Not only color (SPEC 9): weak sounds carry a label
-                if (st.isWeak) Text("WEAK", style = MaterialTheme.typography.labelSmall, color = lq.wrongFg)
+                // Not only color (SPEC 9): the chosen one says so in words
+                if (selected) Text("CHOSEN", style = MaterialTheme.typography.labelSmall, color = lq.accent)
                 Spacer(Modifier.weight(1f))
                 Text("${st.recentAvg.toInt()}", style = MaterialTheme.typography.titleLarge, color = scoreColor(st.recentAvg))
             }
@@ -622,39 +638,20 @@ private fun slotLabel(c: DrillCard): String {
     }
 }
 
-/** Phoneme practice (SPEC 7.4-3): the sound being practiced, the other weak sounds, and the current word */
-@OptIn(ExperimentalLayoutApi::class)
+/** Phoneme practice (SPEC 7.4-3): the sound being practiced and the current word */
 @Composable
-private fun DrillHeader(
-    stats: List<PhonemeStat>?,
-    target: String?,
-    cards: List<DrillCard>?,
-    index: Int,
-    busy: Boolean,
-    onTarget: (String?) -> Unit,
-) {
+private fun DrillHeader(target: String?, cards: List<DrillCard>?, index: Int) {
     val lq = LqTheme.colors
     if (cards == null) {
         CircularProgressIndicator()
         return
     }
-    val weak = stats.orEmpty().filter { it.isWeak }
-    if (weak.isNotEmpty()) {
-        Text("Weak sounds (tap to practice):", style = MaterialTheme.typography.bodySmall, color = lq.muted)
-        FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            weak.forEach { st ->
-                FilterChip(selected = st.arpabet == target, onClick = { onTarget(st.arpabet) }, enabled = !busy,
-                    label = { Text("/${st.ipa}/ ${st.recentAvg.toInt()}") })
-            }
-        }
-    }
     if (cards.isEmpty()) {
-        Text(
-            if (weak.isEmpty()) "No weak sounds and no checks due. Practice words or passages to find weak sounds."
-            else "No words found for this sound.",
-            color = lq.muted,
-        )
+        Text("Nothing to practice right now.", color = lq.muted)
         return
+    }
+    if (target != null) {
+        Text("Practicing /${Phonemes.ARPABET_TO_AZURE[target] ?: target}/", style = MaterialTheme.typography.titleMedium)
     }
     val c = cards[index]
     Column(

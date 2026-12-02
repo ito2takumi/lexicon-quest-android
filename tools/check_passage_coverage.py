@@ -27,7 +27,7 @@ PHONEMES = [
     "T", "TH", "V", "W", "Y", "Z", "ZH",
 ]
 TOPICS = {"daily", "science"}
-GENRES = {"narrative", "news", "dialogue", "explanation", "procedure"}
+GENRES = {"narrative", "news", "opinion", "explanation", "procedure"}
 MIN_WORDS, MAX_WORDS = 65, 80
 MIN_PER_PHONEME = 10
 

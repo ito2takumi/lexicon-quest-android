@@ -36,7 +36,7 @@ data class PhonemeStat(
 
 object WeakPhonemes {
     const val WINDOW = 10
-    const val THRESHOLD = 75.0
+    const val THRESHOLD = 90.0
     const val MAX_ERRORS = 5
 
     /**

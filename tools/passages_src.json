@@ -7,13 +7,6 @@
   "text": "Every weekday morning, Laura waits for the bus at the corner near her usual coffee shop. She enjoys the quiet moment before work, watching the city slowly wake up. Today the bus was late again, so she called her brother and asked whether he could pick her up. He laughed and said he would, but only if she bought him a large cup of hot chocolate with extra cream."
  },
  {
-  "id": "ps_002",
-  "title": "Weekend Plans",
-  "topic": "daily",
-  "genre": "dialogue",
-  "text": "Are you free this Saturday? I thought we could visit the new garden by the river. They say the roses are beautiful this year. That sounds lovely, but I promised to help my sister move her furniture. Maybe we can go on Sunday instead? Sure, Sunday works for me. Let's meet at the station around ten, and we can have lunch at that small Thai place afterward."
- },
- {
   "id": "ps_003",
   "title": "A Simple Soup",
   "topic": "daily",
@@ -68,5 +61,12 @@
   "topic": "science",
   "genre": "explanation",
   "text": "Why can cats see so well at night? A new study offers a clearer explanation of their unusual vision. Behind the retina, cats have a shiny layer that reflects light back through the eye, giving the cells a second chance to detect it. The researchers used detailed images to measure how this layer changes with age. They hope the findings will inspire better cameras for television, cars, and other everyday devices."
+ },
+ {
+  "id": "ps_011",
+  "title": "Cities Need More Trees",
+  "topic": "daily",
+  "genre": "opinion",
+  "text": "Every city should plant far more trees along its streets. Trees cool the air in summer, soak up rain during heavy storms, and give birds a safe place to live. They also make people happier; residents who can see green spaces from home usually report less stress. Planting and caring for trees costs money, of course, but the long-term benefits are worth much more. Thoughtful leaders should treat trees as an essential public service."
  }
 ]
