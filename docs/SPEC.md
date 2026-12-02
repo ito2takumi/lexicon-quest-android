@@ -123,8 +123,14 @@ indent_size = 2
 sdk.dir=<Android SDKのパス>
 azure.speech.key=<Azure Speech のキー>
 azure.speech.region=<リージョン。例: japaneast>
+release.storeFile=<署名の鍵ファイル(.jks)の絶対パス。区切りは / >
+release.storePassword=<鍵ファイルのパスワード>
+release.keyAlias=<鍵の別名>
+release.keyPassword=<鍵のパスワード>
 ```
 `app/build.gradle.kts` が読み取り、`BuildConfig` に渡す。キーをソース・ログ・コミットに出さない。
+- リリース版の署名(`./gradlew assembleRelease`): `release.*` の4つがそろっているときだけ、その鍵で署名する。鍵ファイルはリポジトリの外に置き、コミットしない(`.gitignore` で `*.jks` を除外)。どのマシンでも同じ鍵ファイルを使う(署名が変わると上書きできず、入れ直しで端末のデータが消えるため)。鍵ファイルとパスワードは別に保管する。
+- リリース版はコードの縮小(R8)をしない(Azure Speech SDK と Room の反射を壊さないため)。
 
 ### 4.6 Windows での準備
 1. Android Studio(安定版)をインストールする。

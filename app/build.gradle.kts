@@ -62,6 +62,30 @@ android {
     buildConfigField("String", "AZURE_SPEECH_REGION", "\"${localProperty("azure.speech.region")}\"")
   }
 
+  // Release signing (SPEC 4.5): only when all four release.* entries are in local.properties.
+  // The key file stays outside the repository; passwords are never committed or logged
+  val releaseStoreFile = localProperty("release.storeFile")
+  val releaseSigningReady = releaseStoreFile.isNotEmpty() && file(releaseStoreFile).exists() &&
+    listOf("release.storePassword", "release.keyAlias", "release.keyPassword").all { localProperty(it).isNotEmpty() }
+  signingConfigs {
+    if (releaseSigningReady) {
+      create("release") {
+        storeFile = file(releaseStoreFile)
+        storePassword = localProperty("release.storePassword")
+        keyAlias = localProperty("release.keyAlias")
+        keyPassword = localProperty("release.keyPassword")
+      }
+    }
+  }
+
+  buildTypes {
+    release {
+      // No R8 shrinking: keeps the Azure Speech SDK and Room working without keep rules
+      isMinifyEnabled = false
+      if (releaseSigningReady) signingConfig = signingConfigs.getByName("release")
+    }
+  }
+
   compileOptions {
     sourceCompatibility = JavaVersion.VERSION_17
     targetCompatibility = JavaVersion.VERSION_17
